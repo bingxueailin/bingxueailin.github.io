@@ -1,0 +1,13 @@
+title: 我的博客
+description: 记录正在发生的想法与实践。
+lang: zh-CN
+timezone: Asia/Shanghai
+url: "https://bingxueailin.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

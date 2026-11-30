@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="post-page">
+  <header class="post-header">
+    <a class="back-link" href="{{ '/archive/' | relative_url }}">← 所有文章</a>
+    <p class="eyebrow">{{ page.date | date: "%Y年%-m月%-d日" }}{% if page.category %}<span class="dot">·</span>{{ page.category }}{% endif %}</p>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="post-description">{{ page.description | escape }}</p>{% endif %}
+  </header>
+  <div class="prose">{{ content }}</div>
+  <footer class="post-end"><span class="end-mark" aria-hidden="true">✳</span><p>感谢读到这里。愿你今天也有一点新的发现。</p><a href="{{ '/archive/' | relative_url }}">继续阅读 →</a></footer>
+</article>
