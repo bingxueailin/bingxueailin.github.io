@@ -3,23 +3,368 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{ page.description | default: site.description | escape }}">
-  <meta name="theme-color" content="#f6f5f0">
-  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <meta name="description" content="{% if page.collection == 'posts' %}{{ page.description | default: page.title | escape }}{% else %}刚才，说到哪了？冰雪艾琳的个人博客。{% endif %}">
+  <meta name="theme-color" content="#f2f0e8">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}冰雪艾琳</title>
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <style>
+
+#interrupted-blog{width:100%}
+#interrupted-blog .df-site{--df-paper:#f2f0e8;--df-ink:#141411;--df-red:#f03e26;--df-detail-red:#b32a18;--df-displace:1;container-type:inline-size;background:var(--df-paper);color:var(--df-ink);font-family:Arial,"Microsoft YaHei","PingFang SC",sans-serif;font-size:14px;line-height:1.65;position:relative;overflow:clip;isolation:isolate;color-scheme:light;min-height:1070px}
+#interrupted-blog .df-site *{box-sizing:border-box}
+#interrupted-blog .df-site [hidden]{display:none!important}
+#interrupted-blog .df-site button,#interrupted-blog .df-site a{color:inherit;font:inherit}
+#interrupted-blog .df-site button{border:0;border-radius:0;background:none;padding:0;appearance:none;text-align:left;-webkit-tap-highlight-color:transparent}
+#interrupted-blog .df-site a{text-decoration:none}
+#interrupted-blog .df-site p,#interrupted-blog .df-site h1,#interrupted-blog .df-site h2{margin:0}
+#interrupted-blog .df-site button:focus-visible,#interrupted-blog .df-site a:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+#interrupted-blog .df-header{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;min-height:90px;margin:0 5%;border-bottom:1px solid var(--df-ink);gap:28px}
+#interrupted-blog .df-name{font-size:19px!important;font-weight:600!important;letter-spacing:-.035em;white-space:nowrap}
+#interrupted-blog .df-name>span{font-weight:400;color:var(--df-red);padding-left:18px}
+#interrupted-blog .df-header nav{display:flex;align-items:center;gap:34px;padding-right:8px}
+#interrupted-blog .df-header nav :is(button,a){min-height:40px;font-size:12px;position:relative}
+#interrupted-blog .df-header nav :is(button,a)::after{content:"";position:absolute;height:3px;background:var(--df-red);left:0;right:100%;bottom:5px;transition:right .2s}
+#interrupted-blog .df-header nav :is(button,a):hover::after,#interrupted-blog .df-header nav :is(button,a)[aria-current="page"]::after{right:0}
+#interrupted-blog .df-header nav :is(button,a):nth-child(2){transform:translateY(7px)}
+#interrupted-blog .df-header nav :is(button,a):nth-child(3){transform:translateY(-4px)}
+#interrupted-blog .df-opening{position:relative;height:595px;margin:0 2%;isolation:isolate}
+#interrupted-blog .df-red-plane{position:absolute;z-index:0;left:67%;top:69px;width:26%;height:255px;background:var(--df-red);transform:rotate(calc(7deg * var(--df-displace)));transition:transform .65s cubic-bezier(.2,.7,.1,1),left .65s,top .65s;clip-path:polygon(0 0,100% 0,100% 89%,9% 100%)}
+#interrupted-blog .df-red-plane>span{position:absolute;display:block;width:52%;height:50%;right:-5%;top:57%;border:1px solid var(--df-ink);transform:rotate(-17deg)}
+#interrupted-blog .df-black-plane{position:absolute;z-index:0;left:37%;right:0;top:310px;height:222px;background:var(--df-ink);clip-path:polygon(4% 0,100% 5%,96% 100%,0 92%);transition:left .65s,top .65s,clip-path .65s}
+#interrupted-blog .df-connecting-line{height:1px;background:var(--df-ink);width:42%;position:absolute;top:297px;left:25%;transform-origin:left center;transform:rotate(-12deg);transition:transform .65s,top .65s}
+#interrupted-blog .df-opening h1{font-weight:900;line-height:1;letter-spacing:-.085em}
+#interrupted-blog .df-word{position:absolute;display:block;z-index:2;white-space:nowrap;transition:left .65s cubic-bezier(.2,.7,.1,1),top .65s cubic-bezier(.2,.7,.1,1),transform .65s}
+#interrupted-blog .df-word-first{top:47px;left:3%;font-size:clamp(80px,12.8cqw,138px);transform:translateX(calc(-3px * var(--df-displace)))}
+#interrupted-blog .df-comma{display:inline-block;font-family:"SimSun","STSong",serif;font-size:.8em;margin-left:-.1em;transform:translateY(4px)}
+#interrupted-blog .df-word-middle{top:194px;left:30%;font-size:clamp(75px,11.7cqw,124px);font-family:"SimSun","STSong","Noto Serif SC",serif;font-weight:900;letter-spacing:-.11em;line-height:1.1;background:var(--df-paper);padding:0 18px 8px 3px;color:var(--df-red);transform:rotate(calc(-7deg * var(--df-displace)))}
+#interrupted-blog .df-word-last{top:349px;left:49%;font-size:clamp(78px,12cqw,128px);color:var(--df-paper);transform:translateY(calc(5px * var(--df-displace)))}
+#interrupted-blog .df-question{display:inline-block;font-family:"SimSun","STSong",serif;font-weight:400;transform:rotate(11deg);padding-left:2px}
+#interrupted-blog .df-missing{position:absolute;z-index:3;left:49%;top:291px;font-size:11px;letter-spacing:.04em;transform:rotate(-5deg);transition:left .65s,top .65s}
+#interrupted-blog .df-opening-aside{position:absolute;z-index:3;left:3%;top:320px;max-width:31%;font-size:14px;line-height:1.9}
+#interrupted-blog .df-opening-aside p{padding-left:2px}
+#interrupted-blog .df-text-link{display:inline-flex;align-items:center;justify-content:space-between;gap:25px;min-height:38px;border-bottom:1px solid currentColor!important;font-size:12px!important;transition:gap .2s}
+#interrupted-blog .df-text-link:hover{gap:38px}
+#interrupted-blog .df-opening-aside .df-text-link{margin-top:25px}
+#interrupted-blog .df-opening-aside .df-text-link>span{font-size:23px;font-weight:400}
+#interrupted-blog .df-rejoin{position:absolute;left:67%;top:548px;right:5%;display:flex;align-items:center;justify-content:space-between;gap:18px;font-size:11px}
+#interrupted-blog .df-rejoin-note{max-width:110px;color:#5d5c55}
+#interrupted-blog .df-rejoin button{display:flex;align-items:center;gap:15px;min-height:34px;white-space:nowrap;border-bottom:1px solid var(--df-ink)}
+#interrupted-blog .df-leftover{position:absolute;top:520px;left:13%;font-size:11px;line-height:1.6;color:#66645e;transform:rotate(-3deg);border-left:1px solid var(--df-ink);padding-left:10px}
+#interrupted-blog .df-leftover span{display:inline-block;margin-left:20px}
+#interrupted-blog .df-site[data-joined="true"] .df-word-first{left:9%;top:42px}
+#interrupted-blog .df-site[data-joined="true"] .df-word-middle{left:16%;top:189px;transform:rotate(0)}
+#interrupted-blog .df-site[data-joined="true"] .df-word-last{left:34%;top:349px;transform:translateY(0)}
+#interrupted-blog .df-site[data-joined="true"] .df-red-plane{left:64%;top:88px;transform:rotate(-5deg)}
+#interrupted-blog .df-site[data-joined="true"] .df-black-plane{left:27%;clip-path:polygon(0 0,100% 0,100% 98%,4% 100%)}
+#interrupted-blog .df-site[data-joined="true"] .df-connecting-line{top:293px;transform:rotate(11deg)}
+#interrupted-blog .df-site[data-joined="true"] .df-missing{left:55%;top:280px}
+#interrupted-blog .df-written{position:relative;margin:8px 5% 55px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:20px;row-gap:32px;align-items:start}
+#interrupted-blog .df-written h2{grid-column:1/3;grid-row:1;font-size:24px;line-height:1.3;font-weight:500;padding-top:14px;letter-spacing:-.04em}
+#interrupted-blog .df-written h2>span{color:var(--df-red)}
+#interrupted-blog .df-note{position:relative;width:100%;display:grid;min-width:0;transition:transform .2s}
+#interrupted-blog .df-note:hover{transform:translateY(-4px)}
+#interrupted-blog .df-note-first{grid-column:3/13;grid-row:1;border-top:1px solid var(--df-ink)!important;padding:16px 30px 10px 0!important;grid-template-columns:1fr .8fr;gap:14px 35px}
+#interrupted-blog .df-note-date{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.03em;display:block}
+#interrupted-blog .df-note-first .df-note-date{grid-column:1/-1}
+#interrupted-blog .df-note strong{font-weight:600;line-height:1.3;letter-spacing:-.055em;display:block}
+#interrupted-blog .df-note-first strong{font-size:clamp(25px,3.5cqw,37px);max-width:330px}
+#interrupted-blog .df-note-excerpt{font-size:13px;line-height:1.9}
+#interrupted-blog .df-note-first .df-note-excerpt{align-self:center;max-width:235px}
+#interrupted-blog .df-note-arrow{position:absolute;right:0;top:54px;font-size:23px;line-height:1}
+#interrupted-blog .df-loose-link{grid-column:2/5;grid-row:2;align-self:center;justify-self:start;font-size:16px!important;line-height:1.4!important;padding-bottom:7px!important;position:relative}
+#interrupted-blog .df-loose-link>span{display:block}
+#interrupted-blog .df-loose-link .df-offset-text{margin-left:17px}
+#interrupted-blog .df-loose-link>span:last-child{font-size:27px;margin-top:6px;transition:transform .25s}
+#interrupted-blog .df-loose-link:hover>span:last-child{transform:translate(9px,5px)}
+#interrupted-blog .df-note-second{grid-column:6/13;grid-row:2;background:var(--df-ink)!important;color:var(--df-paper)!important;min-height:190px;padding:19px 25px 23px!important;gap:12px;transform:rotate(calc(-2deg * var(--df-displace)));transform-origin:top right}
+#interrupted-blog .df-note-second:hover{transform:rotate(0) translateY(-4px)}
+#interrupted-blog .df-note-second strong{font-size:clamp(29px,4cqw,41px)}
+#interrupted-blog .df-note-second strong>span{color:var(--df-red)}
+#interrupted-blog .df-note-second .df-note-arrow{top:25px;right:24px;font-size:20px}
+#interrupted-blog .df-note-second .df-note-excerpt{font-size:12px}
+#interrupted-blog .df-footer{position:relative;margin:0 5%;padding:20px 0 24px;border-top:1px solid #9c9a91;font-size:11px;z-index:3}
+#interrupted-blog .df-footer-line{display:flex;align-items:center;gap:20px;min-height:30px;flex-wrap:wrap}
+#interrupted-blog .df-end-text{margin-left:auto;display:inline-flex;align-items:center;white-space:nowrap;color:#55544e}
+#interrupted-blog .df-fullstop{display:inline-grid;place-items:center;width:28px;height:30px;margin-left:-3px!important}
+#interrupted-blog .df-fullstop>span{display:block;width:8px;height:8px;background:var(--df-ink);border-radius:50%;transition:background .2s,transform .2s}
+#interrupted-blog .df-fullstop:hover>span,#interrupted-blog .df-fullstop[aria-expanded="true"]>span{background:#ef761e;transform:scale(1.3)}
+#interrupted-blog .df-reverse{font-size:11px!important;min-height:30px;color:#55544e!important;white-space:nowrap}
+#interrupted-blog .df-reverse>span{display:inline-block;margin-left:8px}
+#interrupted-blog .df-pocket{position:relative;margin-top:27px;animation:df-unfold .4s cubic-bezier(.2,.7,.1,1);max-width:100%;overflow:clip}
+#interrupted-blog .df-orange-pocket{display:flex;align-items:center;gap:28px;min-height:180px;margin-left:auto;padding:18px 0 15px;max-width:370px;border-top:1px solid var(--df-ink)}
+#interrupted-blog .df-orange-pocket p{font-size:15px;line-height:1.7}
+#interrupted-blog .df-orange-pocket p+p{font-size:12px;margin-top:4px}
+#interrupted-blog .df-orange-pocket .df-text-link{font-size:11px!important;min-height:30px;margin-top:14px}
+#interrupted-blog .df-orange-drawing{position:relative;flex:0 0 112px;width:112px;height:112px;border-radius:50%;background:#ee781f;border:7px solid #f5b749;transform:rotate(-12deg)}
+#interrupted-blog .df-orange-drawing::before{content:"";position:absolute;inset:5px;border-radius:50%;border:1px solid #fff1d4}
+#interrupted-blog .df-orange-drawing::after{content:"";position:absolute;top:44px;left:44px;width:10px;height:10px;background:#fff1d4;border-radius:50%}
+#interrupted-blog .df-orange-drawing b{position:absolute;height:1px;width:45%;left:50%;top:50%;background:#fff1d4;transform-origin:left center}
+#interrupted-blog .df-orange-drawing b:nth-child(2){transform:rotate(45deg)}
+#interrupted-blog .df-orange-drawing b:nth-child(3){transform:rotate(90deg)}
+#interrupted-blog .df-orange-drawing b:nth-child(4){transform:rotate(135deg)}
+#interrupted-blog .df-orange-drawing b:nth-child(5){transform:rotate(180deg)}
+#interrupted-blog .df-orange-drawing b:nth-child(6){transform:rotate(225deg)}
+#interrupted-blog .df-orange-drawing b:nth-child(7){transform:rotate(270deg)}
+#interrupted-blog .df-orange-drawing b:nth-child(8){transform:rotate(315deg)}
+#interrupted-blog .df-shop-pocket{display:flex;align-items:end;justify-content:flex-end;gap:24px;min-height:335px;max-width:420px;margin-left:auto;padding:25px 20px 15px;background:var(--df-ink);color:var(--df-paper)}
+#interrupted-blog .df-shop-slip{color:var(--df-ink);background:var(--df-paper);padding:20px 22px;width:225px;transform:rotate(-4deg);position:relative;clip-path:polygon(0 0,100% 0,100% 98%,96% 100%,92% 98%,88% 100%,84% 98%,80% 100%,76% 98%,72% 100%,68% 98%,64% 100%,60% 98%,56% 100%,52% 98%,48% 100%,44% 98%,40% 100%,36% 98%,32% 100%,28% 98%,24% 100%,20% 98%,16% 100%,12% 98%,8% 100%,4% 98%,0 100%)}
+#interrupted-blog .df-shop-small{font-size:11px;display:block;margin-bottom:14px}
+#interrupted-blog .df-shop-slip strong{font-family:Arial,sans-serif;font-size:37px;font-weight:900;letter-spacing:-.06em;line-height:.88;display:block}
+#interrupted-blog .df-shop-slip strong>span{color:var(--df-red)}
+#interrupted-blog .df-slip-line{border-top:1px dashed var(--df-ink);margin:18px 0 15px}
+#interrupted-blog .df-shop-slip p{font-size:13px;line-height:1.65}
+#interrupted-blog .df-shop-footnote{display:block;font-size:11px;margin-top:18px;color:#5e5b53}
+#interrupted-blog .df-fold-back{font-size:11px!important;display:flex;align-items:center;gap:20px;min-height:40px;border-bottom:1px solid currentColor!important;white-space:nowrap}
+#interrupted-blog .df-page{position:relative;min-height:850px;margin:0 5%;padding:35px 0 80px}
+#interrupted-blog .df-page.df-arrive{animation:df-page-enter .35s ease-out}
+#interrupted-blog .df-back{display:inline-flex;align-items:center;gap:15px;font-size:12px!important;min-height:38px;border-bottom:1px solid currentColor!important}
+#interrupted-blog .df-page h1{font-size:clamp(36px,6.2cqw,66px);font-weight:700;letter-spacing:-.06em;line-height:1.25;margin:55px 0 28px;max-width:700px;overflow-wrap:anywhere}
+#interrupted-blog .df-page .df-page-subtitle{font-size:13px;color:#5d5a53;margin-bottom:35px}
+#interrupted-blog .df-page .df-list{margin-left:16%;max-width:700px;border-top:1px solid var(--df-ink)}
+#interrupted-blog .df-list :is(button,a){width:100%;display:grid;grid-template-columns:65px 1fr 25px;gap:16px;align-items:start;padding:25px 0!important;border-bottom:1px solid #a7a49a!important}
+#interrupted-blog .df-list strong{font-size:clamp(22px,3.4cqw,34px);font-weight:500;letter-spacing:-.05em;line-height:1.4}
+#interrupted-blog .df-list time{font-size:11px;padding-top:9px}
+#interrupted-blog .df-list :is(button,a)>span{font-size:24px}
+#interrupted-blog .df-reading{margin-left:16%;max-width:595px;font-size:16px;line-height:2.1;overflow-wrap:anywhere}
+#interrupted-blog .df-reading p{margin:0 0 23px}
+#interrupted-blog .df-page time.df-article-time{display:block;font-size:11px;color:#5d5a53;margin:0 0 38px 16%}
+#interrupted-blog .df-reading p:first-child::before{content:"";display:block;width:40px;height:5px;background:var(--df-red);margin-bottom:30px}
+#interrupted-blog .df-bit-list{margin-left:16%;max-width:640px;display:grid;grid-template-columns:1fr 1fr;gap:28px 55px}
+#interrupted-blog .df-bit-list article{border-top:1px solid var(--df-ink);padding-top:15px;min-height:160px}
+#interrupted-blog .df-bit-list article:nth-child(2){margin-top:50px}
+#interrupted-blog .df-bit-list article:nth-child(3){grid-column:1/-1;max-width:360px;margin-left:14%;background:var(--df-ink);color:var(--df-paper);padding:22px}
+#interrupted-blog .df-bit-list small{font-size:11px;color:#5d5a53}
+#interrupted-blog .df-bit-list article:nth-child(3) small{color:var(--df-paper)}
+#interrupted-blog .df-bit-list p{font-size:25px;line-height:1.6;font-weight:500;letter-spacing:-.04em;margin-top:22px}
+@keyframes df-unfold{from{clip-path:inset(0 0 97% 0);transform:translateY(-10px)}to{clip-path:inset(0);transform:translateY(0)}}
+@keyframes df-page-enter{from{transform:translateY(15px);opacity:.55}to{transform:translateY(0);opacity:1}}
+@media(max-width:650px){
+  #interrupted-blog .df-site{min-height:1250px}
+  #interrupted-blog .df-header{min-height:108px;flex-wrap:wrap;justify-content:start;gap:4px;padding:16px 0 12px;margin:0 7%}
+  #interrupted-blog .df-name{font-size:18px!important;width:100%}
+  #interrupted-blog .df-name>span{padding-left:10px}
+  #interrupted-blog .df-header nav{width:100%;justify-content:space-between;gap:16px;padding-right:2px}
+  #interrupted-blog .df-header nav :is(button,a){font-size:12px;min-height:36px}
+  #interrupted-blog .df-header nav :is(button,a):nth-child(2){transform:translateY(2px)}
+  #interrupted-blog .df-header nav :is(button,a):nth-child(3){transform:translateY(-2px)}
+  #interrupted-blog .df-opening{height:630px;margin:0 3%}
+  #interrupted-blog .df-word-first{top:40px;left:4%;font-size:clamp(64px,16.7cqw,102px)}
+  #interrupted-blog .df-word-middle{top:155px;left:21%;font-size:clamp(67px,16.5cqw,101px);padding:0 12px 8px 0}
+  #interrupted-blog .df-word-last{top:286px;left:20%;font-size:clamp(71px,17.6cqw,108px)}
+  #interrupted-blog .df-red-plane{left:63%;top:106px;width:28%;height:190px;transform:rotate(7deg)}
+  #interrupted-blog .df-black-plane{left:6%;right:0;top:266px;height:162px;clip-path:polygon(5% 0,100% 5%,96% 100%,0 93%)}
+  #interrupted-blog .df-connecting-line{width:65%;left:13%;top:246px;transform:rotate(-12deg)}
+  #interrupted-blog .df-missing{left:10%;top:239px;font-size:11px;transform:rotate(-4deg)}
+  #interrupted-blog .df-opening-aside{left:6%;top:461px;max-width:82%;font-size:14px;line-height:1.8}
+  #interrupted-blog .df-opening-aside .df-text-link{margin-top:10px;font-size:12px!important;min-height:36px}
+  #interrupted-blog .df-rejoin{left:auto;right:5%;top:570px;gap:16px;max-width:90%}
+  #interrupted-blog .df-rejoin-note{font-size:11px}
+  #interrupted-blog .df-leftover{display:none}
+  #interrupted-blog .df-site[data-joined="true"] .df-word-first{left:8%;top:40px}
+  #interrupted-blog .df-site[data-joined="true"] .df-word-middle{left:8%;top:150px}
+  #interrupted-blog .df-site[data-joined="true"] .df-word-last{left:17%;top:286px}
+  #interrupted-blog .df-site[data-joined="true"] .df-red-plane{left:62%;top:105px;transform:rotate(-7deg)}
+  #interrupted-blog .df-site[data-joined="true"] .df-black-plane{left:7%;clip-path:polygon(0 0,100% 0,100% 100%,3% 95%)}
+  #interrupted-blog .df-site[data-joined="true"] .df-missing{left:40%;top:239px}
+  #interrupted-blog .df-site[data-joined="true"] .df-connecting-line{top:237px;transform:rotate(8deg)}
+  #interrupted-blog .df-written{margin:5px 7% 40px;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 12px}
+  #interrupted-blog .df-written h2{grid-column:1/-1;grid-row:1;font-size:22px;padding-top:0}
+  #interrupted-blog .df-note-first{grid-column:1/-1;grid-row:2;grid-template-columns:1fr;padding:15px 25px 10px 0!important;gap:13px}
+  #interrupted-blog .df-note-first strong{font-size:29px;max-width:none}
+  #interrupted-blog .df-note-first .df-note-excerpt{font-size:13px;max-width:none}
+  #interrupted-blog .df-note-first .df-note-arrow{top:50px}
+  #interrupted-blog .df-loose-link{grid-column:1/3;grid-row:3;font-size:13px!important;align-self:start;margin-top:25px}
+  #interrupted-blog .df-loose-link .df-offset-text{margin-left:6px}
+  #interrupted-blog .df-note-second{grid-column:3/-1;grid-row:3;min-height:197px;padding:17px 15px!important;gap:16px}
+  #interrupted-blog .df-note-second strong{font-size:29px}
+  #interrupted-blog .df-note-second .df-note-date{font-size:11px}
+  #interrupted-blog .df-note-second .df-note-excerpt{font-size:12px}
+  #interrupted-blog .df-note-second .df-note-arrow{top:19px;right:15px;font-size:18px}
+  #interrupted-blog .df-footer{margin:0 7%;padding:16px 0 24px}
+  #interrupted-blog .df-footer-line{gap:10px 15px}
+  #interrupted-blog .df-footer-line>span:first-child{width:100%}
+  #interrupted-blog .df-end-text{margin-left:0;margin-right:auto}
+  #interrupted-blog .df-orange-pocket{gap:18px;min-height:170px;max-width:none}
+  #interrupted-blog .df-orange-drawing{flex-basis:90px;width:90px;height:90px;border-width:6px}
+  #interrupted-blog .df-orange-drawing::after{top:34px;left:34px}
+  #interrupted-blog .df-orange-pocket p{font-size:14px}
+  #interrupted-blog .df-orange-pocket p+p{font-size:12px}
+  #interrupted-blog .df-shop-pocket{padding:23px 17px;min-height:380px;flex-wrap:wrap;justify-content:center;gap:20px}
+  #interrupted-blog .df-shop-slip{width:190px;padding:18px;flex-shrink:0}
+  #interrupted-blog .df-shop-slip strong{font-size:34px}
+  #interrupted-blog .df-fold-back{margin-left:auto}
+  #interrupted-blog .df-page{margin:0 7%;min-height:1000px;padding-top:25px}
+  #interrupted-blog .df-page h1{font-size:37px;margin-top:40px;line-height:1.35}
+  #interrupted-blog .df-page .df-list,#interrupted-blog .df-reading,#interrupted-blog .df-bit-list{margin-left:0}
+  #interrupted-blog .df-list :is(button,a){grid-template-columns:1fr 22px;gap:10px;padding:22px 0!important}
+  #interrupted-blog .df-list time{grid-column:1/-1;padding-top:0}
+  #interrupted-blog .df-list strong{font-size:26px}
+  #interrupted-blog .df-reading{font-size:15px;line-height:2}
+  #interrupted-blog .df-page time.df-article-time{margin-left:0}
+  #interrupted-blog .df-bit-list{grid-template-columns:1fr;gap:27px}
+  #interrupted-blog .df-bit-list article:nth-child(2){margin:0 0 0 13%}
+  #interrupted-blog .df-bit-list article:nth-child(3){grid-column:auto;margin-left:0}
+}
+@media(pointer:coarse){#interrupted-blog .df-header nav :is(button,a),#interrupted-blog .df-back,#interrupted-blog .df-text-link,#interrupted-blog .df-rejoin button,#interrupted-blog .df-fullstop,#interrupted-blog .df-reverse,#interrupted-blog .df-fold-back{min-height:44px}#interrupted-blog .df-fullstop{min-width:44px}}
+@media(prefers-reduced-motion:reduce){#interrupted-blog .df-site *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+html{background:#f2f0e8;scroll-behavior:smooth}
+body{margin:0;background:#f2f0e8}
+#interrupted-blog{max-width:1240px;margin:0 auto}
+#interrupted-blog .df-site{min-height:100vh}
+#interrupted-blog .df-header nav a{display:inline-flex;align-items:center;position:relative;font-size:12px;min-height:40px}
+#interrupted-blog .df-site .df-note,#interrupted-blog .df-site .df-loose-link,#interrupted-blog .df-site button{cursor:pointer}
+#interrupted-blog .df-skip{position:absolute;left:5%;top:-100px;z-index:20;background:var(--df-ink);color:var(--df-paper);padding:10px 14px}
+#interrupted-blog .df-skip:focus{top:8px}
+#interrupted-blog .df-site .df-note-first strong{font-size:clamp(25px,3.4cqw,35px)}
+#interrupted-blog .df-site .df-note-second strong{font-size:clamp(26px,3.6cqw,37px);overflow-wrap:anywhere}
+#interrupted-blog .df-page .post-header .back-link{display:inline-flex;align-items:center;font-size:12px;min-height:38px;border-bottom:1px solid currentColor}
+#interrupted-blog .post-header .eyebrow{font-size:12px;margin-top:36px;color:#5d5a53}
+#interrupted-blog .post-header .eyebrow .dot{margin:0 9px}
+#interrupted-blog .post-header h1{margin-top:14px;max-width:900px}
+#interrupted-blog .df-page h1{text-wrap:balance}
+#interrupted-blog .post-description{font-size:14px;margin:0 0 36px 16%!important;max-width:620px;color:#5d5a53}
+#interrupted-blog .df-page .prose{margin-left:16%;max-width:660px;font-size:16px;line-height:2.05;overflow-wrap:anywhere}
+#interrupted-blog .df-page .prose p{margin:0 0 23px}
+#interrupted-blog .df-page .prose h2{font-size:25px;line-height:1.5;font-weight:600;letter-spacing:-.04em;margin:34px 0 18px}
+#interrupted-blog .df-page .prose h3{font-size:20px;line-height:1.5;font-weight:600;margin:28px 0 15px}
+#interrupted-blog .df-page .prose a{color:var(--df-detail-red);text-decoration:underline;text-underline-offset:3px}
+#interrupted-blog .df-page .prose img{max-width:100%;height:auto}
+#interrupted-blog .df-page .prose pre{padding:16px;background:#e6e3d9;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.7}
+#interrupted-blog .df-page .prose code{font-family:Consolas,monospace;font-size:.9em}
+#interrupted-blog .df-page .prose blockquote{margin:24px 0;padding-left:20px;border-left:3px solid var(--df-red);color:#55534d}
+#interrupted-blog .df-page .prose table{width:100%;border-collapse:collapse;font-size:14px}
+#interrupted-blog .df-page .prose td,#interrupted-blog .df-page .prose th{padding:8px;border-bottom:1px solid #b6b2a7;text-align:left;overflow-wrap:anywhere}
+#interrupted-blog .post-end{display:none}
+#interrupted-blog .df-archive-bits{margin-top:90px;scroll-margin-top:30px}
+#interrupted-blog .df-archive-bits h2{font-size:clamp(30px,5cqw,50px);font-weight:600;letter-spacing:-.055em;margin:0 0 35px}
+#interrupted-blog .df-site .df-bit-list small{font-size:12px}
+@media(max-width:650px){
+  #interrupted-blog .df-header nav a{min-height:40px;font-size:12px}
+  #interrupted-blog .df-site .df-note-first strong{font-size:29px}
+  #interrupted-blog .df-site .df-note-second strong{font-size:27px}
+  #interrupted-blog .post-description,#interrupted-blog .df-page .prose{margin-left:0!important}
+  #interrupted-blog .df-page .prose{font-size:16px;line-height:1.95}
+  #interrupted-blog .df-page .prose h2{font-size:23px}
+  #interrupted-blog .df-archive-bits{margin-top:65px}
+}
+@media(pointer:coarse){#interrupted-blog .df-header nav a,#interrupted-blog .df-page .post-header .back-link{min-height:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+</style>
 </head>
 <body>
-  <div class="site-shell">
-    <header class="site-header">
-      <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">字</span><span>{{ site.title }}</span></a>
-      <nav class="site-nav" aria-label="主导航">
-        <a href="{{ '/' | relative_url }}">首页</a>
-        <a href="{{ '/archive/' | relative_url }}">文章</a>
-        <a href="{{ '/about/' | relative_url }}">关于</a>
+<div id="interrupted-blog" aria-label="冰雪艾琳的个人博客">
+  <div class="df-site" data-joined="false">
+    <a class="df-skip" href="#main-content">跳到正文</a>
+    <header class="df-header">
+      <a class="df-name" href="{{ '/' | relative_url }}">冰雪艾琳<span aria-hidden="true">／</span></a>
+      <nav aria-label="主导航">
+        <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>写过的</a>
+        <a href="{{ '/archive/' | relative_url }}#bits">零碎</a>
+        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>这里</a>
       </nav>
     </header>
-    <main id="main-content">{{ content }}</main>
-    <footer class="site-footer"><span>慢慢写，慢慢读。</span><span>© {{ site.time | date: "%Y" }} {{ site.title }}</span></footer>
-  </div>
+    {% if page.url == '/' %}
+    <main class="df-home" id="main-content">
+
+      <section class="df-opening" aria-label="刚才，说到哪了？">
+        <div class="df-red-plane" aria-hidden="true"><span></span></div>
+        <div class="df-black-plane" aria-hidden="true"></div>
+        <div class="df-connecting-line" aria-hidden="true"></div>
+        <h1 aria-label="刚才，说到哪了？"><span class="df-word df-word-first" aria-hidden="true">刚才<span class="df-comma">，</span></span><span class="df-word df-word-middle" aria-hidden="true">说到</span><span class="df-word df-word-last" aria-hidden="true">哪了<span class="df-question">？</span></span></h1>
+        <span class="df-missing" aria-hidden="true">（中间漏了一段）</span>
+        <div class="df-opening-aside"><p>脑子已经跳到下一句了。<br>这句还在。</p><a class="df-text-link" href="{{ "/archive/" | relative_url }}">从这里接着看 <span aria-hidden="true">↗</span></a></div>
+        <div class="df-rejoin"><span class="df-rejoin-note" aria-live="polite">我想想。</span><button class="cursor-interaction" type="button" data-join aria-label="把这句话接上" aria-pressed="false"><span class="df-join-label">接上这句</span><span aria-hidden="true">↗</span></button></div>
+        <p class="df-leftover" aria-hidden="true">刚才那句，<br><span>先留在这里。</span></p>
+      </section>
+
+      <section class="df-written" aria-labelledby="df-written-title">
+  <h2 id="df-written-title">写过的<span aria-hidden="true">。</span></h2>
+  {% assign first_post = site.posts | first %}
+  {% assign second_post = site.posts[1] %}
+  {% if first_post %}
+  <a class="df-note df-note-first" href="{{ first_post.url | relative_url }}"><time class="df-note-date" datetime="{{ first_post.date | date_to_xmlschema }}">{{ first_post.date | date: "%m.%d" }}</time><strong>{{ first_post.title | escape }}</strong><span class="df-note-excerpt">{{ first_post.description | default: first_post.excerpt | strip_html | strip_newlines | truncate: 65 }}</span><span class="df-note-arrow" aria-hidden="true">↗</span></a>
+  {% else %}
+  <a class="df-note df-note-first" href="{{ '/archive/' | relative_url }}"><strong>这里先空着。</strong></a>
+  {% endif %}
+  <a class="df-loose-link" href="{{ '/archive/' | relative_url }}#bits"><span>还有几句</span><span class="df-offset-text">没接上的</span><span aria-hidden="true">↘</span></a>
+  {% if second_post %}
+  <a class="df-note df-note-second" href="{{ second_post.url | relative_url }}"><time class="df-note-date" datetime="{{ second_post.date | date_to_xmlschema }}">{{ second_post.date | date: "%m.%d" }}</time><strong>{{ second_post.title | escape }}<span aria-hidden="true">。</span></strong><span class="df-note-excerpt">{{ second_post.description | default: second_post.excerpt | strip_html | strip_newlines | truncate: 65 }}</span><span class="df-note-arrow" aria-hidden="true">↗</span></a>
+  {% endif %}
+</section>
+    </main>
+    {% elsif page.url == '/about/' %}
+    <main class="df-page" id="main-content">
+      <a class="df-back" href="{{ '/' | relative_url }}">回到刚才 <span aria-hidden="true">↖</span></a>
+      <h1>冰雪艾琳。</h1>
+      <div class="df-reading"><p>这里放一些写过的东西。</p><p>没写完的也在。</p><p>暂时就这些。</p></div>
+    </main>
+    {% elsif page.url == '/archive/' %}
+    <main class="df-page" id="main-content">
+      <a class="df-back" href="{{ '/' | relative_url }}">回到刚才 <span aria-hidden="true">↖</span></a>
+      <h1>写过的。</h1>
+      <p class="df-page-subtitle">有的写完了。</p>
+      <div class="df-list">
+        {% for post in site.posts %}
+        <a href="{{ post.url | relative_url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time><strong>{{ post.title | escape }}</strong><span aria-hidden="true">↗</span></a>
+        {% else %}<p>这儿还空着。</p>{% endfor %}
+      </div>
+      <section class="df-archive-bits" id="bits" aria-labelledby="df-bits-title">
+        <h2 id="df-bits-title">没接上的几句。</h2>
+        <div class="df-bit-list"><article><small>刚才</small><p>脑子已经跳到下一句了。</p></article><article><small>然后</small><p>等一下。<br>刚才想说什么？</p></article><article><small>还有</small><p>这个问题，<br>先放着。</p></article></div>
+      </section>
+    </main>
+    {% elsif page.url == '/404.html' %}
+    <main class="df-page" id="main-content"><a class="df-back" href="{{ '/' | relative_url }}">回到刚才 <span aria-hidden="true">↖</span></a><h1>这页没接上。</h1><div class="df-reading"><p>404。<br>换个地方看看。</p></div></main>
+    {% else %}
+    <main class="df-page" id="main-content">{{ content }}</main>
+    {% endif %}
+<footer class="df-footer">
+      <div class="df-footer-line"><span>冰雪艾琳</span><span class="df-end-text">暂时写到这里<button class="df-fullstop cursor-interaction" type="button" data-orange aria-label="翻一下句号" aria-expanded="false" aria-controls="df-orange-pocket"><span aria-hidden="true"></span></button></span><button class="df-reverse cursor-interaction" type="button" data-shop aria-expanded="false" aria-controls="df-shop-pocket">背面 <span aria-hidden="true">↗</span></button></div>
+      <aside id="df-orange-pocket" class="df-pocket df-orange-pocket" aria-label="句号背后" hidden>
+        <div class="df-orange-drawing" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div><p>对，是橙子。</p><p>吃完再接着写。</p><button class="df-text-link cursor-interaction" type="button" data-orange>收起来</button></div>
+      </aside>
+      <aside id="df-shop-pocket" class="df-pocket df-shop-pocket" aria-label="纸背上的店名" hidden>
+        <div class="df-shop-slip"><span class="df-shop-small">名字先写好了</span><strong>ARINE<br>FROST<span aria-hidden="true">.</span></strong><div class="df-slip-line"></div><p>店还没开。<br>先留个位置。</p><span class="df-shop-footnote">地址也还没有。</span></div><button class="df-fold-back cursor-interaction" type="button" data-shop>折回去 <span aria-hidden="true">↙</span></button>
+      </aside>
+    </footer>
+</div>
+</div>
+<script>
+
+(function(){
+  const root=document.getElementById('interrupted-blog');if(!root)return;
+  const site=root.querySelector('.df-site');
+  const state={joined:false,orange:false,shop:false};
+  try{state.joined=sessionStorage.getItem('bingxue-joined')==='true';}catch(error){}
+  function render(){
+    site.dataset.joined=String(state.joined);
+    const join=root.querySelector('[data-join]');
+    if(join){
+      join.setAttribute('aria-pressed',String(state.joined));
+      join.setAttribute('aria-label',state.joined?'让这句话岔开':'把这句话接上');
+      root.querySelector('.df-join-label').textContent=state.joined?'又岔开了':'接上这句';
+      root.querySelector('.df-rejoin-note').textContent=state.joined?'然后呢。':'我想想。';
+      root.querySelector('.df-missing').textContent=state.joined?'（接上了）':'（中间漏了一段）';
+    }
+    root.querySelector('#df-orange-pocket').hidden=!state.orange;
+    root.querySelector('#df-shop-pocket').hidden=!state.shop;
+    root.querySelector('.df-fullstop').setAttribute('aria-expanded',String(state.orange));
+    root.querySelector('.df-reverse').setAttribute('aria-expanded',String(state.shop));
+  }
+  render();
+  root.addEventListener('click',function(event){
+    const button=event.target.closest('[data-join],[data-orange],[data-shop]');if(!button||!root.contains(button))return;
+    if(button.hasAttribute('data-join')){state.joined=!state.joined;try{sessionStorage.setItem('bingxue-joined',String(state.joined));}catch(error){}}
+    else if(button.hasAttribute('data-orange')){state.orange=!state.orange;if(state.orange)state.shop=false;}
+    else if(button.hasAttribute('data-shop')){state.shop=!state.shop;if(state.shop)state.orange=false;}
+    render();
+    if(button.hasAttribute('data-orange')&&!state.orange)root.querySelector('.df-fullstop').focus();
+    if(button.hasAttribute('data-shop')&&!state.shop)root.querySelector('.df-reverse').focus();
+  });
+})();
+
+</script>
 </body>
 </html>
