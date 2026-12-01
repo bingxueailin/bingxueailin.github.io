@@ -11,3 +11,13 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+collections:
+  guests:
+    output: true
+    permalink: /friends/:name/
+defaults:
+  - scope:
+      path: ""
+      type: guests
+    values:
+      layout: guest
