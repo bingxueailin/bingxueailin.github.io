@@ -523,17 +523,10 @@
 }
 
 /* Revision 12: pure white paper with restrained cyan construction marks. */
-html,body{background:#fff;color-scheme:light}
-#ice-snow-keys,#ice-snow-keys .df-site{--paper:#fff;--surface:#fff;--df-paper:#fff;background:#fff}
+html,body{background:#f0f7ff;color-scheme:light}
+#ice-snow-keys,#ice-snow-keys .df-site{--paper:#f0f7ff;--surface:#f0f7ff;--df-paper:#f0f7ff;background:#f0f7ff}
 #ice-snow-keys .ab-discovery,#ice-snow-keys .rq-dialogue{background:#fff;border-top:1px solid #e5e9ec;border-bottom:1px solid #e5e9ec}
 #ice-snow-keys .ed-marisa-sprite{filter:drop-shadow(-3px 2px 0 white)}
-#ice-snow-keys .ed-slice{transform-box:view-box;transform-origin:center}
-#ice-snow-keys .ed-slice-hat{transform:translate(19px,-10px) rotate(-2deg)}
-#ice-snow-keys .ed-slice-body{transform:translate(-13px,0)}
-#ice-snow-keys .ed-slice-hem{transform:translate(14px,8px) rotate(1deg)}
-#ice-snow-keys [data-mode="bits"] .ed-slice-hat{transform:translate(-16px,-8px) rotate(2deg)}
-#ice-snow-keys [data-mode="bits"] .ed-slice-body{transform:translate(12px,0)}
-#ice-snow-keys [data-mode="bits"] .ed-slice-hem{transform:translate(-10px,10px)}
 #ice-snow-keys .ed-marisa-ring{border-color:var(--op-cyan);border-width:2px;clip-path:polygon(0 0,100% 0,100% 70%,0 100%)}
 #ice-snow-keys .ed-cyan-tape{position:absolute;z-index:2;width:90px;height:8px;right:5%;top:35%;background:var(--op-cyan);transform:rotate(-16deg);box-shadow:0 4px 0 #fff}
 #ice-snow-keys .ed-cyan-corner{position:absolute;left:-4%;bottom:17%;width:24px;height:24px;border-left:4px solid var(--op-cyan);border-bottom:4px solid var(--op-cyan);transform:rotate(-12deg)}
@@ -544,4 +537,212 @@ html,body{background:#fff;color-scheme:light}
 @media(max-width:650px){
  #ice-snow-keys .ed-cyan-tape{width:58px;height:6px;right:2%;top:36%}
  #ice-snow-keys .ed-cyan-corner{width:18px;height:18px;left:0}
+}
+
+/* Revision 13 preview: a complete figure in a displaced geometric construction. */
+#ice-snow-keys .ed-marisa-sprite{z-index:3;filter:drop-shadow(-3px 2px 0 white)}
+#ice-snow-keys .ed-marisa-cut{z-index:0}
+#ice-snow-keys .ed-marisa-ring{z-index:1;left:-15%;top:3%;width:260px;height:260px;border-width:1px;clip-path:polygon(0 0,100% 0,100% 62%,0 100%)}
+#ice-snow-keys .ed-offset-plane{position:absolute;z-index:0;left:-7%;top:13%;width:27px;height:150px;background:var(--df-ink);transform:rotate(14deg);clip-path:polygon(0 0,100% 8%,100% 100%,0 92%)}
+#ice-snow-keys .ed-offset-outline{position:absolute;z-index:1;left:-13%;top:36%;width:110px;height:132px;border:1px solid var(--df-ink);transform:rotate(-14deg);clip-path:polygon(0 0,100% 0,100% 45%,60% 45%,60% 100%,0 100%)}
+#ice-snow-keys .ed-offset-rule{position:absolute;z-index:1;left:-10%;right:-9%;top:61%;height:8px;background:white;transform:rotate(-11deg)}
+#ice-snow-keys .ed-cyan-tape{z-index:2;left:-8%;right:auto;top:auto;bottom:12%;width:94px;height:10px;box-shadow:0 4px 0 white;transform:rotate(-12deg)}
+#ice-snow-keys .ed-cyan-corner{z-index:2;left:7%;bottom:6%;transform:rotate(-12deg)}
+#ice-snow-keys [data-mode="bits"] .ed-offset-plane{transform:translate(-6px,8px) rotate(-9deg)}
+#ice-snow-keys [data-mode="bits"] .ed-offset-outline{transform:translate(-12px,-15px) rotate(9deg)}
+#ice-snow-keys [data-mode="bits"] .ed-offset-rule{transform:rotate(8deg);top:58%}
+#ice-snow-keys [data-mode="bits"] .ed-cyan-tape{transform:translate(-7px,-6px) rotate(8deg)}
+@media(max-width:650px){
+ #ice-snow-keys .ed-marisa-ring{width:195px;height:195px;left:-8%;top:10%}
+ #ice-snow-keys .ed-offset-plane{left:-3%;width:17px;height:110px;top:19%}
+ #ice-snow-keys .ed-offset-outline{width:75px;height:100px;left:-8%;top:38%}
+ #ice-snow-keys .ed-cyan-tape{width:59px;height:7px;left:-3%;bottom:12%}
+}
+/* Keep all graphic breaks outside the figure's body. */
+#ice-snow-keys .ed-offset-rule{left:-22%;right:auto;top:62%;width:118px;height:1px;background:var(--df-ink);transform:rotate(-14deg)}
+#ice-snow-keys [data-mode="bits"] .ed-offset-rule{left:-18%;top:65%;transform:rotate(11deg);width:105px}
+@media(max-width:650px){
+ #ice-snow-keys .ed-offset-rule{left:-17%;width:72px}
+ #ice-snow-keys [data-mode="bits"] .ed-offset-rule{left:-14%;width:65px}
+}
+
+/* Revision 14 preview: the character herself is built from geometric planes. */
+#ice-snow-keys .ed-marisa-pose{width:100%;height:100%;object-fit:contain;object-position:center bottom;right:0}
+#ice-snow-keys .ed-marisa-sprite{width:350px;height:430px;right:0;bottom:-12px;filter:drop-shadow(-2px 2px 0 white)}
+#ice-snow-keys .ed-offset-plane,#ice-snow-keys .ed-offset-outline,#ice-snow-keys .ed-offset-rule{display:none}
+#ice-snow-keys .ed-marisa-cut{inset:28px -20px 25px -8px}
+#ice-snow-keys .ed-cyan-tape{left:-5%;bottom:11%;width:75px}
+#ice-snow-keys .ed-cyan-corner{left:9%;bottom:5%}
+@media(max-width:650px){
+ #ice-snow-keys .ed-marisa-sprite{width:270px;height:360px;right:-25px;bottom:-8px}
+ #ice-snow-keys .ed-cyan-tape{width:55px;left:0}
+}
+
+/* Revision 15 preview: three small character vignettes, each fitted to its page. */
+#ice-snow-keys .ed-profile-marisa{position:absolute;right:-3px;top:32px;width:clamp(130px,22cqw,220px);height:220px;object-fit:contain;object-position:right bottom;z-index:0;pointer-events:none}
+#ice-snow-keys .ab-intro:has(.ed-profile-marisa) .ab-title{z-index:1}
+#ice-snow-keys .ab-intro:has(.ed-profile-marisa) :is(.ab-wedge,.ab-grid){display:none}
+#ice-snow-keys .ed-post-marisa{position:absolute;right:-6px;top:-15px;width:clamp(140px,23cqw,260px);height:245px;object-fit:contain;object-position:right center}
+#ice-snow-keys .post-header-geometry:has(.ed-post-marisa) :is(i,b){display:none}
+#ice-snow-keys .ed-wait-marisa{position:absolute;right:0;bottom:-5px;width:110px;height:145px;object-fit:contain;object-position:right bottom;pointer-events:none}
+@media(min-width:901px){
+ #ice-snow-keys .ed-profile-marisa{right:2%;top:14px;height:240px}
+ #ice-snow-keys .ed-post-marisa{right:4%;height:255px;top:-20px}
+}
+@media(max-width:650px){
+ #ice-snow-keys .ed-profile-marisa{width:clamp(92px,28cqw,135px);height:170px;top:52px;right:-5px}
+ #ice-snow-keys .ed-post-marisa{width:clamp(98px,25cqw,145px);height:150px;top:-2px;right:-10px}
+ #ice-snow-keys .ed-wait-marisa{width:clamp(48px,15cqw,70px);height:100px;right:-5px;bottom:-3px}
+}
+
+/* Revision 16 preview: larger silhouettes; tight spaces use upper-body framing. */
+#ice-snow-keys .ed-switch-stage{min-height:clamp(410px,41cqw,520px)}
+#ice-snow-keys .ed-marisa-sprite{width:clamp(350px,40cqw,490px);height:clamp(430px,43cqw,540px)}
+#ice-snow-keys .ed-profile-marisa{width:clamp(185px,29cqw,300px);height:245px;top:13px;right:0;object-fit:cover;object-position:center top}
+#ice-snow-keys .ed-post-marisa{width:clamp(175px,25cqw,275px);height:245px;top:-12px;right:0;object-fit:cover;object-position:center top}
+#ice-snow-keys .ed-wait-marisa{width:160px;height:130px;bottom:-5px;object-fit:cover;object-position:center 14%}
+@media(min-width:901px){
+ #ice-snow-keys .ed-profile-marisa{right:0;height:250px;top:7px}
+ #ice-snow-keys .ed-post-marisa{right:0;height:255px;top:-20px}
+}
+@media(max-width:650px){
+ #ice-snow-keys .ed-switch-stage{min-height:395px}
+ #ice-snow-keys .ed-marisa-sprite{width:285px;height:375px;right:-25px;bottom:-8px}
+ #ice-snow-keys .ed-profile-marisa{width:150px;height:175px;right:-8px;top:38px}
+ #ice-snow-keys .ed-post-marisa{width:clamp(110px,29cqw,165px);height:155px;right:-5px;top:-2px}
+ #ice-snow-keys .ed-wait-marisa{width:clamp(62px,20cqw,90px);height:100px;right:-5px;bottom:-3px}
+}
+/* Stronger upper-body framing without increasing the page's vertical length. */
+#ice-snow-keys .ed-profile-marisa{width:clamp(230px,31cqw,330px);height:220px;top:23px;object-position:center top}
+#ice-snow-keys .ed-post-marisa{height:clamp(165px,18cqw,225px);top:-10px}
+#ice-snow-keys .ed-wait-marisa{width:170px;height:130px;object-position:center 22%}
+@media(min-width:901px){
+ #ice-snow-keys .ed-profile-marisa{height:230px;top:15px}
+ #ice-snow-keys .ed-post-marisa{height:225px;top:-10px}
+}
+@media(max-width:650px){
+ #ice-snow-keys .ed-profile-marisa{width:170px;height:170px;top:46px;right:-8px}
+ #ice-snow-keys .ed-post-marisa{height:135px;top:4px}
+ #ice-snow-keys .ed-wait-marisa{width:clamp(68px,22cqw,95px);height:100px;object-position:center 18%}
+}
+#ice-snow-keys .ed-wait-marisa{object-position:center top}
+@media(min-width:901px){#ice-snow-keys .ed-wait-marisa{width:240px;height:165px;bottom:-5px}}
+
+/* Revision 17 preview: full-body character stages are part of the page grid. */
+#ice-snow-keys .ed-character-stage{position:relative;isolation:isolate;pointer-events:none;min-width:0}
+#ice-snow-keys .ed-character-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center bottom;z-index:2}
+#ice-snow-keys .ed-stage-red{position:absolute;inset:9% 1% 4% 0;background:var(--df-red);clip-path:polygon(17% 0,100% 8%,85% 100%,0 88%);transform:rotate(-5deg);z-index:0}
+#ice-snow-keys .ed-stage-ring{position:absolute;left:-7%;top:3%;width:75%;aspect-ratio:1;border:1px solid var(--op-cyan);border-radius:50%;clip-path:polygon(0 0,100% 0,100% 62%,0 100%);z-index:1}
+#ice-snow-keys .ed-stage-line{position:absolute;left:-6%;right:0;bottom:5%;height:15px;background:repeating-linear-gradient(0deg,var(--df-ink) 0 1px,transparent 1px 4px);transform:rotate(-12deg);z-index:0}
+#ice-snow-keys .ed-stage-cyan{position:absolute;width:21%;height:9px;background:var(--op-cyan);left:-4%;bottom:16%;transform:rotate(10deg);z-index:1}
+/* About: typography occupies its own column; the figure gets the full height. */
+#ice-snow-keys .ab-intro:has(.ed-profile-stage){min-height:500px;margin-top:15px;overflow:visible}
+#ice-snow-keys .ab-intro .ed-profile-stage{position:absolute;right:0;top:24px;width:44%;height:470px;z-index:0}
+#ice-snow-keys .df-about .ab-intro:has(.ed-profile-stage) .ab-title{width:55%;height:460px;z-index:1}
+#ice-snow-keys .ab-intro:has(.ed-profile-stage) .ab-ice{left:0;top:34px;font-size:clamp(68px,8cqw,110px)}
+#ice-snow-keys .ab-intro:has(.ed-profile-stage) .ab-snow{left:13%;top:170px;font-size:clamp(60px,7.6cqw,102px)}
+#ice-snow-keys .ab-intro:has(.ed-profile-stage) .ab-answer{left:3%;top:310px;font-size:clamp(25px,3.8cqw,48px);padding:10px 13px 13px}
+#ice-snow-keys .ab-intro:has(.ed-profile-stage) .ab-presence{top:-5px}
+#ice-snow-keys .ab-intro:has(.ed-profile-stage) .ab-assembly{display:none}
+/* Article: editorial headline and a large writing figure share one cover spread. */
+#ice-snow-keys .post-sheet .post-header.ed-post-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;min-height:480px;padding-bottom:21px}
+#ice-snow-keys .ed-post-copy{min-width:0;position:relative;z-index:2}
+#ice-snow-keys .post-sheet .ed-post-hero h1{max-width:none;font-size:clamp(39px,5.6cqw,68px)}
+#ice-snow-keys .ed-writing-stage{height:460px;width:100%;align-self:end}
+#ice-snow-keys .ed-writing-stage .ed-stage-red{transform:rotate(6deg);clip-path:polygon(4% 5%,100% 0,89% 100%,0 89%)}
+#ice-snow-keys .ed-writing-stage .ed-stage-cyan{bottom:22%;left:3%}
+/* Waiting: a full two-person tea scene, not a corner ornament. */
+#ice-snow-keys .rq-page{max-width:1120px;width:100%}
+#ice-snow-keys .rq-hero-layout{display:grid;grid-template-columns:.9fr 1.1fr;grid-template-rows:auto 1fr;gap:10px 34px;margin-top:15px;align-items:start}
+#ice-snow-keys .rq-hero-layout>.rq-header{grid-column:1;grid-row:1;margin:0;padding:14px 0 18px}
+#ice-snow-keys .rq-hero-layout>.rq-copy{grid-column:1;grid-row:2;min-width:0}
+#ice-snow-keys .rq-hero-layout>.ed-tea-stage{grid-column:2;grid-row:1 / span 2;height:510px;align-self:center}
+#ice-snow-keys .rq-hero-layout .rq-title-row{gap:15px}
+#ice-snow-keys .rq-hero-layout .rq-orb{width:55px}
+#ice-snow-keys .df-page .rq-hero-layout h1{font-size:clamp(29px,3.7cqw,46px)}
+#ice-snow-keys .rq-hero-layout .rq-dialogue{margin-top:8px}
+#ice-snow-keys .rq-hero-layout .rq-dialogue p{font-size:17px;line-height:1.8}
+#ice-snow-keys .rq-hero-layout .rq-offering-row{gap:12px;margin-top:15px}
+#ice-snow-keys .rq-hero-layout .rq-controls{gap:10px;flex-direction:column;align-items:flex-start}
+#ice-snow-keys .rq-hero-layout .rq-shrine{flex-basis:140px}
+#ice-snow-keys .ed-tea-stage .ed-stage-red{inset:12% 0 6% -2%;transform:rotate(7deg)}
+#ice-snow-keys .ed-tea-stage .ed-stage-cyan{left:2%;bottom:12%}
+@media(min-width:901px){
+ #ice-snow-keys .ab-intro:has(.ed-profile-stage){min-height:540px}
+ #ice-snow-keys .ab-intro .ed-profile-stage{height:510px;width:46%}
+ #ice-snow-keys .df-about .ab-intro:has(.ed-profile-stage) .ab-title{height:500px}
+ #ice-snow-keys .ab-intro:has(.ed-profile-stage) .ab-snow{top:185px}
+ #ice-snow-keys .ab-intro:has(.ed-profile-stage) .ab-answer{top:350px}
+ #ice-snow-keys .ed-writing-stage{height:510px}
+}
+@media(max-width:900px){
+ #ice-snow-keys .rq-hero-layout{grid-template-columns:1fr;grid-template-rows:auto;gap:12px}
+ #ice-snow-keys .rq-hero-layout>.rq-header{grid-column:1;grid-row:1}
+ #ice-snow-keys .rq-hero-layout>.ed-tea-stage{grid-column:1;grid-row:2;height:clamp(330px,66cqw,470px);width:100%;max-width:700px;justify-self:center}
+ #ice-snow-keys .rq-hero-layout>.rq-copy{grid-column:1;grid-row:3}
+ #ice-snow-keys .df-page .rq-hero-layout h1{font-size:clamp(29px,5.4cqw,44px)}
+ #ice-snow-keys .rq-hero-layout .rq-controls{flex-direction:row}
+}
+@media(max-width:650px){
+ #ice-snow-keys .ab-intro:has(.ed-profile-stage){min-height:0;padding-bottom:8px}
+ #ice-snow-keys .df-about .ab-intro:has(.ed-profile-stage) .ab-title{width:100%;height:260px}
+ #ice-snow-keys .ab-intro:has(.ed-profile-stage) .ab-ice{left:0;top:25px;font-size:68px}
+ #ice-snow-keys .ab-intro:has(.ed-profile-stage) .ab-snow{left:25%;top:100px;font-size:60px}
+ #ice-snow-keys .ab-intro:has(.ed-profile-stage) .ab-answer{left:1%;top:188px;font-size:clamp(24px,7cqw,32px)}
+ #ice-snow-keys .ab-intro .ed-profile-stage{position:relative;top:auto;right:auto;width:90%;height:440px;margin:-8px 0 0 auto}
+ #ice-snow-keys .post-sheet .post-header.ed-post-hero{grid-template-columns:1fr;gap:20px;min-height:0;padding-bottom:15px}
+ #ice-snow-keys .post-sheet .ed-post-hero h1{font-size:clamp(38px,10cqw,53px)}
+ #ice-snow-keys .ed-writing-stage{width:90%;height:430px;justify-self:end}
+ #ice-snow-keys .rq-hero-layout>.ed-tea-stage{height:340px}
+ #ice-snow-keys .df-page .rq-hero-layout h1{font-size:clamp(24px,6.7cqw,36px)}
+ #ice-snow-keys .rq-hero-layout .rq-orb{width:48px}
+ #ice-snow-keys .rq-hero-layout .rq-title-row{gap:12px}
+ #ice-snow-keys .rq-hero-layout .rq-controls{flex-direction:column}
+}
+
+/* Keep Reimu's red bow against white and let the scene fill the right column. */
+#ice-snow-keys .rq-hero-layout>.ed-tea-stage{height:450px}
+#ice-snow-keys .ed-tea-stage .ed-stage-red{inset:47% 0 4% 0;transform:rotate(7deg)}
+@media(max-width:900px){#ice-snow-keys .rq-hero-layout>.ed-tea-stage{height:clamp(300px,56cqw,420px)}}
+@media(max-width:650px){#ice-snow-keys .rq-hero-layout>.ed-tea-stage{height:280px}}
+
+/* Revision 19: a compact left-figure / right-identity spread. */
+#ice-snow-keys{--ed-yellow:#f5cf54}
+#ice-snow-keys .df-home .op-half-circle{background:radial-gradient(var(--df-ink) 1.3px,transparent 1.7px) 0 0/7px 7px,var(--ed-yellow)}
+#ice-snow-keys .df-home .op-star-button{color:var(--ed-yellow)!important}
+#ice-snow-keys .df-home .op-offset-box::after{background:var(--ed-yellow)}
+#ice-snow-keys .df-home .df-rejoin button{box-shadow:inset 0 -7px 0 var(--ed-yellow)}
+#ice-snow-keys .ab-intro.ab-compact{display:grid;grid-template-columns:45% 1fr;gap:12px 6%;min-height:0;margin-top:14px;padding:8px 0 24px;align-items:center}
+#ice-snow-keys .ab-compact .ab-kicker{grid-column:1 / -1;margin:0 0 8px}
+#ice-snow-keys .ab-intro.ab-compact .ed-profile-stage{position:relative;left:auto;right:auto;top:auto;width:100%;height:420px;margin:0;grid-column:1;grid-row:2;align-self:center}
+#ice-snow-keys .ab-identity{grid-column:2;grid-row:2;min-width:0;padding:12px 0 0}
+#ice-snow-keys .df-about .ab-intro.ab-compact .ab-title{display:flex;flex-direction:column;align-items:flex-start;gap:8px;width:100%;height:auto;margin:0 0 24px}
+#ice-snow-keys .ab-intro.ab-compact .ab-title>span{position:relative;left:auto;top:auto;max-width:100%}
+#ice-snow-keys .ab-intro.ab-compact .ab-ice{font-size:clamp(58px,7.4cqw,94px);line-height:.95;transform:rotate(-7deg)}
+#ice-snow-keys .ab-intro.ab-compact .ab-snow{font-size:clamp(54px,6.9cqw,86px);line-height:1;margin:0 0 10px 17%;transform:rotate(5deg)}
+#ice-snow-keys .ab-intro.ab-compact .ab-answer{font-size:clamp(25px,4cqw,47px);padding:9px 13px 11px;transform:rotate(-3deg)}
+#ice-snow-keys .ab-identity .ab-profile{border:0;padding:0;margin:0}
+#ice-snow-keys .ab-identity .ab-profile dl{display:grid;grid-template-columns:1fr;gap:13px}
+#ice-snow-keys .ab-identity .ab-player{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+#ice-snow-keys .ab-identity .ab-profile dt{font-size:14px;margin:0;flex-shrink:0}
+#ice-snow-keys .ab-identity .ab-player dd{font:700 clamp(30px,3.7cqw,44px)/1.2 "Noto Serif SC","Songti SC",serif;margin:0}
+#ice-snow-keys .ab-identity .ab-passive{border:0;padding:0;display:flex;gap:14px;align-items:baseline}
+#ice-snow-keys .ab-identity .ab-passive::before{display:none}
+#ice-snow-keys .ab-identity .ab-passive dd{font-size:15px;line-height:1.6}
+#ice-snow-keys .ab-intro.ab-compact .ab-presence{top:-1px}
+@media(max-width:650px){
+ #ice-snow-keys .ab-intro.ab-compact{grid-template-columns:43% 1fr;gap:9px 5%;padding-bottom:20px}
+ #ice-snow-keys .ab-intro.ab-compact .ed-profile-stage{height:300px;width:112%;margin-left:-7%}
+ #ice-snow-keys .ab-identity{padding-top:6px}
+ #ice-snow-keys .df-about .ab-intro.ab-compact .ab-title{gap:6px;margin-bottom:18px}
+ #ice-snow-keys .ab-intro.ab-compact .ab-ice{font-size:clamp(36px,10cqw,58px)}
+ #ice-snow-keys .ab-intro.ab-compact .ab-snow{font-size:clamp(32px,9cqw,54px);margin:0 0 7px 7%}
+ #ice-snow-keys .ab-intro.ab-compact .ab-answer{font-size:clamp(17px,4.9cqw,29px);padding:7px 7px 9px}
+ #ice-snow-keys .ab-identity .ab-player{gap:4px 9px}
+ #ice-snow-keys .ab-identity .ab-profile dl{gap:10px}
+ #ice-snow-keys .ab-identity .ab-profile dt{font-size:13px}
+ #ice-snow-keys .ab-identity .ab-player dd{font-size:clamp(24px,6.5cqw,35px)}
+ #ice-snow-keys .ab-identity .ab-passive{display:block}
+ #ice-snow-keys .ab-identity .ab-passive dd{font-size:14px;line-height:1.6;margin-top:3px}
+ #ice-snow-keys .ab-compact .ab-kicker{font-size:10px;margin-bottom:12px}
 }
