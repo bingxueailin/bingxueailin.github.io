@@ -612,10 +612,12 @@
 #ice-snow-keys .df-name.pk-name{position:relative;display:block;width:245px;flex:0 0 245px;height:76px;transform:none;white-space:normal;letter-spacing:normal;font-weight:400!important}
 #ice-snow-keys .pk-name>span{position:absolute;padding:0;color:var(--df-ink);font-weight:400}
 #ice-snow-keys .pk-name .pk-ice{left:0;top:-2px;font:900 48px/1 var(--op-sans);letter-spacing:-.09em;transform:rotate(-4deg);z-index:2}
-#ice-snow-keys .pk-name .pk-snow{left:58px;top:15px;color:#fff;-webkit-text-stroke:1px var(--df-ink);font:900 43px/1 var(--op-serif);letter-spacing:-.09em;transform:rotate(7deg);z-index:3}
-#ice-snow-keys .pk-name .pk-name-cut{left:31px;top:30px;width:166px;height:6px;background:var(--df-red);transform:rotate(-14deg);z-index:1}
+#ice-snow-keys .pk-name .pk-snow{left:78px;top:15px;color:#fff;-webkit-text-stroke:1px var(--df-ink);font:900 43px/1 var(--op-serif);letter-spacing:-.09em;transform:rotate(7deg);z-index:3}
+#ice-snow-keys .pk-name .pk-name-cut{left:31px;top:30px;width:188px;height:6px;background:var(--df-red);transform:rotate(-14deg);z-index:1}
 #ice-snow-keys .pk-name .pk-handle{left:7px;top:59px;font:400 11px/1.2 Arial,sans-serif;letter-spacing:.11em;transform:rotate(-2deg)}
-#ice-snow-keys .pk-name .pk-flake{left:190px;top:2px;width:29px;height:29px;color:var(--df-ink);transform:rotate(17deg)}
+#ice-snow-keys .pk-name .pk-flake{left:219px;top:0;width:29px;height:29px;color:var(--df-ink);transform:rotate(17deg)}
+#ice-snow-keys .pk-name .pk-question{display:inline-block;font-family:var(--op-serif);font-size:.65em;letter-spacing:-.22em;vertical-align:.08em;-webkit-text-stroke:0;color:var(--df-red)}
+#ice-snow-keys .pk-name .pk-snow .pk-question{color:var(--df-ink)}
 #ice-snow-keys .pk-flake svg{display:block;width:29px;height:29px;stroke-width:1.5}
 #ice-snow-keys .pk-flake-glyph{display:block;font:400 29px/1 "Segoe UI Symbol",Arial,sans-serif}
 #ice-snow-keys .pk-flake:has(svg) .pk-flake-glyph{display:none}
@@ -885,8 +887,18 @@ html{scroll-behavior:smooth}
 }
 
   </style>
-<link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}?v=20261201k">
-<script defer src="{{ '/assets/js/editorial.js' | relative_url }}?v=20261201k"></script>
+<link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}?v=20261201nowrap">
+<script defer src="{{ '/assets/js/editorial.js' | relative_url }}?v=20261201reset"></script>
+<link rel="stylesheet" href="{{ '/assets/css/friends.css' | relative_url }}?v=20261201directory">
+<script defer src="{{ '/assets/js/friends.js' | relative_url }}?v=20261201reset"></script>
+<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}?v=20261201directory">
+<script defer src="{{ '/assets/js/recent.js' | relative_url }}?v=20261201directory"></script>
+<link rel="stylesheet" href="{{ '/assets/css/shop.css' | relative_url }}?v=20261201shopreset">
+<script defer src="{{ '/assets/js/shop.js' | relative_url }}?v=20261201shopreset"></script>
+<link rel="stylesheet" href="{{ '/assets/css/encore-magic.css' | relative_url }}?v=20261201reimu38">
+<script defer src="{{ '/assets/js/encore-magic.js' | relative_url }}?v=20261201reimu38"></script>
+<link rel="stylesheet" href="{{ '/assets/css/band.css' | relative_url }}?v=20261201bandrock">
+<script defer src="{{ '/assets/js/band.js' | relative_url }}?v=20261201bandrock"></script>
 </head>
 <body>
 <div id="ice-snow-keys" aria-label="bingxueailin 的个人博客">
@@ -894,13 +906,9 @@ html{scroll-behavior:smooth}
     <a class="df-skip" href="#main-content">跳到正文</a>
 <header class="df-header">
       <a class="df-name pk-name cursor-interaction" href="{{ "/" | relative_url }}" aria-label="bingxueailin，回到首页">
-        <span class="pk-name-cut" aria-hidden="true"></span><span class="pk-ice" aria-hidden="true">ice</span><span class="pk-snow" aria-hidden="true">snow</span><span class="pk-flake" aria-hidden="true"><span class="pk-flake-glyph">❄</span></span><span class="pk-handle" aria-hidden="true">bingxueailin</span>
+        <span class="pk-name-cut" aria-hidden="true"></span><span class="pk-ice" aria-hidden="true">ice<span class="pk-question">？</span></span><span class="pk-snow" aria-hidden="true">snow<span class="pk-question">？</span></span><span class="pk-flake" aria-hidden="true"><span class="pk-flake-glyph">❄</span></span><span class="pk-handle" aria-hidden="true">bingxueailin！</span>
       </a>
-      <nav aria-label="主导航">
-        <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>写过的</a>
-        <a href="{{ '/archive/' | relative_url }}#bits">零碎</a>
-        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>关于我</a>
-      </nav>
+      <nav aria-label="主导航"><a class="df-directory-tag" href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>目录</a></nav>
     </header>
     {% if page.url == '/' %}
 <main class="df-home" id="main-content">
@@ -925,55 +933,21 @@ html{scroll-behavior:smooth}
         <button class="op-nine-holes op-secret cursor-interaction" type="button" data-egg="muse" aria-label="纸上的九个孔" aria-expanded="false" aria-controls="cp-window-muse"><span aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span></button>
         <button class="op-star-button op-secret cursor-interaction" type="button" data-egg="marisa" aria-label="纸角的星星" aria-expanded="false" aria-controls="cp-window-marisa"><span aria-hidden="true">✦</span></button>
         <button class="op-point-stick op-secret cursor-interaction" type="button" data-egg="mahjong" aria-label="横着的那一根" aria-expanded="false" aria-controls="cp-window-mahjong"><span aria-hidden="true"><b></b></span></button>
-        <button class="op-voice-mark op-secret cursor-interaction" type="button" data-egg="voice" aria-label="页边的声音" aria-expanded="false" aria-controls="cp-window-voice"><span class="op-wave" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span><span aria-hidden="true">嗯——</span></button>
+        <button class="op-voice-mark op-secret cursor-interaction" type="button" data-egg="voice" aria-label="页边的排练室" aria-expanded="false" aria-controls="cp-window-voice"><span class="op-wave" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span><span aria-hidden="true">嗯——</span></button>
               <button class="pk-orange-trigger op-secret cursor-interaction" type="button" data-egg="orange" aria-label="条纹里的橙子" aria-expanded="false" aria-controls="cp-window-orange"><span class="pk-orange-mark" aria-hidden="true"><svg viewBox="0 0 44 40" focusable="false"><path class="pk-citrus-mass" d="M4 19h28a14 14 0 0 1-28 0Z"/><path class="pk-citrus-cut" d="m15 18-7 17h4l8-17Z"/><path class="pk-citrus-arc" d="M24 3a14 14 0 0 1 14 14H24Z"/><path class="pk-citrus-lines" d="M5 5h11M2 10h14M0 15h13"/><path class="pk-citrus-sliver" d="m37 25 3 1-4 11-3-1Z"/></svg></span></button>
         <section class="cp-window cp-window-muse" data-window="muse" id="cp-window-muse" role="dialog" aria-modal="false" aria-label="μ’s / 九个人" hidden>
           <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="muse" aria-label="移动μ’s / 九个人小窗">μ’s / 九个人</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="muse" aria-label="关闭μ’s / 九个人小窗">收起 ↗</button></header>
-<article class="cp-leaf cp-muse" data-panel="muse" aria-labelledby="cp-muse-heading">
-            <div class="cp-copy"><p class="cp-overline">μ’sic Forever</p><h2 id="cp-muse-heading">九个人。</h2><p>这次一个也没少。</p><div class="cp-muse-caption" aria-live="polite"><strong>♪ × 9</strong><span>一起亮着。</span></div></div>
-            <div class="cp-lights" aria-label="九个灯位">
-              <button class="cursor-interaction" type="button" data-member="0" aria-label="高坂穗乃果，橙色" style="--light:#ff9b31"><b></b><span>穗乃果</span></button>
-              <button class="cursor-interaction" type="button" data-member="1" aria-label="绚濑绘里，水蓝色" style="--light:#76d9ff"><b></b><span>绘里</span></button>
-              <button class="cursor-interaction" type="button" data-member="2" aria-label="南小鸟，白色" style="--light:#f8f7e9"><b></b><span>小鸟</span></button>
-              <button class="cursor-interaction" type="button" data-member="3" aria-label="园田海未，蓝色" style="--light:#526fff"><b></b><span>海未</span></button>
-              <button class="cursor-interaction" type="button" data-member="4" aria-label="星空凛，黄色" style="--light:#ffe341"><b></b><span>凛</span></button>
-              <button class="cursor-interaction" type="button" data-member="5" aria-label="西木野真姬，红色" style="--light:#ff5962"><b></b><span>真姬</span></button>
-              <button class="cursor-interaction" type="button" data-member="6" aria-label="东条希，紫色" style="--light:#bb87ed"><b></b><span>希</span></button>
-              <button class="cursor-interaction" type="button" data-member="7" aria-label="小泉花阳，绿色" style="--light:#75d373"><b></b><span>花阳</span></button>
-              <button class="cursor-interaction" type="button" data-member="8" aria-label="矢泽妮可，粉色" style="--light:#ff82c0"><b></b><span>妮可</span></button>
-            </div>
-          </article>
+{% include muse-encore.html %}
         </section>
 
         <section class="cp-window cp-window-marisa" data-window="marisa" id="cp-window-marisa" role="dialog" aria-modal="false" aria-label="DA☆ZE / 雾雨魔理沙" hidden>
           <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="marisa" aria-label="移动DA☆ZE / 雾雨魔理沙小窗">DA☆ZE / 雾雨魔理沙</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="marisa" aria-label="关闭DA☆ZE / 雾雨魔理沙小窗">收起 ↗</button></header>
-<article class="cp-leaf cp-marisa" data-panel="marisa" aria-labelledby="cp-marisa-heading">
-            <div class="cp-copy"><p class="cp-overline">DA☆ZE</p><h2 id="cp-marisa-heading">雾雨魔理沙。</h2><p>恋符「Master Spark」</p><button class="cp-underlined cursor-interaction" type="button" data-spark aria-pressed="false">来一发。</button></div>
-            <div class="op-spell" role="img" aria-label="雾雨魔理沙的星弹与魔炮"><div class="op-spell-ring"></div><div class="op-spell-stars" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span></div><div class="op-spell-ray" aria-hidden="true"></div></div>
-          </article>
+{% include marisa-grimoire.html %}
         </section>
 
-        <section class="cp-window cp-window-voice" data-window="voice" id="cp-window-voice" role="dialog" aria-modal="false" aria-label="小钢琴 / 留一段" hidden>
-          <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="voice" aria-label="移动小钢琴 / 留一段小窗">小钢琴 / 留一段</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="voice" aria-label="关闭小钢琴 / 留一段小窗">收起 ↗</button></header>
-<article class="cp-leaf cp-voice pk-piano" data-panel="voice" aria-labelledby="cp-voice-heading">
-            <div class="pk-piano-top"><h2 id="cp-voice-heading">弹两下。</h2><p class="pk-piano-status" aria-live="polite">弹过的会留下。</p></div>
-            <div class="pk-keyboard" role="group" aria-label="小钢琴，C4 到 B4，白键 A S D F G H J，黑键 W E T Y U">
-              <button class="pk-key pk-white cursor-interaction" type="button" data-piano="C4" aria-label="弹奏 C4 哆，键盘 A"><span>C</span><small>A</small></button>
-              <button class="pk-key pk-white cursor-interaction" type="button" data-piano="D4" aria-label="弹奏 D4 来，键盘 S"><span>D</span><small>S</small></button>
-              <button class="pk-key pk-white cursor-interaction" type="button" data-piano="E4" aria-label="弹奏 E4 咪，键盘 D"><span>E</span><small>D</small></button>
-              <button class="pk-key pk-white cursor-interaction" type="button" data-piano="F4" aria-label="弹奏 F4 发，键盘 F"><span>F</span><small>F</small></button>
-              <button class="pk-key pk-white cursor-interaction" type="button" data-piano="G4" aria-label="弹奏 G4 嗦，键盘 G"><span>G</span><small>G</small></button>
-              <button class="pk-key pk-white cursor-interaction" type="button" data-piano="A4" aria-label="弹奏 A4 拉，键盘 H"><span>A</span><small>H</small></button>
-              <button class="pk-key pk-white cursor-interaction" type="button" data-piano="B4" aria-label="弹奏 B4 西，键盘 J"><span>B</span><small>J</small></button>
-              <button class="pk-key pk-black cursor-interaction" style="--pk-boundary:1" type="button" data-piano="Cs4" aria-label="弹奏 C升4，键盘 W"><span>C♯</span><small>W</small></button>
-              <button class="pk-key pk-black cursor-interaction" style="--pk-boundary:2" type="button" data-piano="Ds4" aria-label="弹奏 D升4，键盘 E"><span>D♯</span><small>E</small></button>
-              <button class="pk-key pk-black cursor-interaction" style="--pk-boundary:4" type="button" data-piano="Fs4" aria-label="弹奏 F升4，键盘 T"><span>F♯</span><small>T</small></button>
-              <button class="pk-key pk-black cursor-interaction" style="--pk-boundary:5" type="button" data-piano="Gs4" aria-label="弹奏 G升4，键盘 Y"><span>G♯</span><small>Y</small></button>
-              <button class="pk-key pk-black cursor-interaction" style="--pk-boundary:6" type="button" data-piano="As4" aria-label="弹奏 A升4，键盘 U"><span>A♯</span><small>U</small></button>
-            </div>
-            <div class="pk-tape" aria-label="录下的旋律"><span class="pk-tape-empty">……</span></div>
-            <div class="pk-piano-controls"><button class="cp-underlined cursor-interaction" type="button" data-piano-play aria-label="回放创作的旋律" disabled>听刚才 ↗</button><button class="cursor-interaction" type="button" data-piano-undo disabled>撤一音</button><button class="cursor-interaction" type="button" data-piano-clear disabled>清空</button><span class="pk-note-count" aria-hidden="true">0 / 24</span></div>
-          </article>
+        <section class="cp-window cp-window-voice" data-window="voice" id="cp-window-voice" role="dialog" aria-modal="false" aria-label="临时排练室 / 乐队" hidden>
+          <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="voice" aria-label="移动临时排练室 / 乐队小窗">临时排练室 / 乐队</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="voice" aria-label="关闭临时排练室 / 乐队小窗">收起 ↗</button></header>
+{% include band-rehearsal.html %}
         </section>
 
         <section class="cp-window cp-window-mahjong" data-window="mahjong" id="cp-window-mahjong" role="dialog" aria-modal="false" aria-label="再一局 / 换个等法" hidden>
@@ -994,13 +968,11 @@ html{scroll-behavior:smooth}
 
         <section class="cp-window cp-window-shop" data-window="shop" id="cp-window-shop" role="dialog" aria-modal="false" aria-label="ARINE FROST" hidden>
           <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="shop" aria-label="移动ARINE FROST小窗">ARINE FROST</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="shop" aria-label="关闭ARINE FROST小窗">收起 ↗</button></header>
-<article class="cp-leaf cp-shop" data-panel="shop" aria-labelledby="cp-shop-heading">
-            <div class="cp-copy"><p class="cp-overline">名字先写好了。</p><h2 id="cp-shop-heading">还没开。</h2><p>先留个位置。</p><button class="cp-underlined cursor-interaction" type="button" data-fold aria-pressed="false">折一下 ↙</button></div><div class="cp-receipt"><strong>ARINE<br>FROST<span>.</span></strong><div></div><p>地址也还没有。</p><span class="cp-receipt-fold" aria-hidden="true"></span></div>
-          </article>
+{% include arine-frost.html %}
         </section>
 </section>
 
-      
+      {% include recent-updates.html %}
     </main>
     <main class="df-page" hidden aria-live="polite"></main>
     {% elsif page.url == '/about/' %}
@@ -1023,21 +995,9 @@ html{scroll-behavior:smooth}
   const root=document.getElementById('ice-snow-keys');if(!root)return;
   const site=root.querySelector('.df-site'),home=root.querySelector('.df-home'),page=root.querySelector('.df-page'),opening=root.querySelector('.df-opening');
   const keys=['muse','marisa','voice','mahjong','orange','shop'];
-  const members=[['高坂穗乃果','新田恵海'],['绚濑绘里','南條愛乃'],['南小鸟','内田彩'],['园田海未','三森すずこ'],['星空凛','飯田里穂'],['西木野真姬','Pile'],['东条希','楠田亜衣奈'],['小泉花阳','久保ユリカ'],['矢泽妮可','徳井青空']];
   const colors=['#ff9b31','#76d9ff','#f8f7e9','#526fff','#ffe341','#ff5962','#bb87ed','#75d373','#ff82c0'];
-  const memberBits=[
-    ['ファイトだよっ！','先喊一声。'],
-    ['KKE！','ハラショー！'],
-    ['ちゅんちゅん。','小心，零食。'],
-    ['ラブアローシュート！','……中箭了。'],
-    ['にゃん！','黄色的那声。'],
-    ['意味わかんない！','……再说一次？'],
-    ['スピリチュアル。','牌已经翻好了。'],
-    ['ダレカタスケテー！','ちょっと待っててー'],
-    ['にっこにっこにー！','もう一回！']
-  ];
-  const state={view:'home',joined:false,open:{},member:-1,spark:false,drawn:false,handPattern:'pairs',winMethod:'tsumo',peeled:0,folded:false,phrase:[],type:'mixed',density:'dense',titleScale:100,bodySize:16,positions:{},found:{}};
-  let audioContext=null,voiceTurn=0,z=20,drag=null;
+  const state={view:'home',joined:false,open:{},drawn:false,handPattern:'pairs',winMethod:'tsumo',peeled:0,folded:false,type:'mixed',density:'dense',titleScale:100,bodySize:16,positions:{},found:{}};
+  let z=20,drag=null;
   root.querySelectorAll('.op-nine-holes b').forEach(function(dot,index){dot.style.setProperty('--light',colors[index]);});
   const mahIcon=root.querySelector('.op-point-stick');
   const tileMark=document.createElement('span');tileMark.className='cp-icon-tiles';tileMark.setAttribute('aria-hidden','true');tileMark.innerHTML='<i>中</i><i>中</i>';mahIcon.appendChild(tileMark);
@@ -1054,28 +1014,25 @@ html{scroll-behavior:smooth}
       const pos=state.positions[key];if(pos){popup.style.left=pos.x+'%';popup.style.top=pos.y+'px';}else{popup.style.removeProperty('left');popup.style.removeProperty('top');}
       root.querySelectorAll('[data-egg="'+key+'"]').forEach(function(button){button.setAttribute('aria-expanded',String(!!state.open[key]));});
     });
-    root.querySelector('.op-nine-holes').dataset.stage=state.open.muse?(state.member===1?'2':'1'):'0';
-    root.querySelector('.op-star-button').dataset.stage=state.open.marisa?(state.spark?'2':'1'):'0';
+    root.querySelector('.op-nine-holes').dataset.stage=state.open.muse?'1':'0';
+    root.querySelector('.op-star-button').dataset.stage=state.open.marisa?'1':'0';
     mahIcon.dataset.stage=state.open.mahjong?(state.drawn?'2':'1'):'0';
-    root.querySelectorAll('[data-member]').forEach(function(button){button.setAttribute('aria-pressed',String(Number(button.dataset.member)===state.member));});
-    const caption=root.querySelector('.cp-muse-caption');
-    caption.querySelector('strong').textContent=memberBits[state.member]?memberBits[state.member][0]:'♪ × 9';
-    caption.querySelector('span').textContent=memberBits[state.member]?memberBits[state.member][1]:'一起亮着。';
-    caption.querySelector('strong').style.color=state.member>=0?colors[state.member]:'';
-    root.querySelector('.cp-marisa').classList.toggle('is-firing',state.spark);root.querySelector('[data-spark]').setAttribute('aria-pressed',String(state.spark));root.querySelector('[data-spark]').textContent=state.spark?'先收起来。':'来一发。';
     drawMahjong();
     root.querySelectorAll('.cp-orange-slices b').forEach(function(slice,index){slice.classList.toggle('is-gone',index<state.peeled);});
     root.querySelector('.cp-orange-slices').setAttribute('aria-label',(8-state.peeled)+'瓣橙子');root.querySelector('.cp-orange-status').textContent=state.peeled===8?'没了。':state.peeled?'刚才那瓣，挺甜。':'吃完再接着写。';root.querySelector('[data-peel]').textContent=state.peeled===8?'再剥一个':'拿一瓣';
     root.querySelector('.cp-shop').classList.toggle('is-folded',state.folded);root.querySelector('[data-fold]').setAttribute('aria-pressed',String(state.folded));root.querySelector('[data-fold]').textContent=state.folded?'展平 ↗':'折一下 ↙';
-    drawPiano();
-  }
-  function stopSound(){
-    voiceTurn++;stopPiano();
-    root.querySelectorAll('.is-sounding').forEach(function(item){item.classList.remove('is-sounding');});
+    root.dispatchEvent(new CustomEvent('paperkeys:draw'));
   }
   function front(key){const popup=root.querySelector('[data-window="'+key+'"]');popup.style.zIndex=String(++z);}
+  function resetWindow(key){
+    if(key==='orange')state.peeled=0;
+    if(key==='mahjong'){state.drawn=false;state.handPattern='pairs';state.winMethod='tsumo';}
+    if(key==='shop')state.folded=false;
+    root.dispatchEvent(new CustomEvent('paperkeys:reset',{detail:{key:key}}));
+  }
   function closeWindow(key,returnFocus){
-    if(!keys.includes(key))return;state.open[key]=false;if(key==='voice')stopSound();draw();
+    if(!keys.includes(key))return;
+    state.open[key]=false;resetWindow(key);draw();
     if(returnFocus){const trigger=root.querySelector('[data-egg="'+key+'"]');if(trigger)trigger.focus({preventScroll:true});}
   }
     const mahjongHands=[
@@ -1103,139 +1060,28 @@ html{scroll-behavior:smooth}
     root.querySelector('[data-hand-reset]').hidden=!state.drawn;
   }
 
-    const pianoFrequencies={C4:261.6256,Cs4:277.1826,D4:293.6648,Ds4:311.127,E4:329.6276,F4:349.2282,Fs4:369.9944,G4:391.9954,Gs4:415.3047,A4:440,As4:466.1638,B4:493.8833};
-  const pianoLabels={C4:'C',Cs4:'C♯',D4:'D',Ds4:'D♯',E4:'E',F4:'F',Fs4:'F♯',G4:'G',Gs4:'G♯',A4:'A',As4:'A♯',B4:'B'};
-  const computerKeys={a:'C4',w:'Cs4',s:'D4',e:'Ds4',d:'E4',f:'F4',t:'Fs4',g:'G4',y:'Gs4',h:'A4',u:'As4',j:'B4'};
-  const heldSources=new Map(),pianoVoices=new Set();
-  let pianoFrame=0,pianoPlaying=false,phraseClock=null,pianoTap=0;
-  function drawPiano(){
-    const tape=root.querySelector('.pk-tape');
-    tape.innerHTML=state.phrase.length?state.phrase.map(function(n,i){return '<span data-phrase-index="'+i+'">'+pianoLabels[n.note]+'</span>';}).join(''):'<span class="pk-tape-empty">……</span>';
-    tape.setAttribute('aria-label',state.phrase.length?'录下的旋律：'+state.phrase.map(function(n){return pianoLabels[n.note];}).join('、'):'还没有录下的音');
-    root.querySelector('.pk-note-count').textContent=state.phrase.length+' / 24';
-    root.querySelector('[data-piano-play]').disabled=!state.phrase.length;
-    root.querySelector('[data-piano-undo]').disabled=!state.phrase.length;
-    root.querySelector('[data-piano-clear]').disabled=!state.phrase.length;
-    paintHeldKeys();
-  }
-  function paintHeldKeys(){
-    const notes=new Set(Array.from(heldSources.values()).map(function(s){return s.note;}));
-    root.querySelectorAll('[data-piano]').forEach(function(key){key.classList.toggle('is-down',notes.has(key.dataset.piano));});
-  }
-  async function ensurePianoAudio(){
-    const Engine=window.AudioContext||window.webkitAudioContext;if(!Engine)throw new Error('Audio unavailable');
-    if(!audioContext)audioContext=new Engine();if(audioContext.state==='suspended')await audioContext.resume();
-  }
-  function makePianoVoice(note,when,duration){
-    const oscillator=audioContext.createOscillator(),gain=audioContext.createGain(),filter=audioContext.createBiquadFilter();
-    oscillator.type='triangle';oscillator.frequency.value=pianoFrequencies[note];filter.type='lowpass';filter.frequency.value=1900;filter.Q.value=.5;
-    oscillator.connect(filter);filter.connect(gain);gain.connect(audioContext.destination);
-    const start=when,lasting=duration||1.8;
-    gain.gain.setValueAtTime(.0001,start);gain.gain.linearRampToValueAtTime(.09,start+.008);gain.gain.exponentialRampToValueAtTime(.035,start+.18);gain.gain.exponentialRampToValueAtTime(.0001,start+Math.max(.25,lasting)+.1);
-    const voice={release:function(){const now=audioContext.currentTime,stopAt=Math.max(start+.12,now);gain.gain.cancelScheduledValues(stopAt);gain.gain.setValueAtTime(Math.max(.003,.08*Math.exp(-Math.max(0,stopAt-start)*3)),stopAt);gain.gain.exponentialRampToValueAtTime(.0001,stopAt+.08);try{oscillator.stop(stopAt+.09);}catch(_){}},stop:function(){try{oscillator.stop();}catch(_){}}};
-    pianoVoices.add(voice);oscillator.start(start);oscillator.stop(start+Math.max(.25,lasting)+.12);
-    oscillator.onended=function(){pianoVoices.delete(voice);oscillator.disconnect();filter.disconnect();gain.disconnect();if(!pianoVoices.size&&!pianoPlaying)root.querySelector('.op-voice-mark').classList.remove('is-sounding');};
-    return voice;
-  }
-  function nextRecordedNote(note,now){
-    if(state.phrase.length>=24)return null;
-    if(phraseClock===null){const end=state.phrase.reduce(function(max,n){return Math.max(max,n.start+n.duration);},0);phraseClock=now-(state.phrase.length?end+160:0);}
-    let start=Math.round(now-phraseClock);
-    const lastEnd=state.phrase.reduce(function(max,n){return Math.max(max,n.start+n.duration);},0);
-    if(start>lastEnd+2000){start=lastEnd+400;phraseClock=now-start;}
-    if(start>12000)return null;
-    const recorded={note:note,start:Math.max(0,start),duration:180};state.phrase.push(recorded);return recorded;
-  }
-  async function beginPianoNote(note,source){
-    if(!state.open.voice||!Object.hasOwn(pianoFrequencies,note)||heldSources.has(source))return;
-    if(pianoPlaying)stopSound();
-    const turn=voiceTurn,now=performance.now(),recorded=nextRecordedNote(note,now);
-    const held={note:note,started:now,recorded:recorded,released:false,voice:null,timer:null};heldSources.set(source,held);
-    held.timer=setTimeout(function(){if(heldSources.get(source)===held)endPianoNote(source);},1800);
-    root.querySelector('.pk-piano-status').textContent=recorded?'边弹边记。':'这一句够长了。';drawPiano();
-    root.querySelector('.op-voice-mark').classList.add('is-sounding');
-    try{await ensurePianoAudio();if(turn!==voiceTurn||!state.open.voice)return;held.voice=makePianoVoice(note,audioContext.currentTime,1.8);if(held.released)held.voice.release();}
-    catch(_){root.querySelector('.pk-piano-status').textContent='这次没有声音。';}
-  }
-  function endPianoNote(source,persist){
-    const held=heldSources.get(source);if(!held)return;held.released=true;clearTimeout(held.timer);heldSources.delete(source);
-    if(held.recorded)held.recorded.duration=Math.round(Math.max(100,Math.min(1800,performance.now()-held.started)));
-    if(held.voice)held.voice.release();paintHeldKeys();
-    if(persist!==false){root.querySelector('.pk-piano-status').textContent=state.phrase.length+' 个音，留住了。';drawPiano();save();}
-  }
-  function stopPiano(){
-    cancelAnimationFrame(pianoFrame);pianoFrame=0;pianoPlaying=false;
-    Array.from(heldSources.keys()).forEach(function(source){endPianoNote(source,false);});
-    pianoVoices.forEach(function(voice){voice.stop();});pianoVoices.clear();
-    root.querySelectorAll('.pk-key.is-playing,.pk-tape .is-playing').forEach(function(item){item.classList.remove('is-playing');});
-    const play=root.querySelector('[data-piano-play]');play.textContent='听刚才 ↗';play.setAttribute('aria-label','回放创作的旋律');paintHeldKeys();
-  }
-  async function playPhrase(){
-    if(pianoPlaying){stopSound();root.querySelector('.pk-piano-status').textContent='先停这。';return;}
-    stopSound();if(!state.phrase.length)return;const turn=voiceTurn,phrase=state.phrase.map(function(n){return {...n};});
-    try{
-      await ensurePianoAudio();if(turn!==voiceTurn||!state.open.voice)return;
-      const start=audioContext.currentTime+.035,end=Math.max.apply(null,phrase.map(function(n){return n.start+n.duration;}))/1000+.15;
-      pianoPlaying=true;root.querySelector('.pk-piano-status').textContent='听听这一句。';root.querySelector('.op-voice-mark').classList.add('is-sounding');
-      const play=root.querySelector('[data-piano-play]');play.textContent='先停 ↙';play.setAttribute('aria-label','停止回放旋律');
-      phrase.forEach(function(n){makePianoVoice(n.note,start+n.start/1000,n.duration/1000);});
-      function tick(){
-        if(turn!==voiceTurn)return;
-        const elapsed=(audioContext.currentTime-start)*1000;
-        const active=new Set(),indices=new Set();phrase.forEach(function(n,i){if(elapsed>=n.start&&elapsed<n.start+n.duration){active.add(n.note);indices.add(String(i));}});
-        root.querySelectorAll('[data-piano]').forEach(function(key){key.classList.toggle('is-playing',active.has(key.dataset.piano));});
-        root.querySelectorAll('[data-phrase-index]').forEach(function(mark){mark.classList.toggle('is-playing',indices.has(mark.dataset.phraseIndex));});
-        if(elapsed>=end*1000){stopSound();root.querySelector('.pk-piano-status').textContent='这句先留着。';return;}
-        pianoFrame=requestAnimationFrame(tick);
-      }
-      tick();
-    }catch(_){stopSound();root.querySelector('.pk-piano-status').textContent='这次没有声音。';}
-  }
-  root.querySelectorAll('[data-piano]').forEach(function(key){
-    key.addEventListener('pointerdown',function(event){if(event.button!==0)return;event.preventDefault();key.focus({preventScroll:true});key.setPointerCapture(event.pointerId);beginPianoNote(key.dataset.piano,'p:'+event.pointerId);});
-    function release(event){endPianoNote('p:'+event.pointerId);}
-    key.addEventListener('pointerup',release);key.addEventListener('pointercancel',release);key.addEventListener('lostpointercapture',release);
-    key.addEventListener('click',function(event){if(event.detail===0){const source='tap:'+(++pianoTap);beginPianoNote(key.dataset.piano,source);setTimeout(function(){endPianoNote(source);},180);}});
-  });
-  root.addEventListener('keydown',function(event){
-    if(!state.open.voice||event.ctrlKey||event.metaKey||event.altKey)return;
-    const focused=event.target.closest('[data-piano]'),letter=event.key.toLowerCase();
-    const note=focused&&(event.key===' '||event.key==='Enter')?focused.dataset.piano:computerKeys[letter];
-    if(!note)return;event.preventDefault();if(!event.repeat)beginPianoNote(note,'k:'+(event.code||event.key));
-  });
-  root.addEventListener('keyup',function(event){const source='k:'+(event.code||event.key);if(heldSources.has(source)){event.preventDefault();endPianoNote(source);}});
-  window.addEventListener('blur',function(){if(heldSources.size||pianoPlaying)stopSound();});
-  document.addEventListener('visibilitychange',function(){if(document.hidden)stopSound();});
-
   function restore(snapshot){
-    const old=snapshot&&snapshot.privateContent&&snapshot.privateContent.paperKeys||{};stopSound();
-    state.joined=old.joined===true;state.open={};state.positions={};state.found={};keys.forEach(function(key){state.open[key]=old.open&&old.open[key]===true;const pos=old.positions&&old.positions[key];if(pos&&Number.isFinite(pos.x)&&Number.isFinite(pos.y))state.positions[key]={x:Math.max(0,Math.min(88,pos.x)),y:Math.max(0,Math.min(600,pos.y))};if(old.found&&old.found[key]===true)state.found[key]=true;});
+    const old=snapshot&&snapshot.privateContent&&snapshot.privateContent.paperKeys||{};
+    state.joined=old.joined===true;state.open={};state.positions={};state.found={};keys.forEach(function(key){state.open[key]=false;const pos=old.positions&&old.positions[key];if(pos&&Number.isFinite(pos.x)&&Number.isFinite(pos.y))state.positions[key]={x:Math.max(0,Math.min(88,pos.x)),y:Math.max(0,Math.min(600,pos.y))};if(old.found&&old.found[key]===true)state.found[key]=true;});
     if(old.found&&old.found.eli===true)state.found.eli=true;
     const restoredWindow=keys.find(function(key){return state.open[key];});keys.forEach(function(key){state.open[key]=key===restoredWindow;});
-    state.phrase=Array.isArray(old.phrase)?old.phrase.filter(function(n){return n&&Object.hasOwn(pianoFrequencies,n.note)&&Number.isFinite(n.start)&&Number.isFinite(n.duration);}).slice(0,24).map(function(n){return {note:n.note,start:Math.max(0,Math.min(12000,n.start)),duration:Math.max(100,Math.min(1800,n.duration))};}):[];
-    root.querySelector('.pk-piano-status').textContent=state.phrase.length?'刚才那段还在。':'弹过的会留下。';
-    state.member=Number.isInteger(old.member)&&old.member>=0&&old.member<9?old.member:-1;state.spark=old.spark===true;state.drawn=old.drawn===true;state.peeled=Number.isInteger(old.peeled)?Math.max(0,Math.min(8,old.peeled)):0;state.folded=old.folded===true;
-    state.handPattern=mahjongHands.some(function(hand){return hand.id===old.handPattern;})?old.handPattern:'pairs';state.winMethod=old.winMethod==='ron'?'ron':'tsumo';
+    state.drawn=false;state.peeled=0;state.folded=false;
+    state.handPattern='pairs';state.winMethod='tsumo';
     state.type=['mixed','sans','serif'].includes(old.type)?old.type:'mixed';state.density=['quiet','dense','more'].includes(old.density)?old.density:'dense';state.titleScale=Number.isFinite(old.titleScale)?Math.max(85,Math.min(115,old.titleScale)):100;state.bodySize=Number.isFinite(old.bodySize)?Math.max(14,Math.min(20,old.bodySize)):16;
     show(old.view||'home',false);draw();
   }
   root.addEventListener('click',function(event){
-    const button=event.target.closest('[data-view],[data-note],[data-join],[data-egg],[data-close-window],[data-member],[data-spark],[data-piano-play],[data-piano-undo],[data-piano-clear],[data-hand],[data-draw],[data-hand-reset],[data-peel],[data-fold]');if(!button||!root.contains(button))return;event.preventDefault();
+    const button=event.target.closest('[data-view],[data-note],[data-join],[data-egg],[data-close-window],[data-hand],[data-draw],[data-hand-reset],[data-peel],[data-fold]');if(!button||!root.contains(button))return;event.preventDefault();
     const windowNode=button.closest('[data-window]');if(windowNode)front(windowNode.dataset.window);
-    if(button.dataset.egg){const key=button.dataset.egg;if(!keys.includes(key))return;if(state.open[key])closeWindow(key,false);else{stopSound();keys.forEach(function(other){state.open[other]=other===key;});state.found[key]=true;front(key);draw();}}
+    if(button.dataset.egg){const key=button.dataset.egg;if(!keys.includes(key))return;if(state.open[key])closeWindow(key,false);else{keys.forEach(function(other){const closing=other!==key&&state.open[other];state.open[other]=other===key;if(closing)resetWindow(other);});state.found[key]=true;front(key);draw();}}
     else if(button.dataset.closeWindow)closeWindow(button.dataset.closeWindow,true);
-    else if(button.hasAttribute('data-member')){state.member=Number(button.dataset.member);if(state.member===1)state.found.eli=true;draw();}
-    else if(button.hasAttribute('data-spark')){state.spark=!state.spark;draw();}
-    else if(button.hasAttribute('data-piano-play')){playPhrase();return;}
-    else if(button.hasAttribute('data-piano-undo')){stopSound();state.phrase.pop();phraseClock=null;root.querySelector('.pk-piano-status').textContent='撤回一个音。';drawPiano();}
-    else if(button.hasAttribute('data-piano-clear')){stopSound();state.phrase=[];phraseClock=null;root.querySelector('.pk-piano-status').textContent='重新来。';drawPiano();}
     else if(button.hasAttribute('data-hand')){if(!mahjongHands.some(function(hand){return hand.id===button.dataset.hand;}))return;state.handPattern=button.dataset.hand;state.drawn=false;draw();}
     else if(button.hasAttribute('data-draw')){state.drawn=true;state.winMethod=button.dataset.draw==='ron'?'ron':'tsumo';draw();}
     else if(button.hasAttribute('data-hand-reset')){state.drawn=false;draw();}
     else if(button.hasAttribute('data-peel')){state.peeled=(state.peeled+1)%9;draw();}
     else if(button.hasAttribute('data-fold')){state.folded=!state.folded;draw();}
     else if(button.hasAttribute('data-join')){state.joined=!state.joined;draw();}
-    else {stopSound();show(button.dataset.note||button.dataset.view,true);draw();const destination=state.view==='home'?root.querySelector('.df-name'):page.querySelector('.df-back');if(destination)destination.focus();}
+    else {show(button.dataset.note||button.dataset.view,true);draw();const destination=state.view==='home'?root.querySelector('.df-name'):page.querySelector('.df-back');if(destination)destination.focus();}
     save();
   });
   function moveWindow(popup,x,y){
