@@ -1,0 +1,523 @@
+/* Constructivist editorial revision. Loaded after the existing site styles. */
+.demo-ribbon{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px 26px;padding:10px 18px;background:#141411;color:#fff;font:14px/1.5 Arial,"PingFang SC",sans-serif}
+.demo-ribbon a{color:#fff;text-decoration:underline;text-underline-offset:4px}
+#ice-snow-keys .ab-profile dl{grid-template-columns:1fr 1.5fr}
+#ice-snow-keys .ab-profile dt{font-size:14px}
+#ice-snow-keys .ab-passive dd{font:500 21px/1.7 "Noto Sans SC","PingFang SC",sans-serif}
+#ice-snow-keys .ab-playbar{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;margin:8px 0 24px;padding:12px 0;border-top:1px solid #bbb;font-size:14px}
+#ice-snow-keys .ab-playbar>div{display:flex;gap:18px}
+#ice-snow-keys .df-site .ab-playbar button{padding:6px 0;border-bottom:2px solid var(--df-red);min-height:44px}
+#ice-snow-keys .ab-compose-status{margin-left:auto;color:#666;font-size:14px}
+#ice-snow-keys .ab-title>span,#ice-snow-keys .ab-assembly>i{transition:transform .6s cubic-bezier(.2,.7,.1,1),background-color .4s}
+#ice-snow-keys .ab-intro.is-recomposed .ab-ice{transform:translate(20px,10px) rotate(0)}
+#ice-snow-keys .ab-intro.is-recomposed .ab-snow{transform:translate(20px,26px) rotate(-5deg)}
+#ice-snow-keys .ab-intro.is-recomposed .ab-answer{transform:translate(-12px,4px) rotate(2deg)}
+#ice-snow-keys .ab-intro.is-recomposed .ab-wedge{transform:rotate(55deg) scale(.8)}
+#ice-snow-keys .ab-intro.is-recomposed .ab-grid{transform:rotate(-12deg)}
+#ice-snow-keys .ab-intro.is-recomposed .ab-square{transform:translateY(28px) rotate(70deg);background:var(--df-red)}
+#ice-snow-keys .ab-intro.is-recomposed .ab-axis{transform:rotate(4deg)}
+#ice-snow-keys .ab-discovery{margin:30px 0;padding:22px 26px;border-left:7px solid var(--df-red);background:#f5f5f2}
+#ice-snow-keys .ab-discovery-label{font:14px/1.5 Arial,sans-serif;letter-spacing:.08em}
+#ice-snow-keys .ab-discovery-body{display:flex;justify-content:space-between;align-items:center;gap:22px;margin:14px 0}
+#ice-snow-keys .ab-discovery-body p{font:500 23px/1.7 "Noto Serif SC","Songti SC",serif;max-width:75%}
+#ice-snow-keys .df-site [data-quest-draw]{background:var(--df-ink);color:#fff;padding:12px 18px;white-space:nowrap;font-size:14px;min-height:44px}
+#ice-snow-keys .df-site [data-quest-draw]:hover{background:var(--df-detail-red)}
+#ice-snow-keys .ab-discovery-note{font-size:14px;color:#666}
+/* A wide masthead, a narrow reading column, and a full-width typographic list. */
+#ice-snow-keys .df-page:has(.post-sheet){max-width:1040px;width:86%;padding-top:32px}
+#ice-snow-keys .post-sheet{padding:0 0 40px;max-width:none;margin:0}
+#ice-snow-keys .post-sheet .post-header{padding-bottom:34px;margin-bottom:0}
+#ice-snow-keys .post-sheet .post-header h1{font-family:"Noto Serif SC","Songti SC","STSong",serif;font-size:clamp(48px,6.7cqw,79px);font-weight:700;line-height:1.17;letter-spacing:.015em;margin:30px 0 26px;max-width:82%;text-wrap:initial}
+#ice-snow-keys .ed-title-top,#ice-snow-keys .ed-title-bottom{display:block}
+#ice-snow-keys .ed-title-bottom{margin:8px 0 0 17%;color:var(--df-detail-red)}
+#ice-snow-keys .ed-period{display:inline-block;margin-left:-.35em}
+#ice-snow-keys .post-sheet .post-description{font-size:17px;background:none;display:block;margin-left:14%!important;padding-left:17px;border-left:3px solid var(--df-red)}
+#ice-snow-keys .post-header-geometry i{width:155px;height:155px;right:3%;top:40px}
+#ice-snow-keys .post-header-geometry b{right:0;top:178px;width:190px;height:16px;transform:rotate(-27deg)}
+#ice-snow-keys .df-page .post-sheet .prose{max-width:none;margin:46px 0 0;font:400 17px/2.05 "Noto Sans SC","PingFang SC",sans-serif;color:var(--df-ink)}
+#ice-snow-keys .df-page .post-sheet .prose>p{max-width:610px;margin:0 0 23px 18%}
+#ice-snow-keys .df-page .post-sheet .prose .post-lead{font:600 24px/1.7 "Noto Serif SC","Songti SC",serif;margin-bottom:24px}
+#ice-snow-keys .post-intents{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;list-style:none;padding:0;margin:35px 0 40px 9%;border-top:2px solid var(--df-ink)}
+#ice-snow-keys .post-intents li{display:flex;gap:20px;align-items:flex-start;min-width:0;min-height:145px;margin:0;padding:25px 0 26px;border:0;border-bottom:1px solid #a4a49c;line-height:1.65}
+#ice-snow-keys .post-intents li:nth-child(2n){padding-top:43px}
+#ice-snow-keys .post-intents li strong{display:block;font:700 clamp(23px,2.7cqw,32px)/1.5 "Noto Serif SC","Songti SC",serif;letter-spacing:.015em}
+#ice-snow-keys .post-intents li>span>span{display:block;margin-top:7px;font-size:16px;color:#53534d}
+#ice-snow-keys .ed-list-mark{flex-shrink:0;display:block;width:16px;height:16px;margin-top:15px;background:var(--df-red)}
+#ice-snow-keys li:nth-child(2)>.ed-list-mark{border-radius:50%;background:none;border:2px solid var(--df-ink)}
+#ice-snow-keys li:nth-child(3)>.ed-list-mark{background:var(--df-ink);transform:rotate(45deg);width:12px;height:12px}
+#ice-snow-keys li:nth-child(4)>.ed-list-mark{background:repeating-linear-gradient(0deg,var(--df-red) 0 2px,transparent 2px 5px);height:20px}
+#ice-snow-keys .df-page .post-sheet .prose .post-signoff{font:500 28px/1.8 "Noto Serif SC",serif;margin-top:36px}
+#ice-snow-keys .df-page .post-sheet .prose .post-loading{max-width:610px;margin:30px 0 0 18%;font-size:14px}
+#ice-snow-keys .post-finish{margin:22px 0 0 18%;max-width:610px}
+@media(max-width:650px){
+ #ice-snow-keys .ab-profile dl{grid-template-columns:1fr}
+ #ice-snow-keys .ab-passive{grid-column:auto}
+ #ice-snow-keys .ab-compose-status{width:100%;margin:0}
+ #ice-snow-keys .ab-discovery{padding:20px 17px}
+ #ice-snow-keys .ab-discovery-body{align-items:flex-start;flex-direction:column;gap:16px}
+ #ice-snow-keys .ab-discovery-body p{max-width:100%;font-size:21px}
+ #ice-snow-keys .ab-intro.is-recomposed .ab-snow{transform:translate(-5px,2px) rotate(-5deg)}
+ #ice-snow-keys .ab-intro.is-recomposed .ab-answer{transform:translate(0,4px) rotate(2deg)}
+ #ice-snow-keys .post-sheet .post-header h1{font-size:clamp(40px,10cqw,63px);max-width:100%;line-height:1.3;letter-spacing:0;margin-top:28px}
+ #ice-snow-keys .ed-title-bottom{margin-left:12%}
+ #ice-snow-keys .post-sheet .post-description{margin-left:0!important;font-size:16px}
+ #ice-snow-keys .post-header-geometry i{width:68px;height:68px;top:10px;right:0}
+ #ice-snow-keys .post-header-geometry b{width:74px;height:6px;top:87px;right:-8px}
+ #ice-snow-keys .df-page .post-sheet .prose>p{margin-left:0;font-size:16px}
+ #ice-snow-keys .df-page .post-sheet .prose .post-lead{font-size:21px}
+ #ice-snow-keys .post-intents{margin:28px 0 30px;gap:0 20px}
+ #ice-snow-keys .post-intents li{gap:10px;min-height:145px;padding:20px 0}
+ #ice-snow-keys .post-intents li:nth-child(2n){padding-top:35px}
+ #ice-snow-keys .post-intents li strong{font-size:21px}
+ #ice-snow-keys .post-intents li>span>span{font-size:16px}
+ #ice-snow-keys .ed-list-mark{width:10px;height:10px;margin-top:12px}
+ #ice-snow-keys .df-page .post-sheet .prose .post-loading{margin-left:0;gap:8px}
+ #ice-snow-keys .post-finish{margin-left:0}
+}
+@media(prefers-reduced-motion:reduce){#ice-snow-keys .ab-title>span,#ice-snow-keys .ab-assembly>i{transition:none}}
+
+/* Revision 2: the name leads; quests sit below it as compact profile notes. */
+#ice-snow-keys .ab-playbar{margin-bottom:15px;padding:7px 0}
+#ice-snow-keys .ab-profile{padding:15px 0 14px}
+#ice-snow-keys .ab-profile dl{grid-template-columns:1fr 1.3fr;gap:22px;align-items:center}
+#ice-snow-keys .ab-profile dt{margin-bottom:4px;font-size:14px;color:#666}
+#ice-snow-keys .ab-player dd{font:700 clamp(38px,4.6cqw,54px)/1.25 "Noto Serif SC","Songti SC",serif;letter-spacing:.015em;transform:none}
+#ice-snow-keys .ab-passive dd{font-size:17px;line-height:1.6}
+#ice-snow-keys .ab-quests{margin-top:0}
+#ice-snow-keys .ab-quest-top{padding-top:10px;gap:4px 20px}
+#ice-snow-keys .ab-quest-top .ab-section-heading h2{font:500 16px/1.5 "Noto Sans SC","PingFang SC",sans-serif;letter-spacing:0}
+#ice-snow-keys .ab-quest-top .ab-section-heading>span{font-size:12px;color:#666}
+#ice-snow-keys .ab-save-stamp{font-size:12px}
+#ice-snow-keys .ab-goals{grid-template-columns:.65fr 1.35fr;gap:20px;margin:8px 0 0;padding:0}
+#ice-snow-keys .ab-goals>div{min-height:0;padding:8px 0}
+#ice-snow-keys .ab-goals dt{font-size:14px;color:#666;margin-bottom:3px}
+#ice-snow-keys .ab-long-goal dd{font:500 23px/1.5 "Noto Sans SC","PingFang SC",sans-serif;letter-spacing:0;transform:none}
+#ice-snow-keys .ab-long-goal::before,#ice-snow-keys .ab-short-goal::before,#ice-snow-keys .ab-short-goal::after,#ice-snow-keys .ab-goal-lines{display:none}
+#ice-snow-keys .ab-short-goal{color:var(--df-ink);background:transparent;transform:none;border-left:1px solid #bbb;padding-left:20px!important}
+#ice-snow-keys .ab-short-goal dd{font:400 19px/1.6 "Noto Sans SC","PingFang SC",sans-serif;letter-spacing:0;text-wrap:initial}
+#ice-snow-keys .ab-side-quest{margin:6px 0 0;gap:18px;padding-bottom:8px}
+#ice-snow-keys .ab-side-quest>span{font-size:14px}
+#ice-snow-keys .ab-side-quest p{font:400 17px/1.6 "Noto Sans SC","PingFang SC",sans-serif;transform:none}
+#ice-snow-keys .ab-side-quest i{max-width:90px;border-color:#aaa;transform:none}
+#ice-snow-keys .ab-discovery{margin:18px 0 24px;padding-top:17px;padding-bottom:17px}
+#ice-snow-keys .ab-discovery-note a{text-decoration:underline;text-underline-offset:4px;color:var(--df-detail-red)}
+/* Shorter article spread, retaining the title's two-line composition. */
+#ice-snow-keys .df-page:has(.post-sheet){padding-top:18px;padding-bottom:24px}
+#ice-snow-keys .post-sheet{padding-bottom:16px}
+#ice-snow-keys .post-sheet .post-header{padding-bottom:20px}
+#ice-snow-keys .post-sheet .post-header .eyebrow{margin-top:14px}
+#ice-snow-keys .post-sheet .post-header h1{font-size:clamp(44px,5.8cqw,68px);margin:20px 0 8px;line-height:1.12}
+#ice-snow-keys .post-header-geometry i{width:120px;height:120px;top:24px}
+#ice-snow-keys .post-header-geometry b{width:150px;top:135px;height:11px}
+#ice-snow-keys .df-page .post-sheet .prose{margin-top:26px!important;line-height:1.85}
+#ice-snow-keys .df-page .post-sheet .prose>p{margin-bottom:14px}
+#ice-snow-keys .df-page .post-sheet .prose .post-lead{margin-bottom:15px;font-size:22px;line-height:1.65}
+#ice-snow-keys .post-intents{margin-top:21px;margin-bottom:22px}
+#ice-snow-keys .post-intents li{min-height:112px;padding-top:17px;padding-bottom:17px}
+#ice-snow-keys .post-intents li:nth-child(2n){padding-top:26px}
+#ice-snow-keys .post-intents li strong{font-size:clamp(22px,2.4cqw,28px);line-height:1.4}
+#ice-snow-keys .post-intents li>span>span{margin-top:4px}
+#ice-snow-keys .df-page .post-sheet .prose .post-signoff{margin-top:19px;font-size:25px}
+#ice-snow-keys .df-page .post-sheet .prose .post-loading{margin-top:17px;padding-top:11px}
+#ice-snow-keys .post-finish{margin-top:12px}
+@media(max-width:650px){
+ #ice-snow-keys .ab-profile dl{grid-template-columns:1fr;gap:12px}
+ #ice-snow-keys .ab-player dd{font-size:40px}
+ #ice-snow-keys .ab-passive{border:0;padding:0;display:flex;align-items:baseline;gap:14px}
+ #ice-snow-keys .ab-passive dt{flex-shrink:0}
+ #ice-snow-keys .ab-passive dd{font-size:16px}
+ #ice-snow-keys .ab-goals{grid-template-columns:.55fr 1.45fr;gap:12px}
+ #ice-snow-keys .ab-short-goal{padding-left:12px!important}
+ #ice-snow-keys .ab-short-goal dd{font-size:17px}
+ #ice-snow-keys .ab-long-goal dd{font-size:21px}
+ #ice-snow-keys .ab-discovery-body{gap:12px;margin:10px 0}
+ #ice-snow-keys .post-sheet .post-header h1{font-size:clamp(40px,10cqw,58px);line-height:1.2}
+ #ice-snow-keys .post-header-geometry i{width:65px;height:65px;top:10px}
+ #ice-snow-keys .post-header-geometry b{width:70px;height:6px;top:85px}
+ #ice-snow-keys .df-page .post-sheet .prose .post-lead{font-size:20px}
+ #ice-snow-keys .post-intents{gap:0 18px}
+ #ice-snow-keys .post-intents li{min-height:122px;gap:9px}
+ #ice-snow-keys .post-intents li strong{font-size:21px}
+}
+
+/* Revision 3: profile annotations, timestamped tasks, and a magazine index. */
+#ice-snow-keys .ab-screen-reader{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+#ice-snow-keys .ab-playbar{border:0;justify-content:flex-start;margin:4px 0 16px;padding:0}
+#ice-snow-keys .df-site .ab-playbar button{padding:10px 18px;border:1px solid var(--df-ink);background:var(--df-ink);color:#fff;font-size:14px;transition:background .2s}
+#ice-snow-keys .df-site .ab-playbar button:hover,#ice-snow-keys .df-site .ab-playbar button[aria-pressed="true"]{background:var(--df-red);border-color:var(--df-red)}
+#ice-snow-keys .ab-presence{position:absolute;right:1%;top:0;z-index:5}
+#ice-snow-keys .df-site .ab-status{position:relative;right:auto;top:auto;min-height:44px;padding:4px 10px;font-size:15px;gap:7px;border-bottom:1px dashed var(--df-red)}
+#ice-snow-keys .ab-active-message{position:absolute;right:0;top:49px;width:205px;padding:13px 15px;border:1px solid var(--df-ink);background:white;box-shadow:5px 5px 0 var(--df-red);font-size:14px;line-height:1.7;transform:rotate(2deg)}
+#ice-snow-keys .ab-intro.is-idling .ab-small-flake{transform:rotate(160deg) scale(1.5);color:var(--df-red)}
+#ice-snow-keys .ab-profile{border-top:1px solid var(--df-ink)}
+#ice-snow-keys .ab-passive{border-left:1px dashed #888;position:relative}
+#ice-snow-keys .ab-passive::before{content:'↳';position:absolute;left:-30px;top:15px;color:var(--df-red);font:25px/1 Arial,sans-serif}
+#ice-snow-keys .ab-profile-cut{width:60px;height:0;border-bottom:1px dashed var(--df-red);background:none;transform:rotate(-12deg)}
+#ice-snow-keys .ab-quest-top{border-top:1px dashed #999}
+#ice-snow-keys .ab-timeline{list-style:none;padding:0;margin:9px 0 12px 9px;border-left:1px dashed #999}
+#ice-snow-keys .ab-timeline li{display:grid;grid-template-columns:132px 18px 1fr;gap:8px;position:relative;padding:8px 0 8px 21px;align-items:start}
+#ice-snow-keys .ab-timeline li::before{content:'';position:absolute;width:7px;height:7px;background:var(--df-red);left:-4px;top:15px}
+#ice-snow-keys .ab-timeline time{font:400 14px/1.65 Consolas,monospace;letter-spacing:-.02em}
+#ice-snow-keys .ab-timeline time span{display:block;font-size:12px;color:#666}
+#ice-snow-keys .ab-timeline-colon{font-size:18px;line-height:1.4;color:var(--df-red)}
+#ice-snow-keys .ab-timeline-content{display:flex;flex-wrap:wrap;gap:5px 25px;align-items:baseline}
+#ice-snow-keys .ab-timeline-content p{font-size:17px;line-height:1.6}
+#ice-snow-keys .ab-timeline-content p>span{font-size:14px;color:#666;margin-right:11px}
+#ice-snow-keys .ab-side-quest{gap:16px;align-items:baseline;border-bottom:1px dashed #aaa;padding:2px 0 10px;margin:0 0 0 9px}
+#ice-snow-keys .ab-side-quest::before{content:'↳';color:var(--df-red);font:25px/1 Arial,sans-serif}
+#ice-snow-keys .ab-side-quest>span{font-size:22px;font-weight:600;color:var(--df-ink)}
+#ice-snow-keys .ab-side-quest p{font-size:16px;color:#666}
+#ice-snow-keys .ab-side-quest i{display:none}
+#ice-snow-keys .ab-discovery-body p{font-family:"Noto Sans SC","PingFang SC",sans-serif;font-size:20px;font-weight:400;line-height:1.7}
+#ice-snow-keys .ed-archive{padding:24px 0 45px;min-height:0}
+#ice-snow-keys .ed-kicker{font:400 14px/1.5 Arial,sans-serif;letter-spacing:.12em}
+#ice-snow-keys .ed-archive-head{display:grid;grid-template-columns:1.65fr 1fr;gap:40px;align-items:center;padding:35px 0 40px}
+#ice-snow-keys .ed-archive h1{font:700 clamp(64px,8.2cqw,102px)/1.2 "Noto Serif SC","Songti SC",serif;letter-spacing:-.045em;margin:15px 0 0;overflow:visible}
+#ice-snow-keys .ed-archive h1>span{color:var(--df-red);display:inline-block;margin-left:-.25em}
+#ice-snow-keys .ed-archive-aside{position:relative;padding-left:27px;border-left:1px solid var(--df-ink);isolation:isolate}
+#ice-snow-keys .ed-archive-aside>p{font-size:17px;line-height:1.9}
+#ice-snow-keys .ed-archive-symbol{display:block;position:absolute;right:8%;top:-30px;width:52px;height:52px;background:var(--df-red);transform:rotate(-14deg);z-index:-1;opacity:.9}
+#ice-snow-keys .ed-archive-aside nav{display:flex;align-items:center;gap:17px;margin-top:21px;font-size:14px}
+#ice-snow-keys .ed-archive-aside nav a{min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:5px}
+#ice-snow-keys .ed-archive-aside nav>span{color:var(--df-red)}
+#ice-snow-keys .ed-section-top{display:flex;justify-content:space-between;align-items:baseline;border-top:3px solid var(--df-ink);padding:12px 0 16px;gap:20px}
+#ice-snow-keys .ed-section-top h2{font-size:20px;font-weight:600}
+#ice-snow-keys .ed-section-top>span{font:14px/1.5 Consolas,monospace;color:#666}
+#ice-snow-keys .ed-post-entry{display:grid;grid-template-columns:115px 1fr auto;gap:30px;padding:20px 0 27px;border-bottom:1px solid var(--df-ink);align-items:center}
+#ice-snow-keys .ed-post-entry time{align-self:start;font:400 35px/1.2 Arial,sans-serif;letter-spacing:-.05em;color:var(--df-detail-red);padding-top:4px}
+#ice-snow-keys .ed-post-entry time span{display:block;font-size:15px;letter-spacing:.03em;margin-top:8px;color:#555}
+#ice-snow-keys .ed-entry-category{font-size:14px;color:#666}
+#ice-snow-keys .ed-post-entry h3{font:600 clamp(25px,3.2cqw,38px)/1.5 "Noto Serif SC","Songti SC",serif;letter-spacing:0;margin:5px 0 10px;transition:color .2s}
+#ice-snow-keys .ed-post-entry p{font-size:16px;color:#666}
+#ice-snow-keys .ed-post-entry:hover h3{color:var(--df-detail-red)}
+#ice-snow-keys .ed-read-label{font-size:14px;border-bottom:1px solid var(--df-red);padding-bottom:4px}
+#ice-snow-keys .ed-fragments{display:grid;grid-template-columns:1fr 3fr;gap:45px;margin-top:48px;scroll-margin-top:30px}
+#ice-snow-keys .ed-fragments>header{border-top:1px dashed #777;padding-top:16px}
+#ice-snow-keys .ed-fragments h2{font:600 clamp(42px,5.2cqw,64px)/1.3 "Noto Serif SC","Songti SC",serif;margin-top:15px;letter-spacing:-.04em}
+#ice-snow-keys .ed-fragments h2>span{display:inline-block;color:var(--df-detail-red);transform:translateY(18px) rotate(9deg)}
+#ice-snow-keys .ed-fragments-intro{font-size:14px;line-height:1.7;margin-top:24px;color:#666}
+#ice-snow-keys .ed-fragment-list{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:25px;padding-top:17px;border-top:1px solid var(--df-ink)}
+#ice-snow-keys .ed-fragment-list article{position:relative;padding-top:0}
+#ice-snow-keys .ed-fragment-list article:nth-child(2){margin-top:31px;padding-top:13px;border-top:1px dashed #aaa}
+#ice-snow-keys .ed-fragment-list article:nth-child(3){margin-top:65px;padding-left:18px;border-left:2px solid var(--df-red)}
+#ice-snow-keys .ed-fragment-label{font-size:14px;color:#666}
+#ice-snow-keys .ed-fragment-list p{font:500 clamp(18px,2cqw,24px)/1.9 "Noto Serif SC","Songti SC",serif;margin-top:16px}
+#ice-snow-keys .ed-fragment-list em{font-style:normal;color:var(--df-detail-red)}
+#ice-snow-keys .ed-pencil-line{border-bottom:1px dashed var(--df-red);padding-bottom:5px}
+@media(max-width:650px){
+ #ice-snow-keys .ab-presence{top:12px}
+ #ice-snow-keys .ab-passive::before{display:none}
+ #ice-snow-keys .ab-timeline li{grid-template-columns:100px 10px 1fr;gap:5px;padding-left:15px}
+ #ice-snow-keys .ab-timeline time{font-size:13px}
+ #ice-snow-keys .ab-timeline-content{display:block}
+ #ice-snow-keys .ab-timeline-content p{font-size:16px}
+ #ice-snow-keys .ab-timeline-content p>span{display:block;font-size:13px;margin-right:0}
+ #ice-snow-keys .ab-timeline-content p+p{margin-top:5px}
+ #ice-snow-keys .ab-side-quest{gap:12px}
+ #ice-snow-keys .ab-side-quest>span{font-size:21px}
+ #ice-snow-keys .ab-discovery-body p{font-size:18px}
+ #ice-snow-keys .ed-archive-head{grid-template-columns:1fr;gap:28px;padding:25px 0}
+ #ice-snow-keys .ed-archive h1{font-size:62px}
+ #ice-snow-keys .ed-archive-aside{padding-left:16px;display:flex;gap:20px;justify-content:space-between;align-items:center}
+ #ice-snow-keys .ed-archive-aside>p{font-size:16px}
+ #ice-snow-keys .ed-archive-aside nav{margin:0;gap:10px;flex-shrink:0}
+ #ice-snow-keys .ed-archive-symbol{width:32px;height:32px;right:8px;top:-12px}
+ #ice-snow-keys .ed-section-top>span{font-size:12px}
+ #ice-snow-keys .ed-post-entry{grid-template-columns:65px 1fr;gap:17px;padding:15px 0 20px}
+ #ice-snow-keys .ed-post-entry time{font-size:26px}
+ #ice-snow-keys .ed-post-entry time span{font-size:14px}
+ #ice-snow-keys .ed-post-entry h3{font-size:24px}
+ #ice-snow-keys .ed-post-entry p{font-size:15px}
+ #ice-snow-keys .ed-read-label{grid-column:2;justify-self:start}
+ #ice-snow-keys .ed-fragments{grid-template-columns:1fr;gap:25px;margin-top:33px}
+ #ice-snow-keys .ed-fragments>header{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;align-items:baseline}
+ #ice-snow-keys .ed-fragments h2{grid-column:1;grid-row:2;font-size:47px;margin-top:0}
+ #ice-snow-keys .ed-fragments-intro{grid-column:2;grid-row:2;margin:0}
+ #ice-snow-keys .ed-fragment-list{grid-template-columns:1fr;gap:20px;padding-top:18px}
+ #ice-snow-keys .ed-fragment-list article{display:grid;grid-template-columns:55px 1fr;gap:20px}
+ #ice-snow-keys .ed-fragment-list p{font-size:22px;margin:0}
+ #ice-snow-keys .ed-fragment-list article:nth-child(2){margin:0 0 0 8%;padding-top:17px}
+ #ice-snow-keys .ed-fragment-list article:nth-child(3){margin:0 0 0 16%;padding-left:14px}
+}
+@media(min-width:651px) and (max-width:900px){
+ #ice-snow-keys .ed-fragments{grid-template-columns:1fr;gap:28px}
+ #ice-snow-keys .ed-fragments>header{display:grid;grid-template-columns:1fr 1fr;gap:8px 25px;align-items:baseline}
+ #ice-snow-keys .ed-fragments h2{grid-row:2;margin:0;font-size:52px}
+ #ice-snow-keys .ed-fragments-intro{grid-column:2;grid-row:2;margin:0}
+ #ice-snow-keys .ed-fragment-list{grid-template-columns:1.15fr 1fr 1fr;gap:28px}
+ #ice-snow-keys .ed-fragment-list p{font-size:22px}
+}
+
+/* Revision 4: quieter controls and denser editorial spacing. */
+#ice-snow-keys .df-site .ab-playbar button,
+#ice-snow-keys .df-site .ab-playbar button:hover,
+#ice-snow-keys .df-site .ab-playbar button[aria-pressed="true"]{background:none;color:var(--df-ink);border:0;border-bottom:1px solid var(--df-ink);padding:6px 0;font-size:14px}
+#ice-snow-keys .df-site .ab-playbar button:hover{color:var(--df-detail-red);border-bottom-color:var(--df-red)}
+#ice-snow-keys .ab-active-message{padding:29px 14px 14px;width:220px}
+#ice-snow-keys .df-site [data-active-close]{position:absolute;right:2px;top:0;display:grid;place-items:center;width:32px;height:32px;font:22px/1 Arial,sans-serif;color:var(--df-ink)}
+#ice-snow-keys .df-site [data-active-close]:hover{color:var(--df-detail-red)}
+#ice-snow-keys .ab-active-message p{font-size:14px;line-height:1.65}
+#ice-snow-keys .ed-archive{padding-top:16px;padding-bottom:24px}
+#ice-snow-keys .ed-archive-head{padding:18px 0 23px;gap:26px}
+#ice-snow-keys .ed-archive h1{font-size:clamp(55px,7.2cqw,88px);margin-top:8px;line-height:1.15}
+#ice-snow-keys .ed-archive-aside>p{line-height:1.65}
+#ice-snow-keys .ed-archive-aside nav{margin-top:9px}
+#ice-snow-keys .ed-section-top{padding:8px 0 5px}
+#ice-snow-keys .ed-post-entry{padding:12px 0 17px}
+#ice-snow-keys .ed-post-entry h3{margin:3px 0 5px;font-size:clamp(24px,2.9cqw,34px)}
+#ice-snow-keys .ed-fragments{margin-top:25px;gap:24px}
+#ice-snow-keys .ed-fragments>header{padding-top:10px}
+#ice-snow-keys .ed-fragments h2{margin-top:6px;font-size:clamp(39px,4.8cqw,56px)}
+#ice-snow-keys .ed-fragments h2>span{transform:translateY(8px) rotate(9deg)}
+#ice-snow-keys .ed-fragments-intro{margin-top:14px}
+#ice-snow-keys .ed-fragment-list{padding-top:10px;gap:22px}
+#ice-snow-keys .ed-fragment-list p{margin-top:8px;line-height:1.65}
+#ice-snow-keys .ed-fragment-list article:nth-child(2){margin-top:18px;padding-top:9px}
+#ice-snow-keys .ed-fragment-list article:nth-child(3){margin-top:34px}
+#ice-snow-keys .post-intents{margin:15px 0 5px 9%;gap:0 30px}
+#ice-snow-keys .post-intents li,#ice-snow-keys .post-intents li:nth-child(2n){display:block;min-height:0;padding:0;line-height:1.6}
+#ice-snow-keys .df-site .ed-intent-toggle{display:flex;align-items:baseline;gap:10px;width:100%;min-height:54px;padding:12px 0;font-size:16px;line-height:1.65;text-align:left}
+#ice-snow-keys .post-intents li strong{display:inline;font:600 18px/1.65 "Noto Serif SC","Songti SC",serif;letter-spacing:0;margin-right:3px}
+#ice-snow-keys .ed-intent-copy{flex:1;min-width:0}
+#ice-snow-keys .ed-intent-plus{font:16px/1 Arial,sans-serif;color:#777;flex-shrink:0}
+#ice-snow-keys .ed-intent-toggle:hover .ed-intent-copy,#ice-snow-keys .ed-intent-toggle[aria-expanded="true"] .ed-intent-plus{color:var(--df-detail-red)}
+#ice-snow-keys .ed-intent-toggle .ed-list-mark{width:9px;height:9px;flex-shrink:0;margin:0;background:var(--df-red)}
+#ice-snow-keys .post-intents li:nth-child(2) .ed-list-mark{border-radius:50%;border:1px solid var(--df-ink);background:none}
+#ice-snow-keys .post-intents li:nth-child(3) .ed-list-mark{transform:rotate(45deg);background:var(--df-ink)}
+#ice-snow-keys .post-intents li:nth-child(4) .ed-list-mark{background:repeating-linear-gradient(0deg,var(--df-red) 0 1px,transparent 1px 3px)}
+#ice-snow-keys .df-page .post-sheet .prose .ed-intent-note{font:400 14px/1.7 "Noto Sans SC","PingFang SC",sans-serif;color:#666;margin:0 0 10px 19px;padding-left:10px;border-left:1px dashed var(--df-red)}
+#ice-snow-keys .df-page .post-sheet .prose .ed-intent-hint{font:400 14px/1.6 "Noto Sans SC","PingFang SC",sans-serif;color:#777;margin:7px 0 18px 9%;max-width:none}
+@media(min-width:651px) and (max-width:900px){
+ #ice-snow-keys .ed-fragments{gap:18px}
+ #ice-snow-keys .ed-fragments h2{grid-row:2;font-size:45px;margin:0}
+ #ice-snow-keys .ed-fragments-intro{grid-row:2;margin:0}
+ #ice-snow-keys .ed-fragment-list p{font-size:20px}
+}
+@media(max-width:650px){
+ #ice-snow-keys .ed-archive-head{padding:16px 0 18px;gap:16px}
+ #ice-snow-keys .ed-archive h1{font-size:55px}
+ #ice-snow-keys .ed-post-entry{padding:10px 0 14px;gap:10px 16px}
+ #ice-snow-keys .ed-post-entry h3{font-size:23px}
+ #ice-snow-keys .ed-fragments{margin-top:22px;gap:16px}
+ #ice-snow-keys .ed-fragments h2{grid-row:2;margin:0;font-size:43px}
+ #ice-snow-keys .ed-fragments-intro{grid-row:2;margin:0}
+ #ice-snow-keys .ed-fragment-list{gap:12px}
+ #ice-snow-keys .ed-fragment-list p{font-size:20px;margin:0;line-height:1.65}
+ #ice-snow-keys .ed-fragment-list article:nth-child(2){margin:0 0 0 8%;padding-top:11px}
+ #ice-snow-keys .ed-fragment-list article:nth-child(3){margin:0 0 0 16%}
+ #ice-snow-keys .post-intents{margin-left:0;gap:0 18px}
+ #ice-snow-keys .df-site .ed-intent-toggle{font-size:16px;gap:7px;padding:10px 0;min-height:64px}
+ #ice-snow-keys .post-intents li strong{font-size:17px}
+ #ice-snow-keys .df-page .post-sheet .prose .ed-intent-hint{margin-left:0}
+}
+
+/* Revision 5: a two-choice character menu; only the chosen section unfolds. */
+#ice-snow-keys .ed-switch-stage{position:relative;isolation:isolate;display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:280px;border-bottom:2px solid var(--df-ink);margin:13px 0 0;overflow:hidden}
+#ice-snow-keys .ed-archive .ed-switch-titles{position:relative;z-index:3;display:flex;align-items:flex-start;flex-direction:column;gap:21px;font:900 clamp(42px,6.2cqw,76px)/1.1 "Noto Sans SC","PingFang SC",sans-serif;letter-spacing:-.04em;margin:0;padding:20px 0 30px 3%;max-width:none;overflow:visible}
+#ice-snow-keys .df-site .ed-switch-titles button{position:relative;display:block;font:inherit;line-height:1.25;letter-spacing:inherit;padding:2px 18px 7px 8px;transform:rotate(-7deg);isolation:isolate;transition:color .25s,transform .35s cubic-bezier(.2,.7,.1,1);white-space:nowrap}
+#ice-snow-keys .ed-switch-titles button:nth-child(2){margin-left:19%;transform:rotate(-7deg)}
+#ice-snow-keys .ed-switch-titles button::before{content:'';position:absolute;inset:2px -12px -2px -5px;z-index:-1;background:var(--df-ink);clip-path:polygon(3% 10%,100% 0,94% 100%,0 89%);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.2,.7,.1,1)}
+#ice-snow-keys .ed-switch-titles button:hover{transform:rotate(-4deg) translateX(7px);color:var(--df-detail-red)}
+#ice-snow-keys .ed-switch-titles button[aria-expanded="true"]{color:white;transform:rotate(-5deg) translateX(8px)}
+#ice-snow-keys .ed-switch-titles button[aria-expanded="true"]::before{transform:scaleX(1);background:var(--df-red)}
+#ice-snow-keys .ed-marisa-scene{position:relative;align-self:stretch;min-width:0;pointer-events:none}
+#ice-snow-keys .ed-marisa-cut{position:absolute;inset:30px -20px 25px 0;background:var(--df-red);clip-path:polygon(17% 6%,100% 0,81% 100%,0 83%);transform:rotate(5deg);transition:transform .55s,clip-path .55s}
+#ice-snow-keys .ed-marisa-ring{position:absolute;width:200px;height:200px;left:1%;top:18px;border:1px solid var(--df-ink);border-radius:50%;transition:transform .65s}
+#ice-snow-keys .ed-marisa-sprite{position:absolute;width:230px;height:290px;max-width:100%;right:5%;bottom:-5px;background-image:url('../images/marisa-poses.png');background-repeat:no-repeat;background-size:200% 100%;background-position:0 50%;filter:drop-shadow(-6px 2px 0 white);transform:rotate(-7deg);transition:transform .5s cubic-bezier(.2,.7,.1,1)}
+#ice-snow-keys .ed-marisa-track{position:absolute;height:13px;left:-5%;right:-10%;bottom:31px;background:repeating-linear-gradient(0deg,var(--df-ink) 0 1px,transparent 1px 4px);transform:rotate(-14deg);z-index:-1}
+#ice-snow-keys [data-mode="bits"] .ed-marisa-sprite{background-position:100% 50%;transform:translate(-2px,-10px) rotate(5deg)}
+#ice-snow-keys [data-mode="bits"] .ed-marisa-cut{transform:rotate(-9deg);clip-path:polygon(0 17%,94% 0,100% 88%,15% 100%)}
+#ice-snow-keys [data-mode="bits"] .ed-marisa-ring{transform:translate(-22px,21px) scale(.8)}
+#ice-snow-keys .is-interactive .ed-archive-panel{margin-top:19px}
+#ice-snow-keys .ed-archive-panel.is-panel-active{animation:ed-panel-enter .6s cubic-bezier(.2,.7,.1,1) both}
+@keyframes ed-panel-enter{from{opacity:0;transform:translate(12px,14px)}to{opacity:1;transform:translate(0,0)}}
+#ice-snow-keys .ed-archive.is-interactive{min-height:620px}
+/* Class is applied only if the observer starts; no-JS and reduced-motion stay readable. */
+#ice-snow-keys .ed-reveal{opacity:0;translate:0 23px;transition:opacity 1.05s ease,translate 1.05s cubic-bezier(.2,.65,.2,1);transition-delay:var(--reveal-delay,0ms)}
+#ice-snow-keys .ed-reveal.is-revealed{opacity:1;translate:0 0}
+@media(max-width:650px){
+ #ice-snow-keys .ed-switch-stage{min-height:245px;grid-template-columns:1.05fr 1fr;margin-top:7px}
+ #ice-snow-keys .ed-archive .ed-switch-titles{font-size:clamp(33px,8.2cqw,48px);gap:23px;padding:20px 0 30px}
+ #ice-snow-keys .df-site .ed-switch-titles button{padding:5px 5px 7px}
+ #ice-snow-keys .ed-switch-titles button:nth-child(2){margin-left:15%}
+ #ice-snow-keys .ed-marisa-sprite{width:185px;height:240px;right:0;max-width:120%}
+ #ice-snow-keys .ed-marisa-cut{inset:27px -5px 23px -10px}
+ #ice-snow-keys .ed-marisa-ring{width:145px;height:145px;left:-5px;top:36px}
+ #ice-snow-keys .ed-archive.is-interactive{min-height:560px}
+}
+@media(prefers-reduced-motion:reduce){
+ #ice-snow-keys .ed-reveal{opacity:1;translate:none;transition:none}
+ #ice-snow-keys .ed-archive-panel.is-panel-active{animation:none}
+ #ice-snow-keys .ed-marisa-sprite,#ice-snow-keys .ed-marisa-cut,#ice-snow-keys .ed-marisa-ring,#ice-snow-keys .ed-switch-titles button,#ice-snow-keys .ed-switch-titles button::before{transition:none}
+}
+#ice-snow-keys .ed-archive.is-interactive{min-height:0}
+
+/* Revision 6: larger character and punchier pointer / keyboard menu feedback. */
+#ice-snow-keys .ed-switch-stage{min-height:330px}
+#ice-snow-keys .ed-marisa-sprite{width:clamp(290px,32cqw,350px);height:auto;aspect-ratio:3 / 4;max-width:none;right:-2%;bottom:-35px}
+#ice-snow-keys .ed-marisa-cut{inset:27px -28px 22px -20px}
+#ice-snow-keys .ed-marisa-ring{width:245px;height:245px;left:-10%;top:20px}
+#ice-snow-keys .ed-archive .ed-switch-titles{gap:29px;padding-left:4%}
+#ice-snow-keys .df-site .ed-switch-titles button{transform-origin:left center;transition:color .16s,transform .24s cubic-bezier(.16,.9,.3,1.2)}
+#ice-snow-keys .df-site .ed-switch-titles button:is(:hover,:focus-visible){z-index:4;color:#fff;transform:translateX(12px) rotate(-10deg) scale(1.18);text-shadow:2px 2px 0 var(--df-ink)}
+#ice-snow-keys .df-site .ed-switch-titles button:is(:hover,:focus-visible)::before{transform:scaleX(1);background:var(--df-ink)}
+#ice-snow-keys .df-site .ed-switch-titles button[aria-expanded="true"]:is(:hover,:focus-visible)::before{background:var(--df-red)}
+#ice-snow-keys .ed-switch-titles button::after{content:'';position:absolute;left:4px;right:-17px;bottom:-8px;height:4px;background:var(--df-red);transform:scaleX(0) rotate(-2deg);transform-origin:left;transition:transform .2s;pointer-events:none}
+#ice-snow-keys .ed-switch-titles button:is(:hover,:focus-visible)::after{transform:scaleX(1) rotate(-2deg)}
+#ice-snow-keys .ed-switch-stage:has(button:is(:hover,:focus-visible)) .ed-marisa-cut{transform:rotate(9deg) scale(1.04)}
+#ice-snow-keys [data-mode="bits"] .ed-switch-stage:has(button:is(:hover,:focus-visible)) .ed-marisa-cut{transform:rotate(-13deg) scale(1.04)}
+@media(max-width:650px){
+ #ice-snow-keys .ed-switch-stage{min-height:280px}
+ #ice-snow-keys .ed-marisa-sprite{width:235px;height:auto;max-width:none;right:-19px;bottom:-25px}
+ #ice-snow-keys .ed-marisa-ring{width:185px;height:185px;left:-15px;top:35px}
+ #ice-snow-keys .ed-archive .ed-switch-titles{padding-left:3%;gap:28px}
+ #ice-snow-keys .df-site .ed-switch-titles button:is(:hover,:focus-visible){transform:translateX(5px) rotate(-10deg) scale(1.14)}
+}
+@media(prefers-reduced-motion:reduce){
+ #ice-snow-keys .df-site .ed-switch-titles button,#ice-snow-keys .ed-switch-titles button::after{transition:none}
+}
+/* Let the hat break above the menu frame while keeping the lower content clear. */
+#ice-snow-keys .ed-switch-stage{overflow:visible}
+#ice-snow-keys .ed-marisa-scene{clip-path:inset(-65px -12px 0 -65px)}
+
+/* Revision 7: isolate each pose at the real artwork boundary, not the sheet midpoint. */
+#ice-snow-keys .ed-switch-stage{min-height:380px}
+#ice-snow-keys .ed-marisa-sprite{width:350px;height:420px;aspect-ratio:auto;background-image:none;bottom:-35px;right:-2%}
+#ice-snow-keys .ed-marisa-pose{position:absolute;bottom:0;right:20px;display:block;height:100%;width:auto;overflow:hidden;transition:opacity .18s,scale .35s cubic-bezier(.2,.8,.2,1)}
+#ice-snow-keys .ed-marisa-read{opacity:1}
+#ice-snow-keys .ed-marisa-fly{right:-8px;opacity:0;scale:.92}
+#ice-snow-keys [data-mode="bits"] .ed-marisa-read{opacity:0;scale:.92}
+#ice-snow-keys [data-mode="bits"] .ed-marisa-fly{opacity:1;scale:1}
+#ice-snow-keys .ed-archive .ed-switch-titles{gap:26px;padding-top:25px;padding-bottom:26px;font-size:clamp(38px,5.7cqw,68px)}
+#ice-snow-keys .df-site .ed-switch-titles .ed-menu-about{display:block;position:relative;padding:2px 18px 7px 8px;margin-left:6%;font:inherit;line-height:1.25;letter-spacing:inherit;transform:rotate(-7deg);transform-origin:left center;isolation:isolate;white-space:nowrap;transition:color .16s,transform .24s cubic-bezier(.16,.9,.3,1.2)}
+#ice-snow-keys .ed-menu-about::before{content:'';position:absolute;inset:2px -12px -2px -5px;background:var(--df-ink);clip-path:polygon(3% 10%,100% 0,94% 100%,0 89%);z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform .2s}
+#ice-snow-keys .df-site .ed-menu-about:is(:hover,:focus-visible){color:white;transform:translateX(12px) rotate(-10deg) scale(1.18)}
+#ice-snow-keys .ed-menu-about:is(:hover,:focus-visible)::before{transform:scaleX(1)}
+#ice-snow-keys .ed-menu-label{display:block}
+#ice-snow-keys .ed-menu-caption{display:block;font:400 14px/1.6 "Noto Sans SC","PingFang SC",sans-serif;letter-spacing:.04em;margin-top:6px}
+#ice-snow-keys .ed-fan-credit{font-size:12px;line-height:1.7;color:#777;margin:20px 0 0;padding-top:10px;border-top:1px dashed #bbb}
+/* Preserve the typography/layout while amplifying live controls on hover and focus. */
+#ice-snow-keys .df-site .ed-impact-control{transform-origin:center;transition:scale .22s cubic-bezier(.16,.9,.3,1.2),filter .2s;scale:1}
+#ice-snow-keys .df-site .ed-impact-control:is(:hover,:focus-visible){scale:1.12;z-index:6;filter:drop-shadow(2px 2px 0 rgb(240 62 38 / .18))}
+#ice-snow-keys .df-site :is(.ed-post-entry,.df-note,.df-name,.ab-email).ed-impact-control:is(:hover,:focus-visible){scale:1.04}
+#ice-snow-keys .df-site .ed-intent-toggle.ed-impact-control:is(:hover,:focus-visible){scale:1.06}
+#ice-snow-keys .df-site .ed-impact-control:active{scale:.98}
+#ice-snow-keys .ab-presence{z-index:8}
+#ice-snow-keys .df-site .ed-pop-in{animation:ed-impact-pop .42s cubic-bezier(.16,.9,.25,1.22) both;transform-origin:top right}
+@keyframes ed-impact-pop{0%{opacity:0;scale:.72;translate:14px -6px}65%{opacity:1;scale:1.045;translate:0 0}100%{opacity:1;scale:1;translate:0 0}}
+@media(max-width:650px){
+ #ice-snow-keys .ed-switch-stage{min-height:350px}
+ #ice-snow-keys .ed-marisa-sprite{width:285px;height:350px;bottom:-15px;right:-35px}
+ #ice-snow-keys .ed-marisa-read{right:33px}
+ #ice-snow-keys .ed-marisa-fly{right:0}
+ #ice-snow-keys .ed-archive .ed-switch-titles{font-size:clamp(31px,7.6cqw,45px);gap:29px}
+ #ice-snow-keys .ed-menu-caption{font-size:13px;letter-spacing:0}
+ #ice-snow-keys .df-site .ed-switch-titles .ed-menu-about{padding:5px 5px 7px;margin-left:4%}
+ #ice-snow-keys .df-site .ed-menu-about:is(:hover,:focus-visible){transform:translateX(5px) rotate(-10deg) scale(1.14)}
+}
+@media(prefers-reduced-motion:reduce){
+ #ice-snow-keys .ed-marisa-pose,#ice-snow-keys .df-site .ed-impact-control,#ice-snow-keys .df-site .ed-menu-about,#ice-snow-keys .ed-menu-about::before{transition:none}
+ #ice-snow-keys .df-site .ed-pop-in{animation:none}
+}
+/* Never render both figures together, including during a menu change. */
+#ice-snow-keys .ed-marisa-read{display:block;opacity:1;scale:1}
+#ice-snow-keys .ed-marisa-fly{display:none;opacity:1;scale:1}
+#ice-snow-keys [data-mode="bits"] .ed-marisa-read{display:none}
+#ice-snow-keys [data-mode="bits"] .ed-marisa-fly{display:block}
+/* Keep the four-topic summary inside its menu column. */
+#ice-snow-keys .ed-menu-caption{white-space:normal;width:max-content;max-width:205px}
+@media(max-width:650px){#ice-snow-keys .ed-menu-caption{max-width:150px}}
+
+/* Revision 9: topic links are siblings of the menu button, never nested controls. */
+#ice-snow-keys .ed-menu-entry{padding-left:3%;transform:rotate(-7deg);transform-origin:left center}
+#ice-snow-keys .df-site .ed-menu-entry>button{transform:rotate(0);padding-left:5px}
+#ice-snow-keys .df-site .ed-menu-entry>button:is(:hover,:focus-visible){transform:translateX(10px) rotate(-3deg) scale(1.18)}
+#ice-snow-keys .ed-menu-topics{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:5px 0 0 6px}
+#ice-snow-keys .df-site .ed-menu-topics a{display:inline-block;min-height:26px;font:400 14px/1.7 "Noto Sans SC","PingFang SC",sans-serif;letter-spacing:0;text-decoration:underline;text-decoration-color:#bbb;text-underline-offset:4px;transform-origin:left center;transition:scale .2s,color .2s}
+#ice-snow-keys .df-site .ed-menu-topics a:is(:hover,:focus-visible){color:var(--df-detail-red);scale:1.1;text-decoration-color:var(--df-red)}
+#ice-snow-keys .ed-switch-stage{min-height:410px}
+#ice-snow-keys .df-site [data-window].ed-native-pop{animation:ed-native-popup .38s cubic-bezier(.16,.9,.25,1.16);transform-origin:center}
+@keyframes ed-native-popup{from{opacity:0;scale:.78}70%{opacity:1;scale:1.035}to{opacity:1;scale:1}}
+#ice-snow-keys .rq-page{width:min(100%,850px);margin:0 auto;padding:0 0 25px}
+#ice-snow-keys .rq-header{position:relative;display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:20px;margin:27px 0 22px;padding-bottom:25px;border-bottom:2px solid var(--df-ink)}
+#ice-snow-keys .rq-kicker{font-size:14px;line-height:1.7}
+#ice-snow-keys .df-page .rq-page h1{font:700 clamp(37px,6cqw,66px)/1.25 "Noto Serif SC","Songti SC",serif;margin:15px 0 0;letter-spacing:0;max-width:none;overflow:visible}
+#ice-snow-keys .rq-page h1>span{display:block;margin:6px 0 0 10%;color:var(--df-detail-red);white-space:nowrap}
+#ice-snow-keys .df-site .rq-orb{display:grid;place-items:center;justify-self:center;width:clamp(90px,16cqw,170px);aspect-ratio:1;transform:rotate(-12deg);border-radius:50%}
+#ice-snow-keys .rq-yinyang{position:relative;display:block;width:100%;height:100%;border:1px solid var(--df-ink);border-radius:50%;background:linear-gradient(90deg,var(--df-ink) 50%,white 50%);box-shadow:9px 9px 0 var(--df-red)}
+#ice-snow-keys .rq-yinyang::before,#ice-snow-keys .rq-yinyang::after{content:'';position:absolute;width:50%;height:50%;left:25%;border-radius:50%}
+#ice-snow-keys .rq-yinyang::before{top:0;background:radial-gradient(circle,white 0 15%,var(--df-ink) 16%)}
+#ice-snow-keys .rq-yinyang::after{bottom:0;background:radial-gradient(circle,var(--df-ink) 0 15%,white 16%)}
+#ice-snow-keys .rq-dialogue{border-left:5px solid var(--df-red);background:#f5f5f2;padding:18px 23px;min-height:105px}
+#ice-snow-keys .rq-name{font-size:14px;color:#666}
+#ice-snow-keys .rq-dialogue p{font-size:19px;line-height:1.8;margin-top:8px}
+#ice-snow-keys .rq-controls{display:flex;gap:20px;flex-wrap:wrap;margin:21px 0}
+#ice-snow-keys .df-site .rq-controls button{font-size:16px;min-height:44px;padding:10px 18px;border:1px solid var(--df-ink)}
+#ice-snow-keys .df-site .rq-controls button:first-child{background:var(--df-red);color:white;border-color:var(--df-red)}
+#ice-snow-keys .rq-shrine{position:relative;height:155px;width:240px;margin:15px auto 10px}
+#ice-snow-keys .rq-box-front{position:absolute;bottom:0;left:15px;right:15px;height:93px;background:var(--df-red);color:white;display:grid;place-items:center;font:600 26px/1.5 "Noto Serif SC",serif;transform:skewY(-4deg)}
+#ice-snow-keys .rq-box-top{position:absolute;left:6px;right:6px;bottom:91px;height:30px;background:repeating-linear-gradient(90deg,var(--df-ink) 0 8px,white 8px 14px);transform:skewY(-4deg);border:2px solid var(--df-ink)}
+#ice-snow-keys .rq-paper{position:absolute;right:0;top:51px;background:white;color:var(--df-ink);border:1px solid var(--df-ink);padding:4px 9px;font:16px/1.5 "Noto Serif SC",serif;transform:rotate(12deg)}
+#ice-snow-keys .rq-coin{position:absolute;top:0;left:105px;width:22px;height:22px;border:5px solid var(--df-ink);border-radius:50%;opacity:0}
+#ice-snow-keys .rq-counter,#ice-snow-keys .rq-note{font-size:14px;line-height:1.8;color:#666;text-align:center;margin-top:10px}
+#ice-snow-keys .rq-toss .rq-coin{animation:rq-coin-drop .7s ease-in both}
+#ice-snow-keys .rq-answer-pop{animation:rq-answer .35s cubic-bezier(.2,.8,.2,1.2)}
+#ice-snow-keys .rq-spin{animation:rq-orb-spin .9s cubic-bezier(.2,.7,.2,1)}
+@keyframes rq-coin-drop{0%{opacity:0;translate:0 -12px}15%{opacity:1}80%{opacity:1;translate:0 43px;rotate:250deg;scale:.8}100%{opacity:0;translate:0 55px;rotate:300deg;scale:.5}}
+@keyframes rq-answer{from{scale:.94;opacity:.5}to{scale:1;opacity:1}}
+@keyframes rq-orb-spin{to{rotate:360deg}}
+@media(max-width:650px){
+ #ice-snow-keys .ed-menu-topics{gap:2px;margin-left:2px}
+ #ice-snow-keys .df-site .ed-menu-topics a{font-size:13px;min-height:25px;max-width:160px;white-space:normal}
+ #ice-snow-keys .ed-switch-stage{min-height:395px}
+ #ice-snow-keys .rq-header{grid-template-columns:1.6fr 1fr;gap:8px}
+ #ice-snow-keys .df-page .rq-page h1{font-size:clamp(30px,8cqw,43px)}
+ #ice-snow-keys .rq-page h1>span{margin-left:0}
+ #ice-snow-keys .rq-dialogue{padding:15px 17px}
+ #ice-snow-keys .rq-dialogue p{font-size:17px}
+ #ice-snow-keys .rq-controls{gap:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ #ice-snow-keys .df-site [data-window].ed-native-pop,#ice-snow-keys .rq-spin,#ice-snow-keys .rq-toss .rq-coin,#ice-snow-keys .rq-answer-pop{animation:none}
+ #ice-snow-keys .df-site .ed-menu-topics a{transition:none}
+}
+
+/* Revision 10: a single-line prayer title and a short, dense waiting page. */
+#ice-snow-keys .df-page:has(.rq-page){min-height:0;padding-top:18px;padding-bottom:22px}
+#ice-snow-keys .rq-page{padding-bottom:0}
+#ice-snow-keys .rq-header{display:block;margin:15px 0 16px;padding-bottom:19px}
+#ice-snow-keys .rq-title-row{display:flex;align-items:center;gap:24px;margin-top:13px}
+#ice-snow-keys .df-site .rq-orb{width:clamp(52px,10cqw,100px);flex:0 0 auto;justify-self:auto}
+#ice-snow-keys .df-page .rq-page h1{display:block;white-space:nowrap;margin:0;font-size:clamp(29px,5.3cqw,58px);line-height:1.3;letter-spacing:0}
+#ice-snow-keys .rq-page h1>span{display:inline;margin:0;color:var(--df-detail-red)}
+#ice-snow-keys .rq-yinyang{box-shadow:5px 5px 0 var(--df-red)}
+#ice-snow-keys .rq-dialogue{min-height:0;padding:12px 18px}
+#ice-snow-keys .rq-dialogue p{font-size:18px;line-height:1.65;margin-top:4px}
+#ice-snow-keys .rq-offering-row{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:13px}
+#ice-snow-keys .rq-controls{margin:0;gap:13px}
+#ice-snow-keys .df-site .rq-controls button{padding:8px 13px;font-size:15px}
+#ice-snow-keys .rq-shrine{flex:0 0 155px;height:100px;width:155px;margin:0}
+#ice-snow-keys .rq-box-front{height:58px;left:10px;right:10px;font-size:20px}
+#ice-snow-keys .rq-box-top{bottom:57px;height:20px;left:5px;right:5px}
+#ice-snow-keys .rq-paper{top:33px;padding:1px 5px;font-size:13px}
+#ice-snow-keys .rq-coin{left:67px;width:18px;height:18px;border-width:4px;top:-12px}
+#ice-snow-keys .rq-counter,#ice-snow-keys .rq-note{margin-top:7px;text-align:left;font-size:14px}
+/* Popup opening and action hits are temporary animations, never layout overrides. */
+#ice-snow-keys .df-site [data-window].ed-native-pop{animation:ed-native-popup-impact .44s cubic-bezier(.16,.9,.25,1.12);transform-origin:50% 45%}
+@keyframes ed-native-popup-impact{0%{opacity:0;scale:.66;rotate:-5deg;translate:18px 10px}65%{opacity:1;scale:1.07;rotate:1deg;translate:0 0}100%{opacity:1;scale:1;rotate:0deg;translate:0 0}}
+#ice-snow-keys [data-window].ed-native-pop::after{content:'';position:absolute;left:-7px;right:-7px;top:-4px;height:6px;background:var(--df-red);rotate:-2deg;pointer-events:none;opacity:0;animation:ed-popup-slash .5s ease-out}
+@keyframes ed-popup-slash{0%{opacity:0;scale:.2 1}30%{opacity:1;scale:1.1 1}70%{opacity:1;scale:1 1}100%{opacity:0;scale:1 1}}
+#ice-snow-keys .cp-window .cp-marisa h2{font-size:27px}
+@media(max-width:650px){
+ #ice-snow-keys .rq-title-row{gap:16px}
+ #ice-snow-keys .df-site .rq-orb{width:50px}
+ #ice-snow-keys .df-page .rq-page h1{font-size:clamp(22px,6.5cqw,37px)}
+ #ice-snow-keys .rq-offering-row{gap:12px}
+ #ice-snow-keys .rq-controls{gap:7px;flex-direction:column;align-items:flex-start}
+ #ice-snow-keys .rq-shrine{flex-basis:145px}
+ #ice-snow-keys .rq-dialogue p{font-size:16px}
+ #ice-snow-keys .cp-window .cp-marisa h2{font-size:23px}
+}
+@media(prefers-reduced-motion:reduce){
+ #ice-snow-keys .df-site [data-window].ed-native-pop,#ice-snow-keys [data-window].ed-native-pop::after{animation:none}
+}
