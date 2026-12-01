@@ -521,3 +521,27 @@
 @media(prefers-reduced-motion:reduce){
  #ice-snow-keys .df-site [data-window].ed-native-pop,#ice-snow-keys [data-window].ed-native-pop::after{animation:none}
 }
+
+/* Revision 12: pure white paper with restrained cyan construction marks. */
+html,body{background:#fff;color-scheme:light}
+#ice-snow-keys,#ice-snow-keys .df-site{--paper:#fff;--surface:#fff;--df-paper:#fff;background:#fff}
+#ice-snow-keys .ab-discovery,#ice-snow-keys .rq-dialogue{background:#fff;border-top:1px solid #e5e9ec;border-bottom:1px solid #e5e9ec}
+#ice-snow-keys .ed-marisa-sprite{filter:drop-shadow(-3px 2px 0 white)}
+#ice-snow-keys .ed-slice{transform-box:view-box;transform-origin:center}
+#ice-snow-keys .ed-slice-hat{transform:translate(19px,-10px) rotate(-2deg)}
+#ice-snow-keys .ed-slice-body{transform:translate(-13px,0)}
+#ice-snow-keys .ed-slice-hem{transform:translate(14px,8px) rotate(1deg)}
+#ice-snow-keys [data-mode="bits"] .ed-slice-hat{transform:translate(-16px,-8px) rotate(2deg)}
+#ice-snow-keys [data-mode="bits"] .ed-slice-body{transform:translate(12px,0)}
+#ice-snow-keys [data-mode="bits"] .ed-slice-hem{transform:translate(-10px,10px)}
+#ice-snow-keys .ed-marisa-ring{border-color:var(--op-cyan);border-width:2px;clip-path:polygon(0 0,100% 0,100% 70%,0 100%)}
+#ice-snow-keys .ed-cyan-tape{position:absolute;z-index:2;width:90px;height:8px;right:5%;top:35%;background:var(--op-cyan);transform:rotate(-16deg);box-shadow:0 4px 0 #fff}
+#ice-snow-keys .ed-cyan-corner{position:absolute;left:-4%;bottom:17%;width:24px;height:24px;border-left:4px solid var(--op-cyan);border-bottom:4px solid var(--op-cyan);transform:rotate(-12deg)}
+#ice-snow-keys .df-site .ed-menu-topics a{text-decoration-color:var(--op-cyan);text-decoration-thickness:2px}
+#ice-snow-keys .ed-section-top h2{position:relative;isolation:isolate}
+#ice-snow-keys .ed-section-top h2::after{content:'';position:absolute;z-index:-1;left:-3px;right:-7px;bottom:1px;height:6px;background:var(--op-cyan);transform:rotate(-3deg)}
+#ice-snow-keys .ed-fragments>header{border-top-color:var(--op-cyan)}
+@media(max-width:650px){
+ #ice-snow-keys .ed-cyan-tape{width:58px;height:6px;right:2%;top:36%}
+ #ice-snow-keys .ed-cyan-corner{width:18px;height:18px;left:0}
+}
