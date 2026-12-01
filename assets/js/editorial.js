@@ -1,15 +1,4 @@
 (()=>{
-  const intro=document.querySelector('.ab-intro');
-  const compose=document.querySelector('[data-compose]');
-  const status=document.querySelector('.ab-compose-status');
-  function setComposition(value){
-    intro.classList.toggle('is-recomposed',value);
-    compose.setAttribute('aria-pressed',String(value));
-    status.textContent=value?'另一种秩序，也成立。':'试试另一种秩序。';
-  }
-  if(compose){
-    compose.addEventListener('click',()=>setComposition(!intro.classList.contains('is-recomposed')));
-  }
   const active=document.querySelector('[data-active]');
   if(active){
     const label=document.querySelector('[data-active-label]');
