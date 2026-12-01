@@ -18,20 +18,12 @@ task_log:
 ---
 <main class="df-page df-about" id="main-content">
   <a class="df-back" href="{{ '/' | relative_url }}">回到刚才 <span aria-hidden="true">↖</span></a>
-  <header class="ab-intro">
-    <p class="ab-kicker">ABOUT / PLAYER PROFILE</p>
-    <div class="ab-presence"><button type="button" class="ab-status" data-active aria-pressed="false" aria-expanded="false" aria-controls="ab-active-popover" aria-label="active，点击检查在线状态"><span aria-hidden="true">＋</span><span data-active-label>active</span></button><div class="ab-active-message" id="ab-active-popover" hidden><button type="button" data-active-close aria-label="关闭状态提示">×</button><p data-active-message-text role="status"></p></div></div>
-    <h1 class="ab-title"><span class="ab-ice">ice<span>？</span></span><span class="ab-snow">snow<span>？</span></span><span class="ab-answer">bingxueailin<span>！</span></span></h1>
-    <div class="ab-assembly" aria-hidden="true"><i class="ab-ring"></i><i class="ab-wedge"></i><i class="ab-rails"></i><i class="ab-grid"></i><i class="ab-square"></i><i class="ab-axis"></i><span class="ab-small-flake">❄</span></div>
-  </header>
-  <div class="ab-playbar"><button type="button" data-compose aria-pressed="false">把这一页，重新构成</button><span class="ab-compose-status ab-screen-reader" role="status">试试另一种秩序。</span></div>
-  <section class="ab-profile" aria-label="角色档案">
+  <header class="ab-intro ab-compact"><p class="ab-kicker">ABOUT / PLAYER PROFILE</p><div class="ab-presence"><button type="button" class="ab-status" data-active aria-pressed="false" aria-expanded="false" aria-controls="ab-active-popover" aria-label="active，点击检查在线状态"><span aria-hidden="true">＋</span><span data-active-label>active</span></button><div class="ab-active-message" id="ab-active-popover" hidden><button type="button" data-active-close aria-label="关闭状态提示">×</button><p data-active-message-text role="status"></p></div></div><div class="ed-character-stage ed-profile-stage" aria-hidden="true"><span class="ed-stage-red"></span><span class="ed-stage-ring"></span><span class="ed-stage-line"></span><span class="ed-stage-cyan"></span><img class="ed-character-image ed-profile-full" src="{{ '/assets/images/marisa-geometric-profile.png' | relative_url }}" alt="" decoding="async"></div><div class="ab-identity"><h1 class="ab-title"><span class="ab-ice">ice<span>？</span></span><span class="ab-snow">snow<span>？</span></span><span class="ab-answer">bingxueailin<span>！</span></span></h1><section class="ab-profile" aria-label="角色档案">
     <dl>
       <div class="ab-player"><dt>玩家名称</dt><dd>{{ page.player_name | escape }}</dd></div>
       <div class="ab-passive"><dt>被动技能</dt><dd>{{ page.passive_skill | escape }}</dd></div>
     </dl>
-    <span class="ab-profile-cut" aria-hidden="true"></span>
-  </section>
+  </section></div></header>
   <section class="ab-quests" aria-labelledby="ab-quest-title">
     {% assign records = page.task_log | sort: 'recorded_at' | reverse %}
     {% assign latest = records | first %}

@@ -2,12 +2,12 @@
 layout: default
 ---
 <article class="post-page post-sheet">
-  <header class="post-header">
+  <header class="post-header ed-post-hero"><div class="ed-post-copy">
     <a class="back-link" href="{{ '/archive/' | relative_url }}">文章目录</a>
     <p class="eyebrow"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>{% if page.category %}<span class="dot">/</span>{{ page.category }}{% endif %}</p>
     {% if page.editorial_title %}<h1><span class="ed-title-top">新的存档</span><span class="ed-title-bottom">已创建<span class="ed-period" aria-hidden="true">。</span></span></h1>{% else %}<h1>{{ page.title | escape }}</h1>{% endif %}
     {% if page.description and page.show_description != false %}<p class="post-description">{{ page.description | escape }}</p>{% endif %}
-    <div class="post-header-geometry" aria-hidden="true"><i></i><b></b><span></span></div>
+    </div><div class="ed-character-stage ed-writing-stage" aria-hidden="true"><span class="ed-stage-red"></span><span class="ed-stage-ring"></span><span class="ed-stage-line"></span><span class="ed-stage-cyan"></span><img class="ed-character-image ed-writing-full" src="{{ '/assets/images/marisa-geometric-writing.png' | relative_url }}" alt="" decoding="async"></div>
   </header>
   <div class="prose">{{ content }}</div>
   <footer class="post-finish"><span aria-hidden="true">／</span><a href="{{ '/archive/' | relative_url }}">回到文章目录</a></footer>
