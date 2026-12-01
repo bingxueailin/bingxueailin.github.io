@@ -885,6 +885,8 @@ html{scroll-behavior:smooth}
 }
 
   </style>
+<link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}">
+<script defer src="{{ '/assets/js/editorial.js' | relative_url }}"></script>
 </head>
 <body>
 <div id="ice-snow-keys" aria-label="bingxueailin 的个人博客">
@@ -897,7 +899,7 @@ html{scroll-behavior:smooth}
       <nav aria-label="主导航">
         <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>写过的</a>
         <a href="{{ '/archive/' | relative_url }}#bits">零碎</a>
-        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>这里</a>
+        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>关于我</a>
       </nav>
     </header>
     {% if page.url == '/' %}
@@ -943,10 +945,10 @@ html{scroll-behavior:smooth}
           </article>
         </section>
 
-        <section class="cp-window cp-window-marisa" data-window="marisa" id="cp-window-marisa" role="dialog" aria-modal="false" aria-label="DA☆ZE / 魔理沙" hidden>
-          <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="marisa" aria-label="移动DA☆ZE / 魔理沙小窗">DA☆ZE / 魔理沙</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="marisa" aria-label="关闭DA☆ZE / 魔理沙小窗">收起 ↗</button></header>
+        <section class="cp-window cp-window-marisa" data-window="marisa" id="cp-window-marisa" role="dialog" aria-modal="false" aria-label="DA☆ZE / 雾雨魔理沙" hidden>
+          <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="marisa" aria-label="移动DA☆ZE / 雾雨魔理沙小窗">DA☆ZE / 雾雨魔理沙</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="marisa" aria-label="关闭DA☆ZE / 雾雨魔理沙小窗">收起 ↗</button></header>
 <article class="cp-leaf cp-marisa" data-panel="marisa" aria-labelledby="cp-marisa-heading">
-            <div class="cp-copy"><p class="cp-overline">DA☆ZE</p><h2 id="cp-marisa-heading">魔理沙。</h2><p>恋符「Master Spark」</p><button class="cp-underlined cursor-interaction" type="button" data-spark aria-pressed="false">来一发。</button></div>
+            <div class="cp-copy"><p class="cp-overline">DA☆ZE</p><h2 id="cp-marisa-heading">雾雨魔理沙。</h2><p>恋符「Master Spark」</p><button class="cp-underlined cursor-interaction" type="button" data-spark aria-pressed="false">来一发。</button></div>
             <div class="op-spell" role="img" aria-label="雾雨魔理沙的星弹与魔炮"><div class="op-spell-ring"></div><div class="op-spell-stars" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span></div><div class="op-spell-ray" aria-hidden="true"></div></div>
           </article>
         </section>
@@ -1004,9 +1006,7 @@ html{scroll-behavior:smooth}
     {% elsif page.url == '/about/' %}
     {{ content }}
     {% elsif page.url == '/archive/' %}
-    <main class="df-page" id="main-content"><a class="df-back" href="{{ '/' | relative_url }}">回到刚才 <span aria-hidden="true">↖</span></a><h1>写过的。</h1><p class="df-page-subtitle">有的写完了。</p><div class="df-list">
-      {% for post in site.posts %}<a href="{{ post.url | relative_url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time><strong>{{ post.title | escape }}</strong><span aria-hidden="true">↗</span></a>{% else %}<p>这儿还空着。</p>{% endfor %}
-    </div><section class="df-archive-bits" id="bits" aria-labelledby="df-bits-title"><h2 id="df-bits-title">没接上的几句。</h2><div class="df-bit-list"><article><small>刚才</small><p>脑子已经跳到下一句了。</p></article><article><small>然后</small><p>等一下。<br>刚才想说什么？</p></article><article><small>还有</small><p>这个问题，<br>先放着。</p></article></div></section></main>
+    {% include editorial-archive.html %}
     {% elsif page.url == '/404.html' %}
     <main class="df-page" id="main-content"><a class="df-back" href="{{ '/' | relative_url }}">回到刚才 <span aria-hidden="true">↖</span></a><h1>这页没接上。</h1><div class="df-reading"><p>404。<br>换个地方看看。</p></div></main>
     {% else %}
