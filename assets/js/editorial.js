@@ -5,7 +5,7 @@
     const message=document.querySelector('.ab-active-message');
     const messageText=document.querySelector('[data-active-message-text]');
     const close=document.querySelector('[data-active-close]');
-    function closeMessage(){message.hidden=true;active.setAttribute('aria-expanded','false');active.focus();}
+    function closeMessage(){message.hidden=true;active.setAttribute('aria-expanded','false');active.setAttribute('aria-pressed','false');label.textContent='active';messageText.textContent='';active.closest('.ab-intro')?.classList.remove('is-idling');active.focus();}
     close.addEventListener('click',closeMessage);
     message.addEventListener('keydown',event=>{if(event.key==='Escape')closeMessage();});
     active.addEventListener('keydown',event=>{if(event.key==='Escape')closeMessage();});
@@ -19,7 +19,7 @@
       message.classList.add('ed-pop-in');
       active.setAttribute('aria-expanded','true');
       messageText.textContent=resting?'人在线，脑子另有安排。':'重新连接成功。刚才，说到哪了？';
-      intro.classList.toggle('is-idling',resting);
+      active.closest('.ab-intro')?.classList.toggle('is-idling',resting);
     });
   }
   const intents=document.querySelectorAll('[data-intent]');
@@ -37,7 +37,7 @@
   });
   const draw=document.querySelector('[data-quest-draw]');
   if(draw){
-    const quests=["有一只海豹想鼓掌，结果把自己拍扁了。", "小明把数学书放进冰箱，想让知识冷静一下。", "程序员去买菜：要一个西瓜。如果有番茄，就买两个。于是他买了两个西瓜。", "一块石头很有礼貌，因为它总是石分感谢。", "冰箱为什么不爱说话？因为它有点冷。", "今天不想上班的云，申请了云休假。", "一条鱼忘记怎么游泳了。它开始沉思。", "小熊剪了指甲，变成了小能。", "这条笑话没有包袱，因为出门只带了手提袋。", "一根线走进酒吧，被拒绝了。它打了个结回来：我不是线，我是结。", "电梯讲了个笑话，大家的笑点都上去了。", "为什么书架总是很淡定？因为它很有书。"];
+    const quests=["我的执行力很强。决定摆烂以后，一分钟都没耽误。", "只要不打开待办列表，今天就没有待办。", "早上好，有什么事晚上再说。晚上好，有什么事明天再说。", "别人：你有什么特长？我：我的未读消息特别长。", "人生建议：建议人生重新组织一下语言。", "今天的我已经不是昨天的我了。今天的我又多了三个没关的网页。", "情绪很稳定。稳定地在「问题不大」和「这下完了」之间切换。", "刚刚看了一眼余额。钱虽然没了，但我还是很有数的。", "我的计划非常周密，唯一没考虑到的是我不想动。", "建议大家早点睡。这样就能早点躺下玩手机。", "这件事我已经想得很清楚了。具体怎么做，等我再想想。", "精神状态良好。具体是哪个精神在值班，不太清楚。", "每天都在做减法。今天减掉了运动，明天准备减掉早起。", "收到。不一定做到，但确实收到了。", "打开文档：先调一下字体。两小时后：这个字体不适合我今天的精神状态。", "我不是拖延，我是在等一个「现在做刚刚好」的史诗级时机。"];
     let last=-1;
     draw.addEventListener('click',()=>{
       let next=Math.floor(Math.random()*(quests.length-1));
@@ -55,7 +55,7 @@
     const buttons=Array.from(archive.querySelectorAll('[data-archive-select]'));
     const panels=Array.from(archive.querySelectorAll('[data-archive-panel]'));
     function selectArchive(key,updateHash){
-      const selected=['entries','bits'].includes(key)?key:null;
+      const selected=key==='bits'?'entries':(['entries','guests'].includes(key)?key:null);
       archive.dataset.mode=selected||'idle';
       buttons.forEach(button=>button.setAttribute('aria-expanded',String(button.dataset.archiveSelect===selected)));
       panels.forEach(panel=>{
@@ -125,6 +125,8 @@
       '.ab-intro','.ab-playbar','.ab-profile','.ab-quests','.ab-discovery','.ab-contact','.ab-profile-note',
       '.ed-switch-stage','.ed-section-top','.ed-post-entry','.ed-fragments>header','.ed-fragment-list>article',
       '.rq-header','.rq-dialogue','.rq-controls','.rq-shrine','.rq-note',
+      '.ru-heading','.ru-entry','.ru-empty','.ru-more',
+      '.gf-hero','.gf-journal-head','.gf-entry','.gf-empty',
       '.post-header','.post-sheet .prose>p','.post-intents>li','.post-finish','.df-footer'
     ];
     const blocks=Array.from(new Set(document.querySelectorAll(selectors.join(','))));
