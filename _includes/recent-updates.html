@@ -1,0 +1,27 @@
+{% assign all_updates = site.posts | concat: site.guests | sort: 'date' | reverse %}
+{% assign updated_at = site.time | date: '%s' | plus: 0 %}
+{% assign recent_cutoff = updated_at | minus: 1296000 %}
+{% assign recent_count = 0 %}
+{% capture recent_rows %}
+{% for entry in all_updates %}
+  {% assign published_at = entry.date | date: '%s' | plus: 0 %}
+  {% if published_at >= recent_cutoff and published_at <= updated_at %}
+    {% assign recent_count = recent_count | plus: 1 %}
+    <a class="ru-entry" href="{{ entry.url | relative_url }}" data-recent-entry data-published-at="{{ published_at }}">
+      <time datetime="{{ entry.date | date_to_xmlschema }}">{{ entry.date | date: '%m.%d' }}<span>{{ entry.date | date: '%Y' }}</span></time>
+      <div class="ru-entry-copy">
+        <p class="ru-byline">{% if entry.collection == 'guests' %}<span class="ru-kind ru-kind-guest">朋友来稿</span><span>文／{{ entry.author | escape }}</span>{% else %}<span class="ru-kind">我的文章</span><span>文／冰雪艾琳</span>{% endif %}</p>
+        <h3>{{ entry.title | escape }}</h3>
+        {% if entry.description %}<p class="ru-excerpt">{{ entry.description | escape }}</p>{% endif %}
+      </div>
+      <span class="ru-read">读一读</span>
+    </a>
+  {% endif %}
+{% endfor %}
+{% endcapture %}
+<section class="ru-updates" aria-labelledby="ru-title" data-recent-updates>
+  <header class="ru-heading"><div><p class="ru-kicker">RECENT / 最近落下的几行</p><h2 id="ru-title">最近更新<span aria-hidden="true">。</span></h2></div><p class="ru-period">近 15 天<span>我的文章与朋友来稿</span></p></header>
+  <div class="ru-list" data-recent-list{% if recent_count == 0 %} hidden{% endif %}>{{ recent_rows }}</div>
+  <p class="ru-empty" data-recent-empty{% if recent_count > 0 %} hidden{% endif %}>最近没添新页，先翻翻写过的。</p>
+  <nav class="ru-more" aria-label="继续阅读"><a href="{{ '/archive/' | relative_url }}#entries">全部文章</a><span aria-hidden="true">／</span><a href="{{ '/friends/' | relative_url }}">去串门</a></nav>
+</section>
