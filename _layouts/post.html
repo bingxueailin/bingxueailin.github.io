@@ -5,8 +5,8 @@ layout: default
   <header class="post-header">
     <a class="back-link" href="{{ '/archive/' | relative_url }}">文章目录</a>
     <p class="eyebrow"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>{% if page.category %}<span class="dot">/</span>{{ page.category }}{% endif %}</p>
-    <h1>{{ page.title | escape }}</h1>
-    {% if page.description %}<p class="post-description">{{ page.description | escape }}</p>{% endif %}
+    {% if page.editorial_title %}<h1><span class="ed-title-top">新的存档</span><span class="ed-title-bottom">已创建<span class="ed-period" aria-hidden="true">。</span></span></h1>{% else %}<h1>{{ page.title | escape }}</h1>{% endif %}
+    {% if page.description and page.show_description != false %}<p class="post-description">{{ page.description | escape }}</p>{% endif %}
     <div class="post-header-geometry" aria-hidden="true"><i></i><b></b><span></span></div>
   </header>
   <div class="prose">{{ content }}</div>
