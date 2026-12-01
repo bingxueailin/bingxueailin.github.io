@@ -492,8 +492,8 @@
 #ice-snow-keys .cp-mah-bottom .cp-underlined{margin-top:4px!important}
 #ice-snow-keys .cp-orange{background:#fff;color:var(--df-ink)}
 #ice-snow-keys .cp-orange-slices{position:relative;width:116px;height:116px;justify-self:center;transform:rotate(-11deg)}
-#ice-snow-keys .cp-orange-slices b{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,#f6b342 0deg 42deg,transparent 42deg 360deg);transform:rotate(var(--slice-angle));transition:transform .25s,opacity .25s}
-#ice-snow-keys .cp-orange-slices b::after{content:"";position:absolute;inset:7px;border-radius:50%;background:conic-gradient(from 0deg,#ef7c23 0deg 40deg,transparent 40deg 360deg)}
+#ice-snow-keys .cp-orange-slices b{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,#171714 0deg 42deg,transparent 42deg 360deg);transform:rotate(var(--slice-angle));transition:transform .25s,opacity .25s}
+#ice-snow-keys .cp-orange-slices b::after{content:"";position:absolute;inset:7px;border-radius:50%;background:conic-gradient(from 0deg,#fff 0deg 2deg,#171714 2deg 19deg,#fff 19deg 21deg,#171714 21deg 40deg,transparent 40deg 360deg)}
 #ice-snow-keys .cp-orange-slices b:nth-child(1){--slice-angle:0deg}
 #ice-snow-keys .cp-orange-slices b:nth-child(2){--slice-angle:45deg}
 #ice-snow-keys .cp-orange-slices b:nth-child(3){--slice-angle:90deg}
@@ -632,15 +632,16 @@
 #ice-snow-keys .pk-shop-fold{position:absolute;right:0;top:18px;width:13px;height:19px;background:linear-gradient(135deg,var(--op-cyan) 0 47%,var(--df-ink) 48% 51%,#fff 52%);transition:transform .2s;transform-origin:top right}
 #ice-snow-keys .pk-shop-trigger[aria-expanded="true"] .pk-shop-fold{transform:rotate(-26deg) translate(-2px,-2px)}
 #ice-snow-keys .cp-window-marisa,#ice-snow-keys .cp-window-muse,#ice-snow-keys .cp-window-shop{box-shadow:0 0 0 4px #fff,0 0 0 5px var(--df-ink),8px 9px 0 var(--df-red)}
-#ice-snow-keys .cp-window-voice{top:190px}
+#ice-snow-keys .cp-window-voice{top:190px;width:410px}
 #ice-snow-keys .cp-window .cp-voice.pk-piano{display:block;min-height:0;padding:14px 15px 10px;background:#fff;color:var(--df-ink)}
 #ice-snow-keys .pk-piano-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:13px}
 #ice-snow-keys .cp-window .pk-piano-top h2{font:400 23px/1.3 var(--op-hand);margin:0;white-space:nowrap;transform:rotate(-4deg)}
 #ice-snow-keys .pk-piano-top .pk-piano-status{font-size:11px;line-height:1.5;text-align:right}
-#ice-snow-keys .pk-keyboard{position:relative;display:flex;width:100%;height:130px;background:var(--df-ink);padding:2px 2px 4px;gap:1px;transform:rotate(-1deg);isolation:isolate}
-#ice-snow-keys .pk-key.pk-white{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;width:20%;min-width:0;height:124px;background:#fff;padding:0 0 8px!important;border-bottom:4px solid #d1d1cd;font:500 13px/1.2 Arial,sans-serif}
+#ice-snow-keys .pk-keyboard{--pk-black-width:28px;position:relative;display:flex;width:100%;height:130px;background:var(--df-ink);border:2px solid var(--df-ink);transform:rotate(-1deg);isolation:isolate}
+#ice-snow-keys .pk-key.pk-white{position:relative;display:flex;flex:1 1 0;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;min-width:0;height:124px;background:#fff;padding:0 0 8px!important;border-bottom:4px solid #d1d1cd;font:500 13px/1.2 Arial,sans-serif}
+#ice-snow-keys .pk-key.pk-white+.pk-white{border-left:1px solid var(--df-ink)}
 #ice-snow-keys .pk-key small{font:400 11px/1.3 Arial,sans-serif;color:#66665e}
-#ice-snow-keys .pk-key.pk-black{position:absolute;left:calc(var(--pk-boundary)*20% - 16px);top:2px;z-index:2;width:32px;height:75px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;padding-bottom:8px!important;background:transparent;color:#fff;font:400 11px/1.2 Arial,sans-serif}
+#ice-snow-keys .pk-key.pk-black{position:absolute;left:calc(var(--pk-boundary)*100%/7);transform:translateX(-50%);top:0;z-index:2;width:var(--pk-black-width);height:75px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;padding-bottom:8px!important;background:transparent;color:#fff;font:400 11px/1.2 Arial,sans-serif}
 #ice-snow-keys .pk-black::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:0;bottom:0;background:var(--df-ink);border-bottom:5px solid #41413c}
 #ice-snow-keys .pk-black small{color:#c3c3bc}
 #ice-snow-keys .pk-white.is-down,#ice-snow-keys .pk-white.is-playing{background:var(--op-cyan);border-bottom-color:var(--df-ink);transform:translateY(2px)}
@@ -655,6 +656,12 @@
 #ice-snow-keys .pk-piano-controls>button:not(.cp-underlined){min-height:36px;font-size:11px!important}
 #ice-snow-keys .pk-note-count{margin-left:auto;font:400 11px/1.4 Arial,sans-serif;color:#66665e}
 #ice-snow-keys .pk-piano-controls button:disabled{opacity:.4}
+#ice-snow-keys .cp-hand-picker{display:flex;flex-wrap:wrap;gap:2px 12px;margin:11px 0 3px}
+#ice-snow-keys .cp-hand-picker button{min-height:30px;padding:3px 0!important;font:400 12px/1.5 var(--op-sans);color:#fff;opacity:.65;border-bottom:1px solid transparent}
+#ice-snow-keys .cp-hand-picker button[aria-pressed="true"]{opacity:1;border-bottom-color:#fff}
+#ice-snow-keys .cp-hand-status{min-height:24px;font-size:13px;line-height:1.7}
+#ice-snow-keys .cp-mah-actions{display:flex;gap:24px}
+#ice-snow-keys .cp-mah-actions .cp-underlined{margin-top:5px!important;min-height:36px}
 @media(max-width:650px){
  #ice-snow-keys .df-name.pk-name{width:100%;flex:0 0 100%;height:79px}
  #ice-snow-keys .df-header{padding-top:10px;row-gap:2px}
@@ -664,7 +671,8 @@
  #ice-snow-keys .pk-shop-sign{right:12px;top:18px;font-size:11px}
  #ice-snow-keys .pk-shop-fold{height:15px;width:10px}
  #ice-snow-keys .cp-window .cp-voice.pk-piano{padding:13px 9px 9px}
- #ice-snow-keys .pk-keyboard{height:126px}
+ #ice-snow-keys .cp-window-voice{width:auto}
+ #ice-snow-keys .pk-keyboard{--pk-black-width:21px;height:126px}
  #ice-snow-keys .pk-key.pk-white{height:120px}
  #ice-snow-keys .pk-piano-top{gap:6px;align-items:flex-start}
  #ice-snow-keys .cp-window .pk-piano-top h2{font-size:21px}
@@ -684,12 +692,12 @@ html{scroll-behavior:smooth}
 #ice-snow-keys .df-note strong{overflow-wrap:anywhere}
 #ice-snow-keys .pk-orange-mark{position:relative;display:block;width:30px;height:30px;transform:rotate(-12deg)}
 #ice-snow-keys .pk-orange-mark::before{content:"";position:absolute;left:-3px;top:1px;width:29px;height:29px;border:1px solid var(--df-ink);border-radius:50%;clip-path:polygon(0 0,100% 0,100% 58%,0 58%);transform:rotate(-28deg)}
-#ice-snow-keys .pk-orange-core{position:absolute;left:1px;top:3px;width:26px;height:26px;background:#ed781d;border-radius:50%;clip-path:polygon(0 0,50% 0,50% 50%,100% 50%,100% 100%,0 100%)}
+#ice-snow-keys .pk-orange-core{position:absolute;left:1px;top:3px;width:26px;height:26px;background:var(--df-ink);border-radius:50%;clip-path:polygon(0 0,50% 0,50% 50%,100% 50%,100% 100%,0 100%)}
 #ice-snow-keys .pk-orange-section{position:absolute;left:1px;top:3px;width:26px;height:26px;border-radius:50%;overflow:hidden;clip-path:polygon(0 0,50% 0,50% 50%,100% 50%,100% 100%,0 100%)}
 #ice-snow-keys .pk-orange-section b{position:absolute;left:1px;right:1px;top:50%;height:1px;background:#fff;transform:rotate(0)}
 #ice-snow-keys .pk-orange-section b:nth-child(2){transform:rotate(60deg)}
 #ice-snow-keys .pk-orange-section b:nth-child(3){transform:rotate(120deg)}
-#ice-snow-keys .pk-orange-piece{position:absolute;left:17px;top:-1px;width:13px;height:13px;background:#f6ab30;border-radius:0 100% 0 0;transform:rotate(-6deg);transform-origin:bottom left;transition:transform .2s}
+#ice-snow-keys .pk-orange-piece{position:absolute;left:17px;top:-1px;width:13px;height:13px;background:#fff;border:1px solid var(--df-ink);border-radius:0 100% 0 0;transform:rotate(-6deg);transform-origin:bottom left;transition:transform .2s}
 #ice-snow-keys .pk-orange-trigger[aria-expanded="true"] .pk-orange-piece{transform:translate(3px,-3px) rotate(-18deg)}
 #ice-snow-keys .pk-orange-trigger[aria-expanded="true"] .pk-orange-mark::before{transform:rotate(-13deg)}
 #ice-snow-keys .df-page{padding-top:35px}
@@ -796,25 +804,31 @@ html{scroll-behavior:smooth}
           <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="voice" aria-label="移动小钢琴 / 留一段小窗">小钢琴 / 留一段</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="voice" aria-label="关闭小钢琴 / 留一段小窗">收起 ↗</button></header>
 <article class="cp-leaf cp-voice pk-piano" data-panel="voice" aria-labelledby="cp-voice-heading">
             <div class="pk-piano-top"><h2 id="cp-voice-heading">弹两下。</h2><p class="pk-piano-status" aria-live="polite">弹过的会留下。</p></div>
-            <div class="pk-keyboard" role="group" aria-label="小钢琴，白键 A S D F G，黑键 W E T">
+            <div class="pk-keyboard" role="group" aria-label="小钢琴，C4 到 B4，白键 A S D F G H J，黑键 W E T Y U">
               <button class="pk-key pk-white cursor-interaction" type="button" data-piano="C4" aria-label="弹奏 C4 哆，键盘 A"><span>C</span><small>A</small></button>
               <button class="pk-key pk-white cursor-interaction" type="button" data-piano="D4" aria-label="弹奏 D4 来，键盘 S"><span>D</span><small>S</small></button>
               <button class="pk-key pk-white cursor-interaction" type="button" data-piano="E4" aria-label="弹奏 E4 咪，键盘 D"><span>E</span><small>D</small></button>
               <button class="pk-key pk-white cursor-interaction" type="button" data-piano="F4" aria-label="弹奏 F4 发，键盘 F"><span>F</span><small>F</small></button>
               <button class="pk-key pk-white cursor-interaction" type="button" data-piano="G4" aria-label="弹奏 G4 嗦，键盘 G"><span>G</span><small>G</small></button>
+              <button class="pk-key pk-white cursor-interaction" type="button" data-piano="A4" aria-label="弹奏 A4 拉，键盘 H"><span>A</span><small>H</small></button>
+              <button class="pk-key pk-white cursor-interaction" type="button" data-piano="B4" aria-label="弹奏 B4 西，键盘 J"><span>B</span><small>J</small></button>
               <button class="pk-key pk-black cursor-interaction" style="--pk-boundary:1" type="button" data-piano="Cs4" aria-label="弹奏 C升4，键盘 W"><span>C♯</span><small>W</small></button>
               <button class="pk-key pk-black cursor-interaction" style="--pk-boundary:2" type="button" data-piano="Ds4" aria-label="弹奏 D升4，键盘 E"><span>D♯</span><small>E</small></button>
               <button class="pk-key pk-black cursor-interaction" style="--pk-boundary:4" type="button" data-piano="Fs4" aria-label="弹奏 F升4，键盘 T"><span>F♯</span><small>T</small></button>
+              <button class="pk-key pk-black cursor-interaction" style="--pk-boundary:5" type="button" data-piano="Gs4" aria-label="弹奏 G升4，键盘 Y"><span>G♯</span><small>Y</small></button>
+              <button class="pk-key pk-black cursor-interaction" style="--pk-boundary:6" type="button" data-piano="As4" aria-label="弹奏 A升4，键盘 U"><span>A♯</span><small>U</small></button>
             </div>
             <div class="pk-tape" aria-label="录下的旋律"><span class="pk-tape-empty">……</span></div>
             <div class="pk-piano-controls"><button class="cp-underlined cursor-interaction" type="button" data-piano-play aria-label="回放创作的旋律" disabled>听刚才 ↗</button><button class="cursor-interaction" type="button" data-piano-undo disabled>撤一音</button><button class="cursor-interaction" type="button" data-piano-clear disabled>清空</button><span class="pk-note-count" aria-hidden="true">0 / 24</span></div>
           </article>
         </section>
 
-        <section class="cp-window cp-window-mahjong" data-window="mahjong" id="cp-window-mahjong" role="dialog" aria-modal="false" aria-label="再一局 / 七对子" hidden>
-          <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="mahjong" aria-label="移动再一局 / 七对子小窗">再一局 / 七对子</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="mahjong" aria-label="关闭再一局 / 七对子小窗">收起 ↗</button></header>
+        <section class="cp-window cp-window-mahjong" data-window="mahjong" id="cp-window-mahjong" role="dialog" aria-modal="false" aria-label="再一局 / 换个等法" hidden>
+          <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="mahjong" aria-label="移动再一局 / 换个等法小窗">再一局 / 换个等法</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="mahjong" aria-label="关闭再一局 / 换个等法小窗">收起 ↗</button></header>
 <article class="cp-leaf cp-mahjong" data-panel="mahjong" aria-labelledby="cp-mahjong-heading">
-            <div class="cp-mah-top"><div><p class="cp-overline">再一局。</p><h2 id="cp-mahjong-heading">差一张。</h2></div><span class="op-riichi-stick" aria-hidden="true"><b></b></span></div><div class="cp-hand" aria-label="六对牌和一张红中，等待另一张红中"></div><div class="cp-mah-bottom"><p class="cp-hand-status" aria-live="polite">先等着。</p><button class="cp-underlined cursor-interaction" type="button" data-draw>摸一张</button></div>
+            <div class="cp-mah-top"><div><p class="cp-overline">再一局。</p><h2 id="cp-mahjong-heading">差一张。</h2></div><span class="op-riichi-stick" aria-hidden="true"><b></b></span></div>
+            <div class="cp-hand-picker" role="group" aria-label="换一种和牌牌型"><button type="button" data-hand="pairs" aria-pressed="true">七对子</button><button type="button" data-hand="tanyao" aria-pressed="false">断幺九</button><button type="button" data-hand="straight" aria-pressed="false">一气通贯</button><button type="button" data-hand="half" aria-pressed="false">混一色</button><button type="button" data-hand="orphans" aria-pressed="false">国士无双</button></div>
+            <div class="cp-hand" role="group" aria-label="七对子，十三张牌"></div><p class="cp-hand-status" aria-live="polite">六对。等一张中。</p><div class="cp-mah-actions"><button class="cp-underlined cursor-interaction" type="button" data-draw="tsumo">摸一张</button><button class="cp-underlined cursor-interaction" type="button" data-draw="ron">荣和</button><button class="cp-underlined cursor-interaction" type="button" data-hand-reset>再摆一遍</button></div>
           </article>
         </section>
 
@@ -833,18 +847,7 @@ html{scroll-behavior:smooth}
         </section>
 </section>
 
-      <section class="df-written" aria-labelledby="df-written-title">
-        <h2 id="df-written-title">写过的<span aria-hidden="true">。</span></h2>
-        {% assign first_post = site.posts | first %}
-        {% assign second_post = site.posts[1] %}
-        {% if first_post %}
-        <a class="df-note df-note-first" href="{{ first_post.url | relative_url }}"><time class="df-note-date" datetime="{{ first_post.date | date_to_xmlschema }}">{{ first_post.date | date: "%m.%d" }}</time><strong>{{ first_post.title | escape }}</strong><span class="df-note-excerpt">{{ first_post.description | default: first_post.excerpt | strip_html | strip_newlines | truncate: 65 }}</span><span class="df-note-arrow" aria-hidden="true">↗</span></a>
-        {% else %}<a class="df-note df-note-first" href="{{ '/archive/' | relative_url }}"><strong>这里先空着。</strong></a>{% endif %}
-        <a class="df-loose-link" href="{{ '/archive/' | relative_url }}#bits"><span>还有几句</span><span class="df-offset-text">没接上的</span><span aria-hidden="true">↘</span></a>
-        {% if second_post %}
-        <a class="df-note df-note-second" href="{{ second_post.url | relative_url }}"><time class="df-note-date" datetime="{{ second_post.date | date_to_xmlschema }}">{{ second_post.date | date: "%m.%d" }}</time><strong>{{ second_post.title | escape }}<span aria-hidden="true">。</span></strong><span class="df-note-excerpt">{{ second_post.description | default: second_post.excerpt | strip_html | strip_newlines | truncate: 65 }}</span><span class="df-note-arrow" aria-hidden="true">↗</span></a>
-        {% endif %}
-      </section>
+      
     </main>
     <main class="df-page" hidden aria-live="polite"></main>
     {% elsif page.url == '/about/' %}
@@ -882,7 +885,7 @@ html{scroll-behavior:smooth}
     ['ダレカタスケテー！','ちょっと待っててー'],
     ['にっこにっこにー！','もう一回！']
   ];
-  const state={view:'home',joined:false,open:{},member:-1,spark:false,drawn:false,peeled:0,folded:false,phrase:[],type:'mixed',density:'dense',titleScale:100,bodySize:16,positions:{},found:{}};
+  const state={view:'home',joined:false,open:{},member:-1,spark:false,drawn:false,handPattern:'pairs',winMethod:'tsumo',peeled:0,folded:false,phrase:[],type:'mixed',density:'dense',titleScale:100,bodySize:16,positions:{},found:{}};
   let audioContext=null,voiceTurn=0,z=20,drag=null;
   root.querySelectorAll('.op-nine-holes b').forEach(function(dot,index){dot.style.setProperty('--light',colors[index]);});
   const mahIcon=root.querySelector('.op-point-stick');
@@ -909,11 +912,7 @@ html{scroll-behavior:smooth}
     caption.querySelector('span').textContent=memberBits[state.member]?memberBits[state.member][1]:'一起亮着。';
     caption.querySelector('strong').style.color=state.member>=0?colors[state.member]:'';
     root.querySelector('.cp-marisa').classList.toggle('is-firing',state.spark);root.querySelector('[data-spark]').setAttribute('aria-pressed',String(state.spark));root.querySelector('[data-spark]').textContent=state.spark?'先收起来。':'来一发。';
-    const pairs=[['一','萬'],['二','萬'],['三','筒'],['四','筒'],['五','索'],['六','索']];
-    const hand=pairs.flatMap(function(tile){return [tile,tile];}).concat([['中','中']]);if(state.drawn)hand.push(['中','中']);
-    root.querySelector('.cp-hand').innerHTML=hand.map(function(tile,index){return '<span class="cp-tile'+(index===13?' is-drawn':'')+'" data-suit="'+tile[1]+'" aria-label="'+(tile[1]==='中'?'红中':tile.join(''))+'"><span>'+tile[0]+'</span>'+(tile[1]==='中'?'':'<small>'+tile[1]+'</small>')+'</span>';}).join('');
-    root.querySelector('.cp-hand').setAttribute('aria-label',state.drawn?'七对子，十四张牌。':'六对牌和一张红中，等待另一张红中。');
-    root.querySelector('#cp-mahjong-heading').textContent=state.drawn?'ツモ。':'差一张。';root.querySelector('.cp-hand-status').textContent=state.drawn?'七对子。':'先等着。';root.querySelector('[data-draw]').textContent=state.drawn?'再摆一遍':'摸一张';
+    drawMahjong();
     root.querySelectorAll('.cp-orange-slices b').forEach(function(slice,index){slice.classList.toggle('is-gone',index<state.peeled);});
     root.querySelector('.cp-orange-slices').setAttribute('aria-label',(8-state.peeled)+'瓣橙子');root.querySelector('.cp-orange-status').textContent=state.peeled===8?'没了。':state.peeled?'刚才那瓣，挺甜。':'吃完再接着写。';root.querySelector('[data-peel]').textContent=state.peeled===8?'再剥一个':'拿一瓣';
     root.querySelector('.cp-shop').classList.toggle('is-folded',state.folded);root.querySelector('[data-fold]').setAttribute('aria-pressed',String(state.folded));root.querySelector('[data-fold]').textContent=state.folded?'展平 ↗':'折一下 ↙';
@@ -928,9 +927,34 @@ html{scroll-behavior:smooth}
     if(!keys.includes(key))return;state.open[key]=false;if(key==='voice')stopSound();draw();
     if(returnFocus){const trigger=root.querySelector('[data-egg="'+key+'"]');if(trigger)trigger.focus({preventScroll:true});}
   }
-    const pianoFrequencies={C4:261.6256,Cs4:277.1826,D4:293.6648,Ds4:311.127,E4:329.6276,F4:349.2282,Fs4:369.9944,G4:391.9954};
-  const pianoLabels={C4:'C',Cs4:'C♯',D4:'D',Ds4:'D♯',E4:'E',F4:'F',Fs4:'F♯',G4:'G'};
-  const computerKeys={a:'C4',w:'Cs4',s:'D4',e:'Ds4',d:'E4',f:'F4',t:'Fs4',g:'G4'};
+    const mahjongHands=[
+    {id:'pairs',name:'七对子',tiles:'1m 1m 2m 2m 3p 3p 4p 4p 5s 5s 6s 6s 7z 7z',hint:'六对。等一张中。',done:'七对，刚刚好。'},
+    {id:'tanyao',name:'断幺九',tiles:'2m 3m 4m 3m 4m 5m 4p 5p 6p 6s 7s 8s 5p 5p',hint:'一和九都没来。等五筒。',done:'断幺九。中间这些就够了。'},
+    {id:'straight',name:'一气通贯',tiles:'1m 2m 3m 4m 5m 6m 7m 8m 9m 2p 3p 4p 5s 5s',hint:'一到九排好了。等五索。',done:'一气通贯。从头接到尾。'},
+    {id:'half',name:'混一色',tiles:'1m 2m 3m 4m 5m 6m 7m 8m 9m 7z 7z 7z 1z 1z',hint:'只留一门，还有字牌。等东。',done:'混一色。中也没走。'},
+    {id:'orphans',name:'国士无双',tiles:'1m 9m 1p 9p 1s 9s 1z 2z 3z 4z 5z 6z 7z 1z',hint:'十三张各不相同。十三面听。',done:'国士无双。东又来了一张。'}
+  ];
+  function mahjongTile(code){
+    const rank=Number(code[0]),suit=code[1];
+    if(suit==='z'){const face=['东','南','西','北','白','發','中'][rank-1];return {face:face,suit:face,label:face==='中'?'红中':face};}
+    const face='一二三四五六七八九'[rank-1],kind={m:'萬',p:'筒',s:'索'}[suit];
+    return {face:face,suit:kind,label:face+kind};
+  }
+  function drawMahjong(){
+    const example=mahjongHands.find(function(hand){return hand.id===state.handPattern;})||mahjongHands[0];
+    const codes=example.tiles.split(' '),visible=state.drawn?codes:codes.slice(0,13);
+    root.querySelector('.cp-hand').innerHTML=visible.map(function(code,index){const tile=mahjongTile(code),numbered=code[1]!=='z';return '<span class="cp-tile'+(index===13?' is-drawn':'')+'" data-suit="'+tile.suit+'" role="img" aria-label="'+tile.label+'"><span>'+tile.face+'</span>'+(numbered?'<small>'+tile.suit+'</small>':'')+'</span>';}).join('');
+    root.querySelector('.cp-hand').setAttribute('aria-label',example.name+'，'+visible.length+'张牌。'+(state.drawn?'和了。':example.hint));
+    root.querySelectorAll('[data-hand]').forEach(function(button){button.setAttribute('aria-pressed',String(button.dataset.hand===example.id));});
+    root.querySelector('#cp-mahjong-heading').textContent=state.drawn?(state.winMethod==='ron'?'ロン。':'ツモ。'):'差一张。';
+    root.querySelector('.cp-hand-status').textContent=state.drawn?example.done:example.hint;
+    root.querySelectorAll('[data-draw]').forEach(function(button){button.hidden=state.drawn;});
+    root.querySelector('[data-hand-reset]').hidden=!state.drawn;
+  }
+
+    const pianoFrequencies={C4:261.6256,Cs4:277.1826,D4:293.6648,Ds4:311.127,E4:329.6276,F4:349.2282,Fs4:369.9944,G4:391.9954,Gs4:415.3047,A4:440,As4:466.1638,B4:493.8833};
+  const pianoLabels={C4:'C',Cs4:'C♯',D4:'D',Ds4:'D♯',E4:'E',F4:'F',Fs4:'F♯',G4:'G',Gs4:'G♯',A4:'A',As4:'A♯',B4:'B'};
+  const computerKeys={a:'C4',w:'Cs4',s:'D4',e:'Ds4',d:'E4',f:'F4',t:'Fs4',g:'G4',y:'Gs4',h:'A4',u:'As4',j:'B4'};
   const heldSources=new Map(),pianoVoices=new Set();
   let pianoFrame=0,pianoPlaying=false,phraseClock=null,pianoTap=0;
   function drawPiano(){
@@ -1040,11 +1064,12 @@ html{scroll-behavior:smooth}
     state.phrase=Array.isArray(old.phrase)?old.phrase.filter(function(n){return n&&Object.hasOwn(pianoFrequencies,n.note)&&Number.isFinite(n.start)&&Number.isFinite(n.duration);}).slice(0,24).map(function(n){return {note:n.note,start:Math.max(0,Math.min(12000,n.start)),duration:Math.max(100,Math.min(1800,n.duration))};}):[];
     root.querySelector('.pk-piano-status').textContent=state.phrase.length?'刚才那段还在。':'弹过的会留下。';
     state.member=Number.isInteger(old.member)&&old.member>=0&&old.member<9?old.member:-1;state.spark=old.spark===true;state.drawn=old.drawn===true;state.peeled=Number.isInteger(old.peeled)?Math.max(0,Math.min(8,old.peeled)):0;state.folded=old.folded===true;
+    state.handPattern=mahjongHands.some(function(hand){return hand.id===old.handPattern;})?old.handPattern:'pairs';state.winMethod=old.winMethod==='ron'?'ron':'tsumo';
     state.type=['mixed','sans','serif'].includes(old.type)?old.type:'mixed';state.density=['quiet','dense','more'].includes(old.density)?old.density:'dense';state.titleScale=Number.isFinite(old.titleScale)?Math.max(85,Math.min(115,old.titleScale)):100;state.bodySize=Number.isFinite(old.bodySize)?Math.max(14,Math.min(20,old.bodySize)):16;
     show(old.view||'home',false);draw();
   }
   root.addEventListener('click',function(event){
-    const button=event.target.closest('[data-view],[data-note],[data-join],[data-egg],[data-close-window],[data-member],[data-spark],[data-piano-play],[data-piano-undo],[data-piano-clear],[data-draw],[data-peel],[data-fold]');if(!button||!root.contains(button))return;event.preventDefault();
+    const button=event.target.closest('[data-view],[data-note],[data-join],[data-egg],[data-close-window],[data-member],[data-spark],[data-piano-play],[data-piano-undo],[data-piano-clear],[data-hand],[data-draw],[data-hand-reset],[data-peel],[data-fold]');if(!button||!root.contains(button))return;event.preventDefault();
     const windowNode=button.closest('[data-window]');if(windowNode)front(windowNode.dataset.window);
     if(button.dataset.egg){const key=button.dataset.egg;if(!keys.includes(key))return;if(state.open[key])closeWindow(key,false);else{stopSound();keys.forEach(function(other){state.open[other]=other===key;});state.found[key]=true;front(key);draw();}}
     else if(button.dataset.closeWindow)closeWindow(button.dataset.closeWindow,true);
@@ -1053,7 +1078,9 @@ html{scroll-behavior:smooth}
     else if(button.hasAttribute('data-piano-play')){playPhrase();return;}
     else if(button.hasAttribute('data-piano-undo')){stopSound();state.phrase.pop();phraseClock=null;root.querySelector('.pk-piano-status').textContent='撤回一个音。';drawPiano();}
     else if(button.hasAttribute('data-piano-clear')){stopSound();state.phrase=[];phraseClock=null;root.querySelector('.pk-piano-status').textContent='重新来。';drawPiano();}
-    else if(button.hasAttribute('data-draw')){state.drawn=!state.drawn;draw();}
+    else if(button.hasAttribute('data-hand')){if(!mahjongHands.some(function(hand){return hand.id===button.dataset.hand;}))return;state.handPattern=button.dataset.hand;state.drawn=false;draw();}
+    else if(button.hasAttribute('data-draw')){state.drawn=true;state.winMethod=button.dataset.draw==='ron'?'ron':'tsumo';draw();}
+    else if(button.hasAttribute('data-hand-reset')){state.drawn=false;draw();}
     else if(button.hasAttribute('data-peel')){state.peeled=(state.peeled+1)%9;draw();}
     else if(button.hasAttribute('data-fold')){state.folded=!state.folded;draw();}
     else if(button.hasAttribute('data-join')){state.joined=!state.joined;draw();}
