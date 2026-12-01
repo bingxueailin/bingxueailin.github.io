@@ -1,0 +1,61 @@
+---
+layout: default
+title: About Me
+description: 冰雪艾琳的角色档案、任务存档与联系方式。
+permalink: /about/
+player_name: 冰雪艾琳
+player_handle: bingxueailin
+species: 人类（暂定）
+passive_skill: 想着这件事，突然想起另一件
+player_status: active
+side_quest: 随缘探索中
+contact_email: bingxueailin@outlook.com
+profile_note: ※ 长期测试中。有些设定本人也没搞清楚。
+# 更新任务时新增一条记录，保留已有记录。页面自动显示最新一条，并收起旧记录。
+task_log:
+  - recorded_at: "2026-12-01T13:23:23+08:00"
+    long_term: 毕业
+    short_term: 顺利通过期末考试
+---
+<main class="df-page df-about" id="main-content">
+  <a class="df-back" href="{{ '/' | relative_url }}">回到刚才 <span aria-hidden="true">↖</span></a>
+  <header class="ab-intro">
+    <p class="ab-kicker">PLAYER PROFILE</p>
+    <p class="ab-status"><span aria-hidden="true">＋</span>{{ page.player_status | escape }}</p>
+    <h1 class="ab-title"><span>about</span><span>me<span class="ab-title-dot" aria-hidden="true">.</span></span></h1>
+    <div class="ab-name-stamp" aria-hidden="true"><span>ice</span><span>snow</span></div>
+    <div class="ab-wire" aria-hidden="true"><i></i><b></b></div>
+    <span class="ab-small-flake" aria-hidden="true">❄</span>
+    <p class="ab-handle">{{ page.player_handle | escape }}</p>
+  </header>
+  <section class="ab-profile" aria-label="角色档案">
+    <dl>
+      <div class="ab-player"><dt>玩家名称</dt><dd>{{ page.player_name | escape }}</dd></div>
+      <div class="ab-species"><dt>种族</dt><dd>{{ page.species | escape }}</dd></div>
+      <div class="ab-passive"><dt>被动技能</dt><dd>{{ page.passive_skill | escape }}</dd></div>
+    </dl>
+    <span class="ab-profile-cut" aria-hidden="true"></span>
+  </section>
+  <section class="ab-quests" aria-labelledby="ab-quest-title">
+    <div class="ab-section-heading"><h2 id="ab-quest-title">主线任务</h2><span>QUEST LOG</span></div>
+    {% assign records = page.task_log | sort: 'recorded_at' | reverse %}
+    {% assign latest = records | first %}
+    <p class="ab-save-stamp">记录于 <time datetime="{{ latest.recorded_at | escape }}">{{ latest.recorded_at | slice: 0, 10 | replace: '-', '.' }} {{ latest.recorded_at | slice: 11, 5 }}</time><span>UTC+8</span></p>
+    <dl class="ab-goals">
+      <div class="ab-long-goal"><dt>近三年</dt><dd>{{ latest.long_term | escape }}</dd><span class="ab-goal-lines" aria-hidden="true"></span></div>
+      <div class="ab-short-goal"><dt>近一个月</dt><dd>{{ latest.short_term | escape }}</dd></div>
+    </dl>
+    <div class="ab-side-quest"><span>支线任务</span><p>{{ page.side_quest | escape }}</p><i aria-hidden="true"></i></div>
+    {% if records.size > 1 %}
+    <details class="ab-history">
+      <summary>之前的记录 <span>{{ records.size | minus: 1 }}</span></summary>
+      <ol>{% for record in records offset:1 %}<li><time datetime="{{ record.recorded_at | escape }}">{{ record.recorded_at | slice: 0, 10 | replace: '-', '.' }} {{ record.recorded_at | slice: 11, 5 }}</time><dl><div><dt>近三年</dt><dd>{{ record.long_term | escape }}</dd></div><div><dt>近一个月</dt><dd>{{ record.short_term | escape }}</dd></div></dl></li>{% endfor %}</ol>
+    </details>
+    {% endif %}
+  </section>
+  <section class="ab-contact" aria-labelledby="ab-contact-title">
+    <div class="ab-section-heading"><h2 id="ab-contact-title">联系我</h2><span>CONTACT</span></div>
+    <a class="ab-email" href="mailto:{{ page.contact_email | escape }}">{{ page.contact_email | escape }}</a>
+  </section>
+  <p class="ab-profile-note">{{ page.profile_note | escape }}</p>
+</main>
