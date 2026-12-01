@@ -492,8 +492,8 @@
 #ice-snow-keys .cp-mah-bottom .cp-underlined{margin-top:4px!important}
 #ice-snow-keys .cp-orange{background:#fff;color:var(--df-ink)}
 #ice-snow-keys .cp-orange-slices{position:relative;width:116px;height:116px;justify-self:center;transform:rotate(-11deg)}
-#ice-snow-keys .cp-orange-slices b{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,#171714 0deg 42deg,transparent 42deg 360deg);transform:rotate(var(--slice-angle));transition:transform .25s,opacity .25s}
-#ice-snow-keys .cp-orange-slices b::after{content:"";position:absolute;inset:7px;border-radius:50%;background:conic-gradient(from 0deg,#fff 0deg 2deg,#171714 2deg 19deg,#fff 19deg 21deg,#171714 21deg 40deg,transparent 40deg 360deg)}
+#ice-snow-keys .cp-orange-slices b{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,#f6b342 0deg 42deg,transparent 42deg 360deg);transform:rotate(var(--slice-angle));transition:transform .25s,opacity .25s}
+#ice-snow-keys .cp-orange-slices b::after{content:"";position:absolute;inset:7px;border-radius:50%;background:conic-gradient(from 0deg,#ef7c23 0deg 40deg,transparent 40deg 360deg)}
 #ice-snow-keys .cp-orange-slices b:nth-child(1){--slice-angle:0deg}
 #ice-snow-keys .cp-orange-slices b:nth-child(2){--slice-angle:45deg}
 #ice-snow-keys .cp-orange-slices b:nth-child(3){--slice-angle:90deg}
@@ -690,16 +690,14 @@ html{scroll-behavior:smooth}
 #ice-snow-keys .df-site button,#ice-snow-keys .df-site a{cursor:pointer}
 #ice-snow-keys .df-header nav a{display:inline-flex;align-items:center;position:relative;min-height:44px;font-size:14px}
 #ice-snow-keys .df-note strong{overflow-wrap:anywhere}
-#ice-snow-keys .pk-orange-mark{position:relative;display:block;width:30px;height:30px;transform:rotate(-12deg)}
-#ice-snow-keys .pk-orange-mark::before{content:"";position:absolute;left:-3px;top:1px;width:29px;height:29px;border:1px solid var(--df-ink);border-radius:50%;clip-path:polygon(0 0,100% 0,100% 58%,0 58%);transform:rotate(-28deg)}
-#ice-snow-keys .pk-orange-core{position:absolute;left:1px;top:3px;width:26px;height:26px;background:var(--df-ink);border-radius:50%;clip-path:polygon(0 0,50% 0,50% 50%,100% 50%,100% 100%,0 100%)}
-#ice-snow-keys .pk-orange-section{position:absolute;left:1px;top:3px;width:26px;height:26px;border-radius:50%;overflow:hidden;clip-path:polygon(0 0,50% 0,50% 50%,100% 50%,100% 100%,0 100%)}
-#ice-snow-keys .pk-orange-section b{position:absolute;left:1px;right:1px;top:50%;height:1px;background:#fff;transform:rotate(0)}
-#ice-snow-keys .pk-orange-section b:nth-child(2){transform:rotate(60deg)}
-#ice-snow-keys .pk-orange-section b:nth-child(3){transform:rotate(120deg)}
-#ice-snow-keys .pk-orange-piece{position:absolute;left:17px;top:-1px;width:13px;height:13px;background:#fff;border:1px solid var(--df-ink);border-radius:0 100% 0 0;transform:rotate(-6deg);transform-origin:bottom left;transition:transform .2s}
-#ice-snow-keys .pk-orange-trigger[aria-expanded="true"] .pk-orange-piece{transform:translate(3px,-3px) rotate(-18deg)}
-#ice-snow-keys .pk-orange-trigger[aria-expanded="true"] .pk-orange-mark::before{transform:rotate(-13deg)}
+#ice-snow-keys .pk-orange-mark{display:block;width:38px;height:35px;transform:rotate(-7deg);color:var(--df-ink)}
+#ice-snow-keys .pk-orange-mark svg{display:block;width:100%;height:100%;overflow:visible}
+#ice-snow-keys .pk-citrus-mass,#ice-snow-keys .pk-citrus-sliver{fill:currentColor}
+#ice-snow-keys .pk-citrus-cut{fill:#fff}
+#ice-snow-keys .pk-citrus-arc{fill:#fff;stroke:currentColor;stroke-width:1.1;transform-origin:24px 17px;transition:transform .2s}
+#ice-snow-keys .pk-citrus-lines{fill:none;stroke:currentColor;stroke-width:1;transition:transform .2s}
+#ice-snow-keys .pk-orange-trigger[aria-expanded="true"] .pk-citrus-arc{transform:translate(3px,-3px) rotate(7deg)}
+#ice-snow-keys .pk-orange-trigger[aria-expanded="true"] .pk-citrus-lines{transform:translateX(-3px)}
 #ice-snow-keys .df-page{padding-top:35px}
 #ice-snow-keys .df-page .post-header .back-link{display:inline-flex;align-items:center;font-size:12px;min-height:38px;border-bottom:1px solid currentColor}
 #ice-snow-keys .post-header .eyebrow{font-size:12px;margin-top:36px;color:#55554f}
@@ -731,7 +729,7 @@ html{scroll-behavior:smooth}
  #ice-snow-keys .df-archive-bits{margin-top:65px}
 }
 @media(pointer:coarse){#ice-snow-keys .df-page .post-header .back-link{min-height:44px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#ice-snow-keys .pk-orange-piece{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#ice-snow-keys .pk-citrus-arc,#ice-snow-keys .pk-citrus-lines{transition:none}}
 
   </style>
 </head>
@@ -773,7 +771,7 @@ html{scroll-behavior:smooth}
         <button class="op-star-button op-secret cursor-interaction" type="button" data-egg="marisa" aria-label="纸角的星星" aria-expanded="false" aria-controls="cp-window-marisa"><span aria-hidden="true">✦</span></button>
         <button class="op-point-stick op-secret cursor-interaction" type="button" data-egg="mahjong" aria-label="横着的那一根" aria-expanded="false" aria-controls="cp-window-mahjong"><span aria-hidden="true"><b></b></span></button>
         <button class="op-voice-mark op-secret cursor-interaction" type="button" data-egg="voice" aria-label="页边的声音" aria-expanded="false" aria-controls="cp-window-voice"><span class="op-wave" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span><span aria-hidden="true">嗯——</span></button>
-              <button class="pk-orange-trigger op-secret cursor-interaction" type="button" data-egg="orange" aria-label="条纹里的橙子" aria-expanded="false" aria-controls="cp-window-orange"><span class="pk-orange-mark" aria-hidden="true"><span class="pk-orange-core"></span><span class="pk-orange-section"><b></b><b></b><b></b></span><span class="pk-orange-piece"></span></span></button>
+              <button class="pk-orange-trigger op-secret cursor-interaction" type="button" data-egg="orange" aria-label="条纹里的橙子" aria-expanded="false" aria-controls="cp-window-orange"><span class="pk-orange-mark" aria-hidden="true"><svg viewBox="0 0 44 40" focusable="false"><path class="pk-citrus-mass" d="M4 19h28a14 14 0 0 1-28 0Z"/><path class="pk-citrus-cut" d="m15 18-7 17h4l8-17Z"/><path class="pk-citrus-arc" d="M24 3a14 14 0 0 1 14 14H24Z"/><path class="pk-citrus-lines" d="M5 5h11M2 10h14M0 15h13"/><path class="pk-citrus-sliver" d="m37 25 3 1-4 11-3-1Z"/></svg></span></button>
         <section class="cp-window cp-window-muse" data-window="muse" id="cp-window-muse" role="dialog" aria-modal="false" aria-label="μ’s / 九个人" hidden>
           <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="muse" aria-label="移动μ’s / 九个人小窗">μ’s / 九个人</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="muse" aria-label="关闭μ’s / 九个人小窗">收起 ↗</button></header>
 <article class="cp-leaf cp-muse" data-panel="muse" aria-labelledby="cp-muse-heading">
