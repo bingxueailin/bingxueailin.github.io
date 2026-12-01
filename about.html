@@ -20,13 +20,10 @@ task_log:
 <main class="df-page df-about" id="main-content">
   <a class="df-back" href="{{ '/' | relative_url }}">回到刚才 <span aria-hidden="true">↖</span></a>
   <header class="ab-intro">
-    <p class="ab-kicker">PLAYER PROFILE</p>
+    <p class="ab-kicker">ABOUT / PLAYER PROFILE</p>
     <p class="ab-status"><span aria-hidden="true">＋</span>{{ page.player_status | escape }}</p>
-    <h1 class="ab-title"><span>about</span><span>me<span class="ab-title-dot" aria-hidden="true">.</span></span></h1>
-    <div class="ab-name-stamp" aria-hidden="true"><span>ice</span><span>snow</span></div>
-    <div class="ab-wire" aria-hidden="true"><i></i><b></b></div>
-    <span class="ab-small-flake" aria-hidden="true">❄</span>
-    <p class="ab-handle">{{ page.player_handle | escape }}</p>
+    <h1 class="ab-title"><span class="ab-ice">ice<span>？</span></span><span class="ab-snow">snow<span>？</span></span><span class="ab-answer">bingxueailin<span>！</span></span></h1>
+    <div class="ab-assembly" aria-hidden="true"><i class="ab-ring"></i><i class="ab-wedge"></i><i class="ab-rails"></i><i class="ab-grid"></i><i class="ab-square"></i><i class="ab-axis"></i><span class="ab-small-flake">❄</span></div>
   </header>
   <section class="ab-profile" aria-label="角色档案">
     <dl>
@@ -37,10 +34,9 @@ task_log:
     <span class="ab-profile-cut" aria-hidden="true"></span>
   </section>
   <section class="ab-quests" aria-labelledby="ab-quest-title">
-    <div class="ab-section-heading"><h2 id="ab-quest-title">主线任务</h2><span>QUEST LOG</span></div>
     {% assign records = page.task_log | sort: 'recorded_at' | reverse %}
     {% assign latest = records | first %}
-    <p class="ab-save-stamp">记录于 <time datetime="{{ latest.recorded_at | escape }}">{{ latest.recorded_at | slice: 0, 10 | replace: '-', '.' }} {{ latest.recorded_at | slice: 11, 5 }}</time><span>UTC+8</span></p>
+    <div class="ab-quest-top"><div class="ab-section-heading"><h2 id="ab-quest-title">主线任务</h2><span>QUEST LOG</span></div><p class="ab-save-stamp">记录于 <time datetime="{{ latest.recorded_at | escape }}">{{ latest.recorded_at | slice: 0, 10 | replace: '-', '.' }} {{ latest.recorded_at | slice: 11, 5 }}</time><span>UTC+8</span></p></div>
     <dl class="ab-goals">
       <div class="ab-long-goal"><dt>近三年</dt><dd>{{ latest.long_term | escape }}</dd><span class="ab-goal-lines" aria-hidden="true"></span></div>
       <div class="ab-short-goal"><dt>近一个月</dt><dd>{{ latest.short_term | escape }}</dd></div>
