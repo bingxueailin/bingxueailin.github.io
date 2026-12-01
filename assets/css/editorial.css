@@ -746,3 +746,15 @@ html,body{background:#f0f7ff;color-scheme:light}
  #ice-snow-keys .ab-identity .ab-passive dd{font-size:14px;line-height:1.6;margin-top:3px}
  #ice-snow-keys .ab-compact .ab-kicker{font-size:10px;margin-bottom:12px}
 }
+
+/* Give the longest intent a continuous magazine line. */
+#ice-snow-keys .post-intents{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:0 24px}
+#ice-snow-keys .ed-intent-copy{white-space:nowrap}
+@media(max-width:850px){
+ #ice-snow-keys .post-intents{grid-template-columns:minmax(0,1fr)}
+ #ice-snow-keys .df-site .ed-intent-toggle{min-height:43px;padding:8px 0}
+}
+@media(max-width:380px){
+ #ice-snow-keys .df-site .ed-intent-toggle{font-size:14px}
+ #ice-snow-keys .post-intents li strong{font-size:15px}
+}

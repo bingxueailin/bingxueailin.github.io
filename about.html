@@ -31,7 +31,7 @@ task_log:
     <ol class="ab-timeline">{% for record in records %}<li><time datetime="{{ record.recorded_at | escape }}">{{ record.recorded_at | slice: 0, 10 | replace: '-', '.' }}<span>{{ record.recorded_at | slice: 11, 5 }} / UTC+8</span></time><span class="ab-timeline-colon" aria-hidden="true">：</span><div class="ab-timeline-content"><p><span>近三年</span>{{ record.long_term | escape }}</p><p><span>近一个月</span>{{ record.short_term | escape }}</p></div></li>{% endfor %}</ol>
     <div class="ab-side-quest"><span>支线任务</span><p>{{ page.side_quest | escape }}</p><i aria-hidden="true"></i></div>
   </section>
-  <div class="ab-discovery"><span class="ab-discovery-label">偶然发生 / SIDE QUEST</span><div class="ab-discovery-body"><p data-quest-output aria-live="polite">前方有冷空气，请自备笑点。</p><button type="button" data-quest-draw>抽一条支线</button></div><p class="ab-discovery-note">如果你也藏着冷笑话或谐音梗，<a href="mailto:bingxueailin@outlook.com?subject=偶然发生：支线投稿">欢迎投稿</a>。</p></div>
+  <div class="ab-discovery"><span class="ab-discovery-label">偶然发生 / SIDE QUEST</span><div class="ab-discovery-body"><p data-quest-output aria-live="polite">我的执行力很强。决定摆烂以后，一分钟都没耽误。</p><button type="button" data-quest-draw>抽一条支线</button></div><p class="ab-discovery-note">如果你也藏着好笑的段子，欢迎投稿。</p></div>
   <section class="ab-contact" aria-labelledby="ab-contact-title">
     <div class="ab-section-heading"><h2 id="ab-contact-title">联系我</h2><span>CONTACT</span></div>
     <a class="ab-email" href="mailto:{{ page.contact_email | escape }}">{{ page.contact_email | escape }}</a>

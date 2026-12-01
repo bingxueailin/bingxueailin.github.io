@@ -3,12 +3,13 @@ layout: default
 ---
 <article class="post-page post-sheet">
   <header class="post-header ed-post-hero"><div class="ed-post-copy">
-    <a class="back-link" href="{{ '/archive/' | relative_url }}">文章目录</a>
+    <a class="back-link" href="{% if page.collection == 'guests' %}{{ '/friends/' | relative_url }}{% else %}{{ '/archive/' | relative_url }}{% endif %}">{% if page.collection == 'guests' %}串门来稿{% else %}文章目录{% endif %}</a>
     <p class="eyebrow"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>{% if page.category %}<span class="dot">/</span>{{ page.category }}{% endif %}</p>
     {% if page.editorial_title %}<h1><span class="ed-title-top">新的存档</span><span class="ed-title-bottom">已创建<span class="ed-period" aria-hidden="true">。</span></span></h1>{% else %}<h1>{{ page.title | escape }}</h1>{% endif %}
+    {% if page.collection == 'guests' %}<p class="gf-byline">文／{{ page.author | escape }}<span>朋友来稿 · 串门</span></p>{% endif %}
     {% if page.description and page.show_description != false %}<p class="post-description">{{ page.description | escape }}</p>{% endif %}
     </div><div class="ed-character-stage ed-writing-stage" aria-hidden="true"><span class="ed-stage-red"></span><span class="ed-stage-ring"></span><span class="ed-stage-line"></span><span class="ed-stage-cyan"></span><img class="ed-character-image ed-writing-full" src="{{ '/assets/images/marisa-geometric-writing.png' | relative_url }}" alt="" decoding="async"></div>
   </header>
   <div class="prose">{{ content }}</div>
-  <footer class="post-finish"><span aria-hidden="true">／</span><a href="{{ '/archive/' | relative_url }}">回到文章目录</a></footer>
+  <footer class="post-finish"><span aria-hidden="true">／</span><a href="{% if page.collection == 'guests' %}{{ '/friends/' | relative_url }}{% else %}{{ '/archive/' | relative_url }}{% endif %}">{% if page.collection == 'guests' %}回到串门{% else %}回到文章目录{% endif %}</a></footer>
 </article>
