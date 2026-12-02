@@ -1,0 +1,52 @@
+/* A shared first screen: the original cover on the left, one update stream on the right. */
+@media(min-width:1000px){
+ #ice-snow-keys .df-site.home-balance{min-height:100svh}
+ #ice-snow-keys .home-balance .df-home{position:relative;display:grid;grid-template-columns:minmax(0,2.6fr) minmax(0,1fr);gap:clamp(24px,2.8vw,46px);width:90%;max-width:1480px;margin:0 auto;align-items:start;isolation:isolate}
+ #ice-snow-keys .home-balance .df-home::before{content:"";position:absolute;z-index:-1;left:58%;right:0;top:244px;height:1px;background:var(--df-ink);transform:rotate(-14deg);transform-origin:left;pointer-events:none}
+ #ice-snow-keys .home-balance .df-opening{--op-title-scale:.92;min-width:0;height:670px;margin:0;z-index:2}
+ #ice-snow-keys .home-balance .df-word-first{top:40px;transform:translateX(-3px) scaleX(1.06);transform-origin:left center}
+ #ice-snow-keys .home-balance .df-word-middle{left:18%;top:185px;transform:rotate(-11deg) scaleX(1.07);transform-origin:left center}
+ #ice-snow-keys .home-balance .df-word-last{left:30%;top:327px;transform:rotate(-3deg) scaleX(1.08);transform-origin:left center}
+ #ice-snow-keys .home-balance .df-red-plane{left:66%;top:70px;height:260px}
+ #ice-snow-keys .df-site.home-balance .df-black-plane{left:27%;right:12%;top:310px;height:174px}
+ #ice-snow-keys .home-balance .df-connecting-line{top:280px}
+ #ice-snow-keys .home-balance .df-missing{left:22%;top:285px;font-size:17px}
+ #ice-snow-keys .home-balance .df-opening-aside{top:545px;width:50%;max-width:none;font-size:16px}
+ #ice-snow-keys .home-balance .df-opening-aside .df-text-link{margin-top:8px}
+ #ice-snow-keys .home-balance .op-grid-cut{height:195px}
+ #ice-snow-keys .home-balance .op-outline-word{left:26%;top:95px}
+ #ice-snow-keys .home-balance .op-offset-box{top:152px;height:133px}
+ #ice-snow-keys .home-balance .op-small-scrap{top:188px;font-size:21px}
+ #ice-snow-keys .home-balance .op-nine-holes{top:143px}
+ #ice-snow-keys .df-site.home-balance .op-star-button{top:427px;right:calc(12% + 12px)}
+ #ice-snow-keys .home-balance .op-hatched{top:488px;height:45px}
+ #ice-snow-keys .home-balance .op-point-stick{left:4%;top:492px}
+ #ice-snow-keys .home-balance .pk-orange-trigger{left:59%;top:528px}
+ #ice-snow-keys .home-balance .op-half-circle{top:500px;width:115px;height:115px}
+ #ice-snow-keys .home-balance .op-crossbar{top:578px}
+ #ice-snow-keys .home-balance .op-voice-mark{left:35%;top:608px}
+ #ice-snow-keys .home-balance .op-corner-two{top:633px}
+ #ice-snow-keys .home-balance .df-rejoin{top:608px;width:39%;right:2%}
+ #ice-snow-keys .home-balance[data-joined="true"] .df-word-first{top:40px;transform:scaleX(1.06)}
+ #ice-snow-keys .home-balance[data-joined="true"] .df-word-middle{left:11%;top:182px;transform:scaleX(1.07)}
+ #ice-snow-keys .home-balance[data-joined="true"] .df-word-last{left:25%;top:327px;transform:scaleX(1.08)}
+ #ice-snow-keys .home-balance[data-joined="true"] .df-red-plane{top:75px}
+ #ice-snow-keys .df-site.home-balance[data-joined="true"] .df-black-plane{left:22%;right:17%;top:310px;height:174px}
+ #ice-snow-keys .df-site.home-balance[data-joined="true"] .op-star-button{right:calc(17% + 12px)}
+ #ice-snow-keys .home-balance[data-joined="true"] .df-missing{left:42%;top:285px}
+ #ice-snow-keys .home-balance .ru-updates{width:auto;max-width:none;min-width:0;margin:72px 0 40px;padding:0 0 0 8px;border:0;container-type:inline-size}
+ #ice-snow-keys .home-balance .ru-heading{display:block;padding:0 0 19px;position:relative;border:0;isolation:isolate}
+ #ice-snow-keys .home-balance .ru-heading::before{content:"";position:absolute;z-index:-1;top:29px;left:-10px;width:90%;height:19px;background:var(--op-cyan);transform:rotate(-5deg)}
+ #ice-snow-keys .home-balance .ru-heading::after{content:"";position:absolute;left:68%;top:81px;width:28%;height:7px;background:var(--ed-yellow);transform:rotate(8deg)}
+ #ice-snow-keys .home-balance .ru-kicker{font-size:12px;letter-spacing:.04em;margin-bottom:7px}
+ #ice-snow-keys .home-balance .ru-heading h2{font-size:clamp(32px,12cqw,42px);line-height:1.35;transform:rotate(-4deg);transform-origin:left center}
+ #ice-snow-keys .home-balance .ru-period{display:flex;flex-wrap:wrap;gap:5px 12px;text-align:left;margin-top:14px;font-size:14px}
+ #ice-snow-keys .home-balance .ru-period>span{font-size:13px}
+ #ice-snow-keys .home-balance .ru-entry{grid-template-columns:minmax(0,1fr);gap:10px;padding:20px 0;border-bottom:1px dashed #a2bccb;background:var(--df-paper)}
+ #ice-snow-keys .home-balance .ru-entry time{display:flex;align-items:baseline;gap:9px;font-size:21px}
+ #ice-snow-keys .home-balance .ru-entry time>span{display:inline;margin:0;font-size:12px}
+ #ice-snow-keys .home-balance .ru-byline{font-size:13px;gap:4px 10px}
+ #ice-snow-keys .home-balance .ru-entry h3{font-size:clamp(23px,7.5cqw,30px);line-height:1.5;margin:9px 0 6px;overflow-wrap:anywhere}
+ #ice-snow-keys .home-balance .ru-excerpt{font-size:16px}
+ #ice-snow-keys .home-balance .ru-more{justify-content:flex-start;font-size:14px;padding-top:19px}
+}

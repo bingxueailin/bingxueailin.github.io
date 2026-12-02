@@ -1,0 +1,208 @@
+/* Two compact posters: monochrome magic and an imaginary coffee shop. */
+#ice-snow-keys .cp-window .cp-marisa.ma-body.ma-poster{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:11px 14px 10px;background:#fff;color:#111}
+#ice-snow-keys .cp-window .ma-poster h2{font:900 34px/1.15 var(--op-sans);letter-spacing:-.065em;margin:0;white-space:nowrap}
+#ice-snow-keys .ma-poster .ma-name-row{gap:8px}
+#ice-snow-keys .ma-poster .ma-intro .cp-overline{padding:3px 6px;background:#111;color:#fff;font:900 italic 17px/1 Arial,sans-serif;transform:rotate(-8deg)}
+#ice-snow-keys .ma-poster .ma-intro-note{margin-top:4px;font-size:12px}
+#ice-snow-keys .ma-poster .ma-magic-controls{position:relative;display:grid;grid-template-columns:43% minmax(0,1fr);gap:0;height:152px;margin:3px -14px 0;padding:0 12px 0 0;background:linear-gradient(109deg,#fff 0 43%,#111 43.2%);isolation:isolate}
+#ice-snow-keys .cp-window .ma-poster .ma-spell{width:100%;height:152px;max-width:none;margin:0;overflow:visible}
+#ice-snow-keys .ma-poster .ma-portrait{position:relative;left:-5px;width:118%;height:100%;transform:rotate(-8deg);z-index:1}
+#ice-snow-keys .ma-poster .ma-ink-plane{fill:#111;stroke:none}
+#ice-snow-keys .ma-poster .ma-face-plane,#ice-snow-keys .ma-poster .ma-paper-plane{fill:#fff}
+#ice-snow-keys .ma-poster .ma-orbit,#ice-snow-keys .ma-poster .ma-orbit-lines{fill:none;stroke:#111;stroke-width:.8}
+#ice-snow-keys .ma-poster .ma-orbit{stroke-dasharray:2 3}
+#ice-snow-keys .ma-poster .ma-control-copy{position:relative;z-index:2;padding:2px 0 2px 14px;color:#fff}
+#ice-snow-keys .ma-poster .ma-symbol-label{margin:0 0 5px;font:500 11px/1.4 var(--op-sans)}
+#ice-snow-keys .ma-poster .ma-symbol-label>span{display:table;letter-spacing:.2em;margin-bottom:2px;padding:0 3px;background:#111}
+#ice-snow-keys .ma-poster .ma-symbol-label strong{display:block;width:max-content;max-width:100%;padding:1px 3px;background:#111;font:900 italic 35px/.83 Arial,sans-serif;letter-spacing:-.075em;transform:translateX(-3px)}
+#ice-snow-keys .ma-poster .ma-gauge{height:12px;background:repeating-linear-gradient(110deg,#333 0 3px,#111 3px 7px);border:1px solid #777}
+#ice-snow-keys .ma-poster .ma-gauge>span{background:#fff}
+#ice-snow-keys .ma-poster .ma-gauge>b{line-height:10px}
+#ice-snow-keys .df-site .ma-poster .ma-charge-button{min-height:31px;margin-top:5px;padding:3px 7px;border:0;background:#fff;color:#111;font:900 14px/1.5 var(--op-sans);text-align:left}
+#ice-snow-keys .df-site .ma-poster .ma-charge-button[aria-pressed="true"]{background:var(--ed-yellow);color:#111}
+#ice-snow-keys .ma-poster .ma-charge-hint{font-size:10px;line-height:1.4;margin-top:3px!important;white-space:normal}
+#ice-snow-keys .ma-poster .op-spell-stars{inset:0;z-index:2;pointer-events:none}
+#ice-snow-keys .ma-poster .op-spell-stars span{color:#111}
+#ice-snow-keys .ma-poster .op-spell-ray{z-index:3}
+#ice-snow-keys .ma-poster .ma-spark-status{height:22px;min-height:0;font-size:12px;line-height:1.6;margin:0}
+#ice-snow-keys .ma-poster .ma-book{height:80px;padding:6px 0;border:0;border-top:2px solid #111;background:#fff;transform:none}
+#ice-snow-keys .ma-poster .ma-book header{font-size:12px;border:0}
+#ice-snow-keys .ma-poster .ma-book-note{font-size:14px;line-height:1.5}
+#ice-snow-keys .ma-poster .ma-borrow-slip{height:76px;padding:5px 8px;border:0;border-top:1px dashed #111;background:#eee;transform:none}
+#ice-snow-keys .ma-poster .ma-loan-heading strong{font:900 15px/1.3 var(--op-sans)}
+#ice-snow-keys .ma-poster .ma-reimu-note{background:#fff}
+#ice-snow-keys .ma-poster .ma-reimu-note.is-reimu{border-color:var(--df-red);background:#fff3f1}
+
+#ice-snow-keys .cp-window .cp-shop.af-shop-body.af-poster{position:relative;display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:10px 15px;padding:14px 18px 12px;min-height:0;background:#fff;color:#111;isolation:isolate}
+#ice-snow-keys .af-poster .af-shop-masthead{position:relative;grid-column:1/-1;height:101px;isolation:isolate}
+#ice-snow-keys .af-poster .af-shop-masthead::before{content:"";position:absolute;inset:9px -18px 0 25%;background:var(--df-red);clip-path:polygon(17% 0,100% 11%,90% 96%,0 79%);z-index:-1}
+#ice-snow-keys .af-poster .af-overline{position:absolute;right:0;top:0;font-size:11px;line-height:1.4}
+#ice-snow-keys .cp-window .af-poster h2{display:block;font:900 65px/.76 Arial,sans-serif;letter-spacing:-.085em;margin:0;transform:skewX(-9deg);transform-origin:left top}
+#ice-snow-keys .af-poster .af-brand-line{display:block;color:#111;white-space:nowrap;width:max-content}
+#ice-snow-keys .af-poster .af-brand-line+span{margin-left:43px;color:#fff;text-shadow:2px 2px #111}
+#ice-snow-keys .af-poster .af-brand-stop{color:var(--ed-yellow)}
+#ice-snow-keys .af-poster .af-shop-copy{position:relative;z-index:1}
+#ice-snow-keys .af-poster .af-cafe-scene{height:101px;margin:-3px -10px 8px -8px;transform:rotate(-6deg)}
+#ice-snow-keys .af-poster .af-cafe-scene svg{display:block;width:100%;height:100%;overflow:visible}
+#ice-snow-keys .af-cafe-yellow{fill:var(--ed-yellow)}
+#ice-snow-keys .af-cafe-red{fill:var(--df-red)}
+#ice-snow-keys .af-cafe-blue{fill:var(--op-cyan)}
+#ice-snow-keys .af-cafe-cream{fill:#fff}
+#ice-snow-keys .af-cafe-paper{fill:#fff;stroke:#111;stroke-width:1.5}
+#ice-snow-keys .af-cafe-ink{fill:#111}
+#ice-snow-keys .af-cafe-ink-line{fill:none;stroke:#111;stroke-width:1.5;stroke-linecap:square}
+#ice-snow-keys .af-cafe-handle{stroke-width:4}
+#ice-snow-keys .df-site .af-poster .af-business-sign{height:65px;gap:2px;padding:5px 6px;border:0;box-shadow:3px 3px 0 #111;background:var(--ed-yellow);transform:rotate(-4deg);text-align:center}
+#ice-snow-keys .af-poster .af-business-sign::before,#ice-snow-keys .af-poster .af-business-sign::after{display:none}
+#ice-snow-keys .af-poster .af-sign-label{font-size:10px}
+#ice-snow-keys .af-poster .af-business-sign strong{font:900 24px/1.2 var(--op-sans)}
+#ice-snow-keys .af-poster .af-sign-hint{font-size:10px}
+#ice-snow-keys .af-poster .af-business-note{height:61px;margin:12px 0 0;font-size:13px;line-height:1.65}
+#ice-snow-keys .df-site .af-poster .af-print-button{font-size:15px;min-height:34px;gap:12px;border-bottom:2px solid #111}
+#ice-snow-keys .af-poster .af-ticket-area{position:relative;padding-top:0;padding-bottom:29px;align-self:start}
+#ice-snow-keys .af-poster .af-ticket-area::before{content:"";position:absolute;inset:25px -10px 21px 25px;background:var(--op-cyan);transform:rotate(-7deg);z-index:-1}
+#ice-snow-keys .cp-window .af-poster .cp-receipt.af-receipt{height:267px;min-height:267px;max-width:none;width:100%;padding:11px 12px 13px;background:#fff;color:#111;border:1px solid #111;transform:rotate(4deg);box-shadow:none}
+#ice-snow-keys .af-poster .af-receipt-label{font-size:10px;margin-bottom:4px}
+#ice-snow-keys .cp-window .af-poster .af-receipt-brand{font-size:18px}
+#ice-snow-keys .af-poster .af-receipt-number{margin:5px 0 7px;font-size:10px}
+#ice-snow-keys .af-poster .af-ticket-content{height:137px;padding-top:7px}
+#ice-snow-keys .af-poster .af-ticket-items{gap:4px}
+#ice-snow-keys .af-poster .af-ticket-items li{font-size:13px;line-height:1.6}
+#ice-snow-keys .af-poster .af-ticket-total,#ice-snow-keys .af-poster .af-ticket-change{font-size:12px;line-height:1.5;margin-top:5px}
+#ice-snow-keys .af-poster .af-ticket-total{padding-top:6px}
+#ice-snow-keys .af-poster .af-ticket-total strong,#ice-snow-keys .af-poster .af-ticket-change strong{font-size:12px;line-height:1.5}
+#ice-snow-keys .af-poster .af-receipt-stamp{bottom:0;right:-2px;font-size:14px;padding:2px 5px;transform:rotate(-13deg)}
+#ice-snow-keys .af-poster .af-receipt-foot{font-size:10px;margin:5px 0}
+#ice-snow-keys .af-poster .af-barcode{height:10px;width:90%}
+#ice-snow-keys .df-site .af-poster .af-fold-button{position:absolute;left:0;bottom:0;margin:0;font-size:12px;min-height:25px}
+@media(max-width:650px){
+ #ice-snow-keys .cp-window .ma-poster h2{font-size:28px}
+ #ice-snow-keys .ma-poster .ma-intro .cp-overline{font-size:14px}
+ #ice-snow-keys .ma-poster .ma-symbol-label strong{font-size:32px}
+ #ice-snow-keys .ma-poster .ma-charge-hint{font-size:10px}
+ #ice-snow-keys .cp-window .cp-shop.af-shop-body.af-poster{padding:13px 14px 11px;gap:10px 12px}
+ #ice-snow-keys .cp-window .af-poster h2{font-size:59px}
+ #ice-snow-keys .af-poster .af-brand-line+span{margin-left:34px}
+ #ice-snow-keys .af-poster .af-shop-masthead{height:92px}
+ #ice-snow-keys .af-poster .af-cafe-scene{height:95px}
+ #ice-snow-keys .af-poster .af-business-sign strong{font-size:21px}
+ #ice-snow-keys .af-poster .af-business-note{font-size:12px;height:72px}
+ #ice-snow-keys .df-site .af-poster .af-print-button{font-size:14px;gap:6px}
+ #ice-snow-keys .cp-window .af-poster .cp-receipt.af-receipt{padding-left:9px;padding-right:9px}
+ #ice-snow-keys .cp-window .af-poster .af-receipt-brand{font-size:16px}
+}
+@media(max-width:360px){
+ #ice-snow-keys .cp-window .ma-poster h2{font-size:25px}
+ #ice-snow-keys .ma-poster .ma-symbol-label strong{font-size:28px}
+ #ice-snow-keys .ma-poster .ma-magic-controls{grid-template-columns:40% minmax(0,1fr)}
+ #ice-snow-keys .cp-window .af-poster h2{font-size:51px}
+ #ice-snow-keys .af-poster .af-shop-masthead{height:80px}
+ #ice-snow-keys .af-poster .af-brand-line+span{margin-left:27px}
+ #ice-snow-keys .af-poster .af-cafe-scene{height:82px}
+ #ice-snow-keys .af-poster .af-business-note{height:85px}
+ #ice-snow-keys .cp-window .af-poster .af-receipt-brand{font-size:13px}
+ #ice-snow-keys .af-poster .af-ticket-items li{font-size:12px}
+ #ice-snow-keys .af-poster .af-ticket-change{flex-wrap:wrap;gap:0 4px}
+ #ice-snow-keys .df-site .af-poster .af-print-button{font-size:13px;gap:4px}
+}
+
+/* Walnut, cream paper and muted matcha keep the cafe's geometric composition. */
+#ice-snow-keys .cp-window-shop{outline-color:#71553e;box-shadow:3px 4px 0 #71553e}
+#ice-snow-keys .cp-window-shop .cp-window-head{background:#e6d4b9;color:#49382b;border-color:#71553e}
+#ice-snow-keys .cp-window .cp-shop.af-shop-body.af-poster{background:repeating-linear-gradient(93deg,#70553808 0 1px,transparent 1px 35px),#f6efdf;color:#49382b}
+#ice-snow-keys .af-poster .af-shop-masthead::before{background:#ae835b}
+#ice-snow-keys .af-poster .af-overline{font-family:var(--op-serif);letter-spacing:.1em;color:#49382b}
+#ice-snow-keys .af-poster .af-brand-line{color:#49382b}
+#ice-snow-keys .af-poster .af-brand-line+span{color:#fff8e9;text-shadow:2px 2px #49382b}
+#ice-snow-keys .af-poster .af-brand-stop{color:#d8be8b}
+#ice-snow-keys .af-poster .af-cafe-yellow{fill:#d8be8b}
+#ice-snow-keys .af-poster .af-cafe-red{fill:#977454}
+#ice-snow-keys .af-poster .af-cafe-blue{fill:#9aa58c}
+#ice-snow-keys .af-poster .af-cafe-cream{fill:#fff8e9}
+#ice-snow-keys .af-poster .af-cafe-paper{fill:#fff8e9;stroke:#49382b}
+#ice-snow-keys .af-poster .af-cafe-ink{fill:#49382b}
+#ice-snow-keys .af-poster .af-cafe-ink-line{stroke:#49382b}
+#ice-snow-keys .df-site .af-poster .af-business-sign{background:#765940;color:#fff8e9;box-shadow:3px 3px 0 #cbb18c}
+#ice-snow-keys .af-poster .af-ticket-area::before{background:#a0ab91}
+#ice-snow-keys .cp-window .af-poster .cp-receipt.af-receipt{background:#fffbf2;color:#49382b;border-color:#71553e}
+#ice-snow-keys .af-poster .af-ticket-content{border-top-color:#92785f}
+#ice-snow-keys .af-poster .af-receipt-stamp{border-color:#99543f;color:#99543f}
+#ice-snow-keys .af-poster .af-barcode{background:repeating-linear-gradient(90deg,#49382b 0 1px,transparent 1px 3px,#49382b 3px 5px,transparent 5px 7px)}
+#ice-snow-keys .df-site .af-poster .af-print-button{border-color:#71553e}
+#ice-snow-keys .af-poster .af-print-button>span{color:#99543f}
+
+/* The same blue-white paper as the homepage, with room for the loan note. */
+#ice-snow-keys .cp-window-marisa .cp-window-head,#ice-snow-keys .cp-window .cp-marisa.ma-body.ma-poster{background:var(--df-paper)}
+#ice-snow-keys .ma-poster .ma-magic-controls{background:linear-gradient(109deg,var(--df-paper) 0 43%,#111 43.2%)}
+#ice-snow-keys .ma-poster .ma-face-plane,#ice-snow-keys .ma-poster .ma-paper-plane{fill:var(--df-paper)}
+#ice-snow-keys .ma-poster .ma-book{background:var(--df-paper)}
+#ice-snow-keys .ma-poster .ma-borrow-slip{height:auto;min-height:126px;padding:9px 10px;background:#e4eef8}
+#ice-snow-keys .ma-poster .ma-borrow-slip>p{height:auto;min-height:30px;margin-top:5px;font-size:13px;line-height:1.6}
+#ice-snow-keys .ma-poster .ma-reimu-note{display:block;height:auto;min-height:45px;padding:5px 8px;background:var(--df-paper)}
+#ice-snow-keys .ma-poster .ma-reimu-label{font-size:11px;line-height:1.4}
+#ice-snow-keys .ma-poster .ma-reimu-note p{font-size:13px;line-height:1.6;margin-top:2px}
+#ice-snow-keys .mu-paper-note{height:112px;padding:8px 10px}
+#ice-snow-keys .mu-paper-note [data-muse-note-name]{font-weight:700;font-size:13px;color:var(--df-ink)}
+#ice-snow-keys .mu-paper-note [data-muse-note]{font-size:15px;line-height:1.5;margin-top:5px}
+#ice-snow-keys .mu-paper-note [data-muse-note-translation]{font-size:13px;line-height:1.5;margin-top:4px}
+
+/* Snapshot fragments fly away, then the ordinary close/reset flow runs. */
+#ice-snow-keys [data-window="marisa"].is-blasting{visibility:hidden;pointer-events:none}
+#ice-snow-keys .ma-detonation{position:absolute;pointer-events:none;isolation:isolate}
+#ice-snow-keys .ma-burst-shard{position:absolute;inset:0;animation:ma-paper-burst .55s cubic-bezier(.12,.65,.22,1) both;will-change:transform,opacity}
+#ice-snow-keys .ma-burst-flash{position:absolute;inset:18% -6%;z-index:2;background:var(--ed-yellow);clip-path:polygon(50% 0,58% 31%,88% 10%,72% 43%,100% 50%,69% 57%,88% 90%,56% 70%,50% 100%,43% 70%,10% 91%,29% 58%,0 50%,31% 43%,11% 10%,43% 31%);animation:ma-burst-flash .35s ease-out both}
+@keyframes ma-paper-burst{0%{opacity:1;transform:none}100%{opacity:0;transform:translate(var(--burst-x),var(--burst-y)) rotate(var(--burst-angle)) scale(.7)}}
+@keyframes ma-burst-flash{0%{opacity:0;transform:scale(.2)}15%{opacity:.85}100%{opacity:0;transform:scale(1.35)}}
+@media(prefers-reduced-motion:reduce){#ice-snow-keys .ma-burst-shard,#ice-snow-keys .ma-burst-flash{animation:none}}
+
+/* The book and its loan note share a row, including on narrow screens. */
+#ice-snow-keys .ma-paper-desk{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}
+#ice-snow-keys .ma-paper-desk>.ma-book,#ice-snow-keys .ma-paper-desk>.ma-borrow-slip{grid-column:auto;grid-row:auto}
+#ice-snow-keys .ma-poster .ma-paper-desk .ma-book{display:flex;flex-direction:column;gap:7px;height:auto;min-height:184px;padding:8px 0 0;min-width:0}
+#ice-snow-keys .ma-paper-desk .ma-book header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:3px 8px;min-height:19px}
+#ice-snow-keys .ma-poster .ma-paper-desk .ma-book-note{flex:1;min-height:70px;align-self:stretch;overflow-wrap:anywhere;line-height:1.6}
+#ice-snow-keys .ma-paper-desk .ma-book-actions{display:flex;flex-direction:row;justify-content:space-between;align-items:end;gap:8px;margin-top:auto}
+#ice-snow-keys .ma-poster .ma-paper-desk .ma-borrow-slip{min-height:184px;height:auto;margin:0;padding:9px 9px 7px;border-top:2px solid #111}
+#ice-snow-keys .ma-paper-desk .ma-loan-heading{flex-wrap:wrap;gap:2px 6px}
+#ice-snow-keys .ma-paper-desk .ma-reimu-note{padding:5px 6px;min-height:55px}
+#ice-snow-keys .ma-paper-desk .ma-reimu-label{white-space:normal;overflow-wrap:anywhere}
+
+/* Flat shapes, richer pigments and brushed surfaces; no rendered still-life. */
+#ice-snow-keys .cp-window-shop .cp-window-head{background:#513123;color:#fff0d1;border-color:#2c180f}
+#ice-snow-keys .cp-window .cp-shop.af-shop-body.af-poster{background:repeating-linear-gradient(94deg,#e4a24c0b 0 1px,transparent 1px 21px),#3e261b;color:#fff0d1}
+#ice-snow-keys .af-poster .af-shop-masthead::before{background:#a95128}
+#ice-snow-keys .af-poster .af-overline{color:#f0ce95}
+#ice-snow-keys .af-poster .af-brand-line{color:#fff0d1}
+#ice-snow-keys .af-poster .af-brand-line+span{color:#f7dba5;text-shadow:2px 2px #24140d}
+#ice-snow-keys .af-poster .af-brand-stop{color:#db9d48}
+#ice-snow-keys .af-poster .af-cafe-yellow{fill:#cc8c39}
+#ice-snow-keys .af-poster .af-cafe-red{fill:#b76b37}
+#ice-snow-keys .af-poster .af-cafe-blue{fill:#788244}
+#ice-snow-keys .af-poster .af-cafe-cream,#ice-snow-keys .af-poster .af-cafe-paper{fill:#fff0c9}
+#ice-snow-keys .af-poster .af-cafe-paper{stroke:#27160e}
+#ice-snow-keys .af-poster .af-cafe-ink{fill:#27160e}
+#ice-snow-keys .af-poster .af-cafe-ink-line{stroke:#27160e;stroke-linecap:round}
+#ice-snow-keys .df-site .af-poster .af-business-sign{background:#ddad65;color:#332015;box-shadow:3px 3px 0 #1e100a}
+#ice-snow-keys .af-poster .af-ticket-area{isolation:isolate;z-index:0}
+#ice-snow-keys .af-poster .af-ticket-area::before{background:#6d7840;z-index:-1}
+#ice-snow-keys .cp-window .af-poster .cp-receipt.af-receipt{position:relative;z-index:1;height:auto;min-height:285px;padding-bottom:24px;overflow:hidden;background:#fff4dc;color:#422818;opacity:1;backface-visibility:hidden}
+#ice-snow-keys .af-poster .af-ticket-content{display:grid;align-content:start;gap:5px;height:auto;min-height:142px}
+#ice-snow-keys .af-poster .af-ticket-total,#ice-snow-keys .af-poster .af-ticket-change{margin:0}
+#ice-snow-keys .af-poster .af-receipt-stamp{position:static;justify-self:end;margin:3px 0 0;transform:rotate(-9deg)}
+#ice-snow-keys .af-poster .af-receipt-label,#ice-snow-keys .af-poster .af-receipt-foot{color:#796044}
+#ice-snow-keys .df-site .af-poster .af-print-button{border-color:#f2c78a}
+#ice-snow-keys .af-poster .af-print-button>span{color:#e3a350}
+#ice-snow-keys .df-site .af-poster .af-fold-button{z-index:2}
+#ice-snow-keys .af-poster .af-receipt.af-receipt-print{animation:af-solid-print .3s ease-out}
+#ice-snow-keys .af-poster .cp-receipt-fold{z-index:3;pointer-events:none;border-top-color:#d0ad76}
+#ice-snow-keys .af-poster.is-folded .cp-receipt-fold{border-top-width:28px;border-left-width:28px}
+@keyframes af-solid-print{from{translate:0 -6px}to{translate:0 0}}
+@media(max-width:360px){
+ #ice-snow-keys .ma-paper-desk{gap:9px}
+ #ice-snow-keys .ma-paper-desk .ma-book header,#ice-snow-keys .ma-paper-desk .ma-book header span{font-size:11px}
+ #ice-snow-keys .ma-poster .ma-paper-desk .ma-book-note{font-size:12px}
+ #ice-snow-keys .ma-paper-desk .ma-borrow-slip>p,#ice-snow-keys .ma-paper-desk .ma-reimu-note p{font-size:12px}
+ #ice-snow-keys .ma-paper-desk .ma-loan-heading strong{font-size:14px}
+ #ice-snow-keys .ma-paper-desk .ma-reimu-label{font-size:10px}
+ #ice-snow-keys .ma-poster .ma-paper-desk .ma-borrow-slip{padding-left:6px;padding-right:6px}
+}
