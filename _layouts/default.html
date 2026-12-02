@@ -887,22 +887,26 @@ html{scroll-behavior:smooth}
 }
 
   </style>
-<link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}?v=20261201nowrap">
+<link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}?v=20261202archive45b">
 <script defer src="{{ '/assets/js/editorial.js' | relative_url }}?v=20261201reset"></script>
-<link rel="stylesheet" href="{{ '/assets/css/friends.css' | relative_url }}?v=20261201directory">
+<link rel="stylesheet" href="{{ '/assets/css/friends.css' | relative_url }}?v=20261202friends53">
 <script defer src="{{ '/assets/js/friends.js' | relative_url }}?v=20261201reset"></script>
-<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}?v=20261201directory">
+<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}?v=20261202updates42">
 <script defer src="{{ '/assets/js/recent.js' | relative_url }}?v=20261201directory"></script>
 <link rel="stylesheet" href="{{ '/assets/css/shop.css' | relative_url }}?v=20261201shopreset">
 <script defer src="{{ '/assets/js/shop.js' | relative_url }}?v=20261201shopreset"></script>
 <link rel="stylesheet" href="{{ '/assets/css/encore-magic.css' | relative_url }}?v=20261201reimu38">
-<script defer src="{{ '/assets/js/encore-magic.js' | relative_url }}?v=20261201reimu38"></script>
+<link rel="stylesheet" href="{{ '/assets/css/popup-posters.css' | relative_url }}?v=20261202posters45b">
+<link rel="stylesheet" href="{{ '/assets/css/muse-seasons.css' | relative_url }}?v=20261202seasons51">
+<script defer src="{{ '/assets/js/muse-seasons.js' | relative_url }}?v=20261202seasons51"></script>
+<script defer src="{{ '/assets/js/encore-magic.js' | relative_url }}?v=20261202magic47"></script>
 <link rel="stylesheet" href="{{ '/assets/css/band.css' | relative_url }}?v=20261201bandrock">
 <script defer src="{{ '/assets/js/band.js' | relative_url }}?v=20261201bandrock"></script>
+{% if page.url == '/' %}<link rel="stylesheet" href="{{ '/assets/css/home-balance.css' | relative_url }}?v=20261202black40c"><link rel="stylesheet" href="{{ '/assets/css/home-columns.css' | relative_url }}?v=20261202columns44">{% endif %}
 </head>
 <body>
 <div id="ice-snow-keys" aria-label="bingxueailin 的个人博客">
-  <div class="df-site" data-joined="false" data-type="mixed" data-density="dense">
+  <div class="df-site{% if page.url == '/' %} home-balance{% endif %}" data-joined="false" data-type="mixed" data-density="dense">
     <a class="df-skip" href="#main-content">跳到正文</a>
 <header class="df-header">
       <a class="df-name pk-name cursor-interaction" href="{{ "/" | relative_url }}" aria-label="bingxueailin，回到首页">

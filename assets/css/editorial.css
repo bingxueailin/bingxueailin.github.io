@@ -430,9 +430,9 @@
 
 /* Revision 9: topic links are siblings of the menu button, never nested controls. */
 #ice-snow-keys .ed-menu-entry{padding-left:3%;transform:rotate(-7deg);transform-origin:left center}
-#ice-snow-keys .df-site .ed-menu-entry>button{transform:rotate(0);padding-left:5px}
+#ice-snow-keys .df-site .ed-menu-entry>button{transform:rotate(0);transform-origin:left bottom;padding-left:5px}
 #ice-snow-keys .df-site .ed-menu-entry>button:is(:hover,:focus-visible){transform:translateX(10px) rotate(-3deg) scale(1.18)}
-#ice-snow-keys .ed-menu-topics{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:5px 0 0 6px}
+#ice-snow-keys .ed-menu-topics{position:relative;z-index:5;display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:44px 0 0 6px}
 #ice-snow-keys .df-site .ed-menu-topics a{display:inline-block;min-height:26px;font:400 14px/1.7 "Noto Sans SC","PingFang SC",sans-serif;letter-spacing:0;text-decoration:underline;text-decoration-color:#bbb;text-underline-offset:4px;transform-origin:left center;transition:scale .2s,color .2s}
 #ice-snow-keys .df-site .ed-menu-topics a:is(:hover,:focus-visible){color:var(--df-detail-red);scale:1.1;text-decoration-color:var(--df-red)}
 #ice-snow-keys .ed-switch-stage{min-height:410px}

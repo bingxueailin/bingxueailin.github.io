@@ -6,7 +6,7 @@
 #ice-snow-keys .ru-heading h2>span{color:var(--df-red)}
 #ice-snow-keys .ru-period{font-size:15px;line-height:1.8;text-align:right}
 #ice-snow-keys .ru-period>span{display:block;font-size:13px;color:#4d606b}
-#ice-snow-keys .df-site .ru-entry{display:grid;grid-template-columns:105px minmax(0,1fr) 60px;gap:25px;align-items:center;padding:22px 0;border-bottom:1px solid #b3c3cd}
+#ice-snow-keys .df-site .ru-entry{display:grid;grid-template-columns:105px minmax(0,1fr);gap:25px;align-items:center;padding:22px 0;border-bottom:1px solid #b3c3cd}
 #ice-snow-keys .ru-entry time{font:700 29px/1.3 var(--op-serif);letter-spacing:-.04em;align-self:start;padding-top:3px}
 #ice-snow-keys .ru-entry time>span{display:block;margin-top:5px;font:400 13px/1.4 Arial,sans-serif;letter-spacing:.08em;color:#4d606b}
 #ice-snow-keys .ru-byline{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:13px;line-height:1.7;color:#4d606b}
@@ -17,7 +17,6 @@
 #ice-snow-keys .ru-entry:is(:hover,:focus-visible) h3{transform:scale(1.06) rotate(-1deg)}
 #ice-snow-keys .ru-entry:is(:hover,:focus-visible) h3::before{transform:rotate(-2deg) scaleX(1)}
 #ice-snow-keys .ru-excerpt{font-size:16px;line-height:1.8;color:#4d606b}
-#ice-snow-keys .ru-read{font-size:14px;border-bottom:1px solid currentColor;justify-self:end;white-space:nowrap}
 #ice-snow-keys .ru-more{display:flex;justify-content:flex-end;gap:13px;align-items:center;padding:17px 0 0;font-size:15px}
 #ice-snow-keys .ru-more>a{border-bottom:1px solid currentColor;padding:3px 0;transition:scale .2s;transform-origin:center}
 #ice-snow-keys .ru-more>a:is(:hover,:focus-visible){scale:1.12}
@@ -54,7 +53,6 @@
  #ice-snow-keys .ru-entry h3{font-size:23px;margin-top:6px}
  #ice-snow-keys .ru-byline{gap:3px 10px;font-size:12px}
  #ice-snow-keys .ru-excerpt{font-size:14px}
- #ice-snow-keys .ru-read{grid-column:2;font-size:13px;margin-top:3px}
  #ice-snow-keys .ru-more{font-size:14px}
  #ice-snow-keys .ru-empty{font-size:17px}
  #ice-snow-keys .ed-menu-guests{margin-left:10%}

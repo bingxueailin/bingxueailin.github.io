@@ -1,0 +1,12 @@
+/* Retain the original cover; trim the black backing around its title. */
+#ice-snow-keys .df-site.home-balance .df-black-plane{left:40%;right:8%;top:390px;height:190px;clip-path:polygon(4% 0,100% 8%,97% 100%,0 93%)}
+#ice-snow-keys .df-site.home-balance .df-black-plane::after{height:5px;width:28%;top:7px}
+#ice-snow-keys .df-site.home-balance .op-star-button{left:auto;right:calc(8% + 10px)}
+#ice-snow-keys .df-site.home-balance[data-joined="true"] .df-black-plane{left:29%;right:19%;top:390px;height:190px;clip-path:polygon(0 0,100% 0,100% 96%,3% 100%)}
+#ice-snow-keys .df-site.home-balance[data-joined="true"] .op-star-button{left:auto;right:calc(19% + 10px)}
+@media(max-width:650px){
+ #ice-snow-keys .df-site.home-balance .df-black-plane{left:7%;right:0;top:352px;height:140px;clip-path:polygon(3% 0,100% 6%,97% 100%,0 93%)}
+ #ice-snow-keys .df-site.home-balance[data-joined="true"] .df-black-plane{left:7%;right:0;top:352px;height:140px}
+ #ice-snow-keys .df-site.home-balance .df-black-plane::after{height:4px;width:26%;top:8px}
+ #ice-snow-keys .df-site.home-balance .op-star-button,#ice-snow-keys .df-site.home-balance[data-joined="true"] .op-star-button{left:auto;right:6%;top:432px}
+}

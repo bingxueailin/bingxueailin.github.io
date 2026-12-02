@@ -21,18 +21,19 @@
   const ticket=muse.querySelector('[data-muse-encore]');
   const encoreStatus=muse.querySelector('[data-muse-encore-status]');
   const notes=[
-    ['穗乃果','ファイトだよっ！','加油呀！'],
-    ['绘里','Хорошо!','哈拉少！太棒了！','ru'],
-    ['小鸟','ことりのおやつにしちゃうぞ！','要把你变成小鸟的点心哦！'],
-    ['海未','ラブアローシュート！','Love Arrow Shoot！'],
-    ['凛','にゃんにゃんにゃーん！','喵喵喵——！'],
-    ['真姬','なにそれ、意味わかんない！','什么嘛，搞不懂！'],
-    ['希','希パワー注入！','注入希之力！'],
-    ['花阳','誰か助けてー！','谁来救救我——！'],
-    ['妮可','にっこにっこにー！','Nico Nico Nii！']
+    ['高坂穗乃果','ファイトだよっ！','加油呀！'],
+    ['绚濑绘里','ハラショー！ / Хорошо!','哈拉少！太棒了！'],
+    ['南小鸟','ことりのおやつにしちゃうぞ！','要把你变成小鸟的点心哦！'],
+    ['园田海未','ラブアローシュート！','爱之箭，发射！'],
+    ['星空凛','にゃんにゃんにゃーん！','喵喵喵——！'],
+    ['西木野真姬','なにそれ、意味わかんない！','什么嘛，搞不懂！'],
+    ['东条希','希パワー注入！','注入希之力！'],
+    ['小泉花阳','誰か助けてー！','谁来救救我——！'],
+    ['矢泽妮可','にっこにっこにー！','妮可妮可妮！']
   ];
   let encorePlaying=false,encoreTimers=[];
   function updateMuse(){
+    muse.dataset.complete=String(lit.size===9);
     lamps.forEach((lamp,i)=>lamp.setAttribute('aria-pressed',String(lit.has(i))));
     muse.querySelector('[data-muse-progress]').textContent='已点亮 '+lit.size+' / 9';
     ticket.classList.toggle('is-unlocked',lit.size===9);
@@ -59,6 +60,16 @@
     encorePlaying=false;
     ticket.disabled=lit.size!==9;
   }
+  function resetMuse(){
+    stopEncore();lit.clear();updateMuse();
+    muse.style.removeProperty('--muse-note-color');
+    muse.querySelector('[data-muse-note-name]').textContent='给路过的你';
+    muse.querySelector('[data-muse-note]').textContent='点一盏灯，留下一种颜色。';
+    muse.querySelector('[data-muse-note]').lang='zh-CN';
+    muse.querySelector('[data-muse-note-translation]').textContent='点亮后，看看她会说什么。';
+    encoreStatus.textContent='不用开声音，也能一起亮着。';
+  }
+  root.addEventListener('paperkeys:muse-song-change',resetMuse);
   ticket.addEventListener('click',()=>{
     if(lit.size!==9||encorePlaying)return;
     stopEncore();
@@ -112,6 +123,35 @@
   const gauge=marisa.querySelector('[data-marisa-gauge]');
   const sparkStatus=marisa.querySelector('[data-marisa-spark-status]');
   let charging=false,chargeInput=null,chargeStart=0,chargeFrame=0,fireTimer=0,lastFire=-Infinity;
+  let blastTimer=0,blastLayer=null;
+  function clearBlast(){
+    clearTimeout(blastTimer);blastTimer=0;
+    blastLayer?.remove();blastLayer=null;
+    magicWindow.classList.remove('is-blasting');chargeButton.disabled=false;
+  }
+  function burstWindow(){
+    if(magicWindow.hidden)return;
+    if(reduced){magicWindow.querySelector('[data-close-window="marisa"]').click();return;}
+    const width=magicWindow.offsetWidth,height=magicWindow.offsetHeight;
+    blastLayer=document.createElement('div');blastLayer.className='ma-detonation';
+    blastLayer.setAttribute('aria-hidden','true');blastLayer.inert=true;
+    Object.assign(blastLayer.style,{left:magicWindow.offsetLeft+'px',top:magicWindow.offsetTop+'px',width:width+'px',height:height+'px',zIndex:String(Number(magicWindow.style.zIndex||30)+1)});
+    for(let row=0;row<3;row++)for(let col=0;col<3;col++){
+      const shard=document.createElement('div');shard.className='ma-burst-shard';
+      shard.style.clipPath='polygon('+[col/3*100+'% '+row/3*100+'%',(col+1)/3*100+'% '+row/3*100+'%',(col+1)/3*100+'% '+(row+1)/3*100+'%',col/3*100+'% '+(row+1)/3*100+'%'].join(',')+')';
+      shard.style.setProperty('--burst-x',((col-1)*210+(row%2?25:-25))+'px');
+      shard.style.setProperty('--burst-y',((row-1)*170-55)+'px');
+      shard.style.setProperty('--burst-angle',((col-1)*22+(row-1)*9)+'deg');
+      const copy=magicWindow.cloneNode(true);
+      copy.removeAttribute('id');copy.classList.remove('ed-native-pop','is-blasting');
+      copy.querySelectorAll('[id]').forEach(node=>node.removeAttribute('id'));
+      copy.style.cssText='position:absolute!important;left:0!important;top:0!important;width:'+width+'px!important;max-width:none!important;max-height:none!important;margin:0!important;scale:1!important;rotate:0deg!important;translate:0!important;transform:none!important;visibility:visible!important;animation:none!important;';
+      shard.append(copy);blastLayer.append(shard);
+    }
+    const flash=document.createElement('i');flash.className='ma-burst-flash';blastLayer.append(flash);
+    magicWindow.offsetParent.append(blastLayer);magicWindow.classList.add('is-blasting');chargeButton.disabled=true;
+    blastTimer=setTimeout(()=>{magicWindow.querySelector('[data-close-window="marisa"]').click();clearBlast();},560);
+  }
   function setCharge(value){
     const percent=Math.round(value*100);
     marisa.style.setProperty('--ma-charge',String(value));
@@ -126,10 +166,11 @@
   }
   function stopMagic(){
     cancelCharge();clearTimeout(fireTimer);fireTimer=0;
+    clearBlast();
     marisa.classList.remove('is-firing');setCharge(0);syncMagicTrigger();
   }
   function startCharge(input){
-    if(charging||magicWindow.hidden)return;
+    if(charging||magicWindow.hidden||magicWindow.classList.contains('is-blasting'))return;
     clearTimeout(fireTimer);marisa.classList.remove('is-firing');
     charging=true;chargeInput=input;chargeStart=performance.now();
     chargeButton.setAttribute('aria-pressed','true');marisa.classList.add('is-charging');setCharge(0);
@@ -143,7 +184,7 @@
     chargeFrame=requestAnimationFrame(tick);
   }
   function fire(power){
-    if(magicWindow.hidden)return;
+    if(magicWindow.hidden||magicWindow.classList.contains('is-blasting'))return;
     cancelCharge();clearTimeout(fireTimer);
     power=Math.max(.12,Math.min(1,power));lastFire=performance.now();
     setCharge(power);marisa.style.setProperty('--ma-power',String(power));
@@ -151,7 +192,11 @@
     const percent=Math.round(power*100);
     sparkStatus.textContent=percent+'% 火力。'+(power>=.9?'图书馆的灯都亮了。':power>=.45?'这次有点像样了，DA☆ZE！':'火力不足？那就再加一点。');
     syncMagicTrigger();
-    fireTimer=setTimeout(()=>{marisa.classList.remove('is-firing');fireTimer=0;syncMagicTrigger();},1300);
+    fireTimer=setTimeout(()=>{
+      fireTimer=0;
+      if(percent===100)burstWindow();
+      else{marisa.classList.remove('is-firing');syncMagicTrigger();}
+    },percent===100?220:1300);
   }
   function releaseCharge(){if(charging)fire((performance.now()-chargeStart)/1800);}
   chargeButton.addEventListener('pointerdown',event=>{
@@ -181,13 +226,7 @@
   root.addEventListener('paperkeys:draw',syncWindows);
   root.addEventListener('paperkeys:reset',event=>{
     if(event.detail.key==='muse'){
-      stopEncore();lit.clear();updateMuse();
-      muse.style.removeProperty('--muse-note-color');
-      muse.querySelector('[data-muse-note-name]').textContent='给路过的你';
-      muse.querySelector('[data-muse-note]').textContent='点一盏灯，留下一种颜色。';
-      muse.querySelector('[data-muse-note]').lang='zh-CN';
-      muse.querySelector('[data-muse-note-translation]').textContent='点亮后，看看她会说什么。';
-      encoreStatus.textContent='不用开声音，也能一起亮着。';
+      resetMuse();
     }
     if(event.detail.key==='marisa'){
       stopMagic();pageIndex=0;borrowed=0;lastFire=-Infinity;

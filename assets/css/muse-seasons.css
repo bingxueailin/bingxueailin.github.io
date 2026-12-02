@@ -1,0 +1,186 @@
+/* Nine song posters share the interactions, each with its own large composition. */
+#ice-snow-keys .cp-window-muse{--mu-paper:#f4f9fd;--mu-ink:#18364c;--mu-accent:#76aac6;--mu-plane:#d7e6ef;--mu-line:#81a6b9;--mu-stage:#eaf3f9;width:460px;max-width:92%;left:calc(50% - 200px);top:100px}
+#ice-snow-keys .cp-window-muse[data-muse-theme="love"]{--mu-paper:#f7e9e6;--mu-ink:#62263b;--mu-accent:#a93354;--mu-plane:#d693a6;--mu-line:#ba728b;--mu-stage:#f3dfe3}
+#ice-snow-keys .cp-window-muse[data-muse-theme="door"]{--mu-paper:#eef0fb;--mu-ink:#29284f;--mu-accent:#6669b6;--mu-plane:#d2caf1;--mu-line:#8b88b2;--mu-stage:#e8e9f6}
+#ice-snow-keys .cp-window-muse[data-muse-theme="flower"]{--mu-paper:#f5f1fa;--mu-ink:#4c3562;--mu-accent:#b486bf;--mu-plane:#e2d9eb;--mu-line:#a58db0;--mu-stage:#f4edf7}
+#ice-snow-keys .cp-window-muse[data-muse-theme="summer"]{--mu-paper:#f1faf7;--mu-ink:#075673;--mu-accent:#ffd34a;--mu-plane:#52bfca;--mu-line:#1689a0;--mu-stage:#f1faf7}
+#ice-snow-keys .cp-window-muse[data-muse-theme="rush"]{--mu-paper:#f1f7fb;--mu-ink:#0c3c6c;--mu-accent:#287aa9;--mu-plane:#bddce9;--mu-line:#4487ac;--mu-stage:#e1f0f8}
+#ice-snow-keys .cp-window-muse[data-muse-theme="moon"]{--mu-paper:#2c1b40;--mu-ink:#fff0c5;--mu-accent:#f4af5c;--mu-plane:#66437c;--mu-line:#9d80af;--mu-stage:#2c1b40}
+#ice-snow-keys .cp-window-muse[data-muse-theme="kaguya"]{--mu-paper:#19283f;--mu-ink:#fbe9bf;--mu-accent:#c3483f;--mu-plane:#293d5a;--mu-line:#d0ab64;--mu-stage:#19283f}
+#ice-snow-keys .cp-window-muse[data-muse-theme="rock"]{--mu-paper:#171717;--mu-ink:#fff9ed;--mu-accent:#e14735;--mu-plane:#8c2a22;--mu-line:#ae9c91;--mu-stage:#171717}
+#ice-snow-keys .cp-window-muse .cp-window-head{background:var(--mu-paper);color:var(--mu-ink);border-color:var(--mu-line)}
+#ice-snow-keys .cp-window .cp-muse.mu-body{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:10px 14px 9px;background:var(--mu-paper);color:var(--mu-ink);align-items:start}
+#ice-snow-keys .mu-body::before,#ice-snow-keys .mu-body::after{display:none}
+#ice-snow-keys .mu-season-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:29px;padding-bottom:5px;border-bottom:1px solid var(--mu-line);font:400 12px/1.4 var(--op-sans)}
+#ice-snow-keys .mu-season-bar>span{white-space:nowrap}
+#ice-snow-keys .mu-season-bar label{display:flex;flex:1;min-width:0;align-items:center;gap:6px;font-size:12px}
+#ice-snow-keys .mu-season-bar select{flex:1;min-width:0;width:100%;max-width:none;min-height:30px;padding:2px 5px;font:400 14px/1.4 var(--op-sans);color:inherit;background:transparent;border:1px solid var(--mu-line);border-radius:0}
+#ice-snow-keys .mu-season-bar option{background:#fff;color:#142b3b}
+#ice-snow-keys .mu-scene{position:relative;isolation:isolate;height:234px;margin:0 -14px;background:var(--mu-stage);overflow:hidden}
+#ice-snow-keys .mu-graphic{position:absolute;inset:0;z-index:0;pointer-events:none}
+#ice-snow-keys .mu-graphic svg{display:block;width:100%;height:100%}
+#ice-snow-keys .mu-art-plane{fill:var(--mu-plane)}
+#ice-snow-keys .mu-art-solid{fill:var(--mu-accent)}
+#ice-snow-keys .mu-art-paper{fill:var(--mu-paper)}
+#ice-snow-keys .mu-art-hole{fill:var(--mu-stage)}
+#ice-snow-keys .mu-art-line{fill:none;stroke:var(--mu-line);stroke-width:1}
+#ice-snow-keys .mu-heavy-line{stroke-width:3}
+#ice-snow-keys .mu-moon-disc{fill:var(--mu-ink)}
+#ice-snow-keys .mu-moon-cut{fill:var(--mu-stage)}
+#ice-snow-keys .mu-graphic [data-mu-mark]{fill:var(--mu-accent);stroke:var(--mu-line);stroke-width:.65;opacity:.28;transition:opacity .5s,fill .6s}
+#ice-snow-keys .mu-graphic [data-mu-mark].is-lit{opacity:1}
+#ice-snow-keys .mu-breath{transform-box:fill-box;transform-origin:center;animation:mu-breath 8s ease-in-out infinite}
+#ice-snow-keys .mu-copy{position:absolute;inset:0 14px;z-index:2;pointer-events:none}
+#ice-snow-keys .cp-window .mu-body h2{position:absolute;top:2px;left:0;max-width:100%;white-space:normal;margin:0;font:600 14px/1.5 var(--op-sans);letter-spacing:0;color:var(--mu-ink)}
+#ice-snow-keys .mu-body h2>span{color:var(--mu-accent)}
+#ice-snow-keys .mu-body .mu-overline{position:absolute;left:0;top:52px;max-width:66%;margin:0;font:900 italic 48px/1.02 Arial,sans-serif;letter-spacing:-.065em;color:var(--mu-ink);transform:rotate(-4deg);transform-origin:left center}
+#ice-snow-keys .mu-overline>span{display:block}
+#ice-snow-keys .mu-body .mu-intro{position:absolute;left:0;bottom:39px;width:43%;font:400 13px/1.6 var(--op-sans)}
+#ice-snow-keys .mu-body .mu-progress{position:absolute;left:0;bottom:7px;margin:0!important;color:var(--mu-ink);font:700 12px/1.5 var(--op-sans)}
+#ice-snow-keys .cp-window .mu-lights{position:absolute;z-index:3;right:11px;top:66px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;width:149px;transform:rotate(-6deg)}
+#ice-snow-keys .mu-lights button{min-width:0;min-height:44px;height:44px;gap:3px;padding:3px!important;color:var(--mu-ink)}
+#ice-snow-keys .mu-lights button>span{padding:0 2px;background:var(--mu-paper);color:var(--mu-ink);font:500 11px/1.4 var(--op-sans)}
+#ice-snow-keys .mu-lights b{width:18px;height:20px;border:0;border-radius:0;background:var(--light);opacity:.55;filter:grayscale(.2);box-shadow:none;transition:opacity .3s,filter .3s,scale .2s}
+#ice-snow-keys .mu-lights button[aria-pressed="true"] b{opacity:1;filter:none;box-shadow:none}
+#ice-snow-keys .mu-lights button:is(:hover,:focus-visible) b{opacity:1;filter:none;scale:1.12}
+#ice-snow-keys .mu-body .mu-paper-note{height:106px;min-height:106px;padding:10px 12px;background:#fff8ed;color:#1e2730;border:0;border-left:5px solid var(--muse-note-color);transform:rotate(.7deg)}
+#ice-snow-keys .mu-paper-note [data-muse-note-name]{font-size:13px;font-weight:700;color:#263943}
+#ice-snow-keys .mu-paper-note [data-muse-note]{font-size:15px;line-height:1.5;margin-top:5px}
+#ice-snow-keys .mu-paper-note [data-muse-note-translation]{font-size:13px;line-height:1.5;margin-top:4px;color:#53646d}
+#ice-snow-keys .df-site .mu-body .mu-encore-ticket{height:80px;min-height:80px;padding:8px 82px 8px 12px;gap:2px;background:var(--mu-paper);color:var(--mu-ink);border:1px dashed var(--mu-line);transform:rotate(-1.5deg)}
+#ice-snow-keys .mu-encore-ticket strong{font:700 20px/1.3 var(--op-serif)}
+#ice-snow-keys .mu-ticket-head{font-size:10px}
+#ice-snow-keys .mu-ticket-hint{font-size:12px;line-height:1.4}
+#ice-snow-keys .mu-ticket-stamp{right:9px;top:15px;font-size:14px;border-color:var(--mu-accent);color:var(--mu-accent)}
+#ice-snow-keys .df-site .mu-body .mu-encore-ticket.is-unlocked{background:var(--mu-accent);color:var(--mu-paper);box-shadow:3px 3px 0 var(--mu-ink);border-style:solid}
+#ice-snow-keys .mu-body .mu-encore-status{height:22px;min-height:22px;margin:0!important;font-size:12px;line-height:1.6;color:var(--mu-ink)}
+/* Snow: an open snowflake, cut silver band and diamond lights. */
+#ice-snow-keys [data-theme="snow"] .mu-lights b{clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+#ice-snow-keys [data-theme="snow"][data-complete="true"] .mu-lights b{background:#f5a044}
+/* Love: title on the right, chocolate blocks on a large folded heart. */
+#ice-snow-keys [data-theme="love"] .mu-overline{left:auto;right:0;top:41px;max-width:56%;font:900 31px/1.12 var(--op-serif);letter-spacing:-.065em;transform:rotate(5deg);transform-origin:right center}
+#ice-snow-keys [data-theme="love"] .mu-lights{left:12px;right:auto;top:88px;transform:rotate(-8deg)}
+#ice-snow-keys [data-theme="love"] .mu-lights b{width:22px;height:20px;background:#663246;border:1px solid #dca0ad}
+#ice-snow-keys [data-theme="love"] .mu-lights button[aria-pressed="true"] b{background:var(--light)}
+#ice-snow-keys [data-theme="love"] .mu-lights button>span{background:#62263b;color:#fff4e8}
+#ice-snow-keys [data-theme="love"] .mu-intro,#ice-snow-keys [data-theme="love"] .mu-progress{left:auto;right:0;text-align:right}
+#ice-snow-keys [data-theme="love"] .mu-paper-note{transform:rotate(-1.5deg);border-top:5px solid #d5a1ad;border-left:0;background:#fff5f0}
+/* Doors and petals use tall frames and a nine-part bloom. */
+#ice-snow-keys [data-theme="door"] .mu-overline{font:900 41px/1.08 var(--op-sans);letter-spacing:-.08em;transform:rotate(-6deg)}
+#ice-snow-keys [data-theme="door"] .mu-lights b{background:transparent;border:2px solid var(--light);height:22px;width:15px;transform:skewY(8deg)}
+#ice-snow-keys [data-theme="flower"] .mu-lights b{border-radius:50% 50% 45% 5%;transform:rotate(-30deg)}
+#ice-snow-keys [data-theme="flower"] .mu-graphic [data-mu-mark]{stroke:#fff;stroke-width:1.2}
+#ice-snow-keys [data-theme="flower"] .mu-paper-note{border-radius:0 0 16px 0}
+/* Boarding pass: a large paper plane and a dotted flight path. */
+#ice-snow-keys [data-theme="summer"] .mu-overline{font-size:39px;transform:rotate(-5deg)}
+#ice-snow-keys [data-theme="summer"] .mu-overline>span+span{font-size:58px;letter-spacing:-.055em}
+#ice-snow-keys [data-theme="summer"] .mu-lights b{width:21px;height:18px;clip-path:polygon(18% 0,100% 0,82% 100%,0 100%)}
+#ice-snow-keys [data-theme="summer"] .mu-graphic [data-mu-mark]{stroke:var(--mu-ink);stroke-width:1;fill:var(--light)}
+#ice-snow-keys [data-theme="summer"] .mu-paper-note{border-left-color:#ffd34a;background:#fffdf0}
+#ice-snow-keys .is-encore-art .mu-summer-sun{animation:mu-summer-jump 1.5s ease-in-out both}
+#ice-snow-keys .is-encore-art .mu-summer-wave{animation:mu-summer-surge 1.5s ease-in-out both}
+@keyframes mu-summer-jump{0%,100%{transform:translateY(0)}35%{transform:translateY(-13px)}65%{transform:translateY(-4px)}}
+@keyframes mu-summer-surge{0%,100%{transform:translate(0,0)}50%{transform:translate(-9px,-6px)}}
+#ice-snow-keys [data-theme="rush"] .mu-overline{top:41px;font-size:37px;transform:rotate(-5deg)}
+#ice-snow-keys [data-theme="rush"] .mu-overline>span+span{font-size:62px}
+#ice-snow-keys [data-theme="rush"] .mu-lights{top:83px;transform:rotate(-11deg)}
+#ice-snow-keys [data-theme="rush"] .mu-lights b{border-radius:50%;width:14px;height:14px}
+#ice-snow-keys .df-site [data-theme="rush"] .mu-encore-ticket{border-style:dashed;clip-path:polygon(0 0,77% 0,77% 8%,81% 8%,81% 0,100% 0,100% 100%,81% 100%,81% 92%,77% 92%,77% 100%,0 100%)}
+/* Night posters: orange stars or a large fan under the moon. */
+#ice-snow-keys [data-theme="moon"] .mu-overline{font-size:41px;transform:rotate(-7deg)}
+#ice-snow-keys [data-theme="moon"] .mu-lights b{background:var(--light);clip-path:polygon(50% 0,62% 34%,100% 38%,72% 62%,80% 100%,50% 79%,20% 100%,28% 62%,0 38%,38% 34%)}
+#ice-snow-keys [data-theme="moon"] .mu-paper-note{transform:rotate(-1deg);clip-path:polygon(0 0,100% 0,100% 94%,95% 100%,90% 94%,85% 100%,80% 94%,75% 100%,70% 94%,65% 100%,60% 94%,55% 100%,50% 94%,45% 100%,40% 94%,35% 100%,30% 94%,25% 100%,20% 94%,15% 100%,10% 94%,5% 100%,0 94%)}
+#ice-snow-keys [data-theme="kaguya"] .mu-overline{font:900 43px/1.1 var(--op-serif);letter-spacing:-.07em;transform:rotate(-5deg)}
+#ice-snow-keys [data-theme="kaguya"] .mu-overline>span+span{font-size:27px}
+#ice-snow-keys [data-theme="kaguya"] .mu-lights{top:76px;transform:rotate(7deg)}
+#ice-snow-keys [data-theme="kaguya"] .mu-lights b{height:20px;clip-path:polygon(0 0,100% 0,65% 100%,35% 100%)}
+/* Rock: torn edge, oversized type and nine slanted stage lights. */
+#ice-snow-keys [data-theme="rock"] .mu-overline{font-size:39px;transform:rotate(-8deg)}
+#ice-snow-keys [data-theme="rock"] .mu-overline>span+span{font-size:58px}
+#ice-snow-keys [data-theme="rock"] .mu-graphic [data-mu-mark]{fill:var(--light);stroke:none}
+#ice-snow-keys [data-theme="rock"] .mu-art-paper{fill:#fff4df}
+#ice-snow-keys [data-theme="rock"] .mu-lights{top:89px;transform:rotate(6deg)}
+#ice-snow-keys [data-theme="rock"] .mu-lights button{color:#251d1a}
+#ice-snow-keys [data-theme="rock"] .mu-lights button>span{background:#fff4df;color:#251d1a}
+#ice-snow-keys [data-theme="rock"] .mu-lights b{height:24px;width:12px;transform:skewX(-13deg)}
+#ice-snow-keys [data-theme="rock"] .mu-paper-note{border-left:0;border-top:5px solid #e14735;transform:rotate(-1.2deg)}
+/* Only the artwork breathes; controls and text keep their positions. */
+@keyframes mu-breath{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-3px) scale(1.025)}}
+#ice-snow-keys .is-encore-art [data-mu-art="rush"] .mu-paper-plane{animation:mu-plane-depart 1.5s ease-in-out both}
+#ice-snow-keys .is-encore-art [data-mu-art="flower"] .mu-breath{animation:mu-bloom 1.5s ease-in-out both}
+#ice-snow-keys .is-encore-art [data-mu-art="door"] .mu-door-panel{transform-box:fill-box;transform-origin:left;animation:mu-door-open 1.5s ease-in-out both}
+#ice-snow-keys .is-encore-art .mu-graphic [data-mu-mark].is-lit{animation:mu-art-glow 1.5s ease-in-out both}
+@keyframes mu-plane-depart{0%,100%{transform:translate(0,0)}45%{transform:translate(67px,-36px)}70%{transform:translate(67px,-36px)}}
+@keyframes mu-bloom{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.08) rotate(13deg)}}
+@keyframes mu-door-open{0%,100%{transform:translateX(0)}50%{transform:translateX(24px) skewY(-5deg)}}
+@keyframes mu-art-glow{0%,100%{filter:none}50%{filter:drop-shadow(0 0 7px var(--mu-accent))}}
+@media(max-width:650px){
+ #ice-snow-keys .cp-window-muse{width:94%;max-width:430px}
+ #ice-snow-keys .mu-scene{height:262px}
+ #ice-snow-keys .mu-body .mu-overline{top:44px;font-size:38px;max-width:83%}
+ #ice-snow-keys .cp-window .mu-lights{right:6px;top:124px;width:132px;gap:1px}
+ #ice-snow-keys .mu-lights button>span{font-size:10px}
+ #ice-snow-keys .mu-body .mu-intro{bottom:43px;width:42%;font-size:12px}
+ #ice-snow-keys .mu-body .mu-progress{font-size:11px;bottom:9px}
+ #ice-snow-keys .mu-body .mu-paper-note{height:119px;min-height:119px;padding:9px 10px}
+ #ice-snow-keys .mu-season-bar select{width:100%;max-width:none;font-size:13px}
+ #ice-snow-keys .mu-season-bar{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;font-size:11px}
+ #ice-snow-keys .mu-season-bar label{width:100%}
+ #ice-snow-keys .cp-window .mu-body h2{font-size:13px}
+ #ice-snow-keys [data-theme="love"] .mu-overline{top:44px;font-size:29px;left:auto;right:0;max-width:70%}
+ #ice-snow-keys [data-theme="love"] .mu-lights{left:7px;right:auto;top:124px}
+ #ice-snow-keys [data-theme="love"] .mu-intro,#ice-snow-keys [data-theme="love"] .mu-progress{right:0;left:auto}
+ #ice-snow-keys [data-theme="door"] .mu-overline{font-size:36px}
+ #ice-snow-keys [data-theme="summer"] .mu-overline{font-size:31px;top:47px}
+ #ice-snow-keys [data-theme="summer"] .mu-overline>span+span{font-size:49px}
+ #ice-snow-keys [data-theme="rush"] .mu-overline{font-size:29px;top:38px}
+ #ice-snow-keys [data-theme="rush"] .mu-overline>span+span{font-size:48px}
+ #ice-snow-keys [data-theme="moon"] .mu-overline{font-size:34px}
+ #ice-snow-keys [data-theme="moon"] .mu-overline{top:48px}
+ #ice-snow-keys [data-theme="kaguya"] .mu-overline{font-size:37px}
+ #ice-snow-keys [data-theme="kaguya"] .mu-overline>span+span{font-size:25px}
+ #ice-snow-keys [data-theme="rock"] .mu-overline{font-size:31px}
+ #ice-snow-keys [data-theme="rock"] .mu-overline>span+span{font-size:49px}
+ #ice-snow-keys [data-theme="rock"] .mu-overline{top:43px}
+ #ice-snow-keys [data-theme="rock"] .mu-art-paper{transform:translateX(100px)}
+ #ice-snow-keys .df-site .mu-body .mu-encore-ticket{height:92px;min-height:92px;padding-right:78px}
+ #ice-snow-keys .mu-body .mu-encore-status{height:40px;min-height:40px}
+}
+@media(prefers-reduced-motion:reduce){#ice-snow-keys .mu-breath,#ice-snow-keys .mu-graphic *{animation:none!important;transition:none!important}}
+
+/* Compact two-column notes and ticket; names get their own rail on phones. */
+#ice-snow-keys .mu-afterword{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:10px;align-items:stretch;min-width:0}
+#ice-snow-keys .mu-body .mu-afterword .mu-paper-note{grid-column:auto;height:auto;min-height:120px;padding:9px 10px;min-width:0;transform:none;clip-path:none;border-radius:0}
+#ice-snow-keys .df-site .mu-body .mu-afterword .mu-encore-ticket{grid-column:auto;display:flex;flex-direction:column;justify-content:flex-start;gap:5px;height:auto;min-height:120px;padding:9px 10px 20px;transform:none;clip-path:none;min-width:0}
+#ice-snow-keys .mu-afterword .mu-ticket-stamp{display:none}
+#ice-snow-keys .mu-afterword .mu-encore-ticket strong{font-size:18px;white-space:normal;line-height:1.35}
+#ice-snow-keys .mu-afterword .mu-ticket-hint{font-size:12px;line-height:1.5}
+#ice-snow-keys .df-site [data-theme="summer"] .mu-encore-ticket.is-unlocked{color:var(--mu-ink)}
+#ice-snow-keys .mu-afterword .mu-encore-ticket::after{content:"";position:absolute;right:10px;bottom:8px;width:43px;height:6px;background:repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 3px,currentColor 3px 5px,transparent 5px 8px);opacity:.4}
+@media(max-width:650px){
+ #ice-snow-keys .mu-afterword{grid-template-columns:minmax(0,1fr);gap:9px}
+ #ice-snow-keys .mu-body .mu-afterword .mu-paper-note{display:grid;grid-template-columns:65px minmax(0,1fr);align-content:start;gap:5px 9px;min-height:84px;padding:9px 10px}
+ #ice-snow-keys .mu-afterword [data-muse-note-name]{grid-column:1;grid-row:1/3;font-size:12px;line-height:1.5}
+ #ice-snow-keys .mu-afterword [data-muse-note]{grid-column:2;grid-row:1;font-size:14px;line-height:1.5;margin:0}
+ #ice-snow-keys .mu-afterword [data-muse-note-translation]{grid-column:2;grid-row:2;font-size:12px;line-height:1.5;margin:0}
+ #ice-snow-keys .df-site .mu-body .mu-afterword .mu-encore-ticket{display:grid;grid-template-columns:55px minmax(0,1fr);align-items:center;gap:5px 8px;min-height:80px;padding:9px 10px 19px}
+ #ice-snow-keys .mu-afterword .mu-ticket-head{grid-column:1;grid-row:1;font-size:10px}
+ #ice-snow-keys .mu-afterword .mu-encore-ticket strong{grid-column:2;grid-row:1;font-size:18px}
+ #ice-snow-keys .mu-afterword .mu-ticket-hint{grid-column:1/-1;grid-row:2}
+}
+
+/* Snow halation: the final colour turns the entire paper window warm. */
+#ice-snow-keys .cp-window-muse[data-muse-theme="snow"][data-snow-stage="orange"]{--mu-paper:#ffefd7;--mu-ink:#683820;--mu-accent:#df7921;--mu-plane:#f2ad5b;--mu-line:#bd7a3d;--mu-stage:#ffe0aa;background:var(--mu-paper);border-color:var(--mu-ink);box-shadow:0 0 0 4px #fff5e9,0 0 0 5px var(--mu-ink),8px 9px 0 #e88c33;transition:background-color 3.6s ease,border-color 3.6s ease,box-shadow 3.6s ease}
+#ice-snow-keys .cp-window-muse[data-snow-stage="orange"] :is(.cp-window-head,.mu-body,.mu-scene,.mu-season-bar,select,h2,.mu-overline,.mu-intro,.mu-progress,.mu-paper-note,[data-muse-note-name],[data-muse-note],[data-muse-note-translation],.mu-encore-ticket,.mu-encore-status,.mu-lights button>span,.mu-lights b){transition:background-color 3.6s ease,color 3.6s ease,border-color 3.6s ease,box-shadow 3.6s ease,opacity .3s,filter .3s,scale .2s}
+#ice-snow-keys .cp-window-muse[data-snow-stage="orange"] .mu-graphic :is(path,circle,polygon){transition:fill 3.6s ease,stroke 3.6s ease,opacity .5s}
+#ice-snow-keys .cp-window-muse[data-snow-stage="orange"] .mu-paper-note{background:#fff2da;color:var(--mu-ink);border-left-color:#ed982b}
+#ice-snow-keys .cp-window-muse[data-snow-stage="orange"] .mu-paper-note :is([data-muse-note-name],[data-muse-note],[data-muse-note-translation]){color:var(--mu-ink)}
+#ice-snow-keys .mu-snow-comments{position:absolute;inset:0;z-index:6;overflow:hidden;pointer-events:none;contain:layout paint}
+#ice-snow-keys .mu-snow-comments>span{position:absolute;left:100%;width:max-content;max-width:none;white-space:nowrap;font:800 var(--mu-comment-size,19px)/1.35 var(--op-sans);letter-spacing:.02em;color:#fff;text-shadow:-.6px -.6px 0 #6c8598,.6px -.6px 0 #6c8598,-.6px .6px 0 #6c8598,.6px .6px 0 #6c8598;animation:mu-snow-comment var(--mu-comment-duration,8s) linear both;will-change:transform}
+#ice-snow-keys [data-snow-stage="orange"] .mu-snow-comments>span{color:#cf620f;text-shadow:-.6px -.6px 0 #fff5dc,.6px -.6px 0 #fff5dc,-.6px .6px 0 #fff5dc,.6px .6px 0 #fff5dc}
+@keyframes mu-snow-comment{0%{transform:translateX(0);opacity:0}6%,92%{opacity:.94}100%{transform:translateX(calc(-100% - var(--mu-comment-distance)));opacity:0}}
+@media(max-width:650px){#ice-snow-keys .mu-snow-comments>span{font-size:calc(var(--mu-comment-size,19px) - 2px)}}
+@media(prefers-reduced-motion:reduce){
+ #ice-snow-keys .mu-snow-comments{display:none}
+ #ice-snow-keys .cp-window-muse[data-snow-stage="orange"],#ice-snow-keys .cp-window-muse[data-snow-stage="orange"] *{transition:none!important}
+}
