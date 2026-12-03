@@ -889,20 +889,29 @@ html{scroll-behavior:smooth}
   </style>
 <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}?v=20261202archive45b">
 <script defer src="{{ '/assets/js/editorial.js' | relative_url }}?v=20261201reset"></script>
-<link rel="stylesheet" href="{{ '/assets/css/friends.css' | relative_url }}?v=20261202friends53">
+<link rel="stylesheet" href="{{ '/assets/css/friends.css' | relative_url }}?v=20261203friends68">
 <script defer src="{{ '/assets/js/friends.js' | relative_url }}?v=20261201reset"></script>
-<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}?v=20261202updates42">
+<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}?v=20261203updates61">
 <script defer src="{{ '/assets/js/recent.js' | relative_url }}?v=20261201directory"></script>
-<link rel="stylesheet" href="{{ '/assets/css/shop.css' | relative_url }}?v=20261201shopreset">
+<link rel="stylesheet" href="{{ '/assets/css/shop.css' | relative_url }}?v=20261203shop61">
 <script defer src="{{ '/assets/js/shop.js' | relative_url }}?v=20261201shopreset"></script>
 <link rel="stylesheet" href="{{ '/assets/css/encore-magic.css' | relative_url }}?v=20261201reimu38">
 <link rel="stylesheet" href="{{ '/assets/css/popup-posters.css' | relative_url }}?v=20261202posters45b">
 <link rel="stylesheet" href="{{ '/assets/css/muse-seasons.css' | relative_url }}?v=20261202seasons51">
 <script defer src="{{ '/assets/js/muse-seasons.js' | relative_url }}?v=20261202seasons51"></script>
-<script defer src="{{ '/assets/js/encore-magic.js' | relative_url }}?v=20261202magic47"></script>
+<script defer src="{{ '/assets/js/encore-magic.js' | relative_url }}?v=20261203magic61"></script>
 <link rel="stylesheet" href="{{ '/assets/css/band.css' | relative_url }}?v=20261201bandrock">
 <script defer src="{{ '/assets/js/band.js' | relative_url }}?v=20261201bandrock"></script>
 {% if page.url == '/' %}<link rel="stylesheet" href="{{ '/assets/css/home-balance.css' | relative_url }}?v=20261202black40c"><link rel="stylesheet" href="{{ '/assets/css/home-columns.css' | relative_url }}?v=20261202columns44">{% endif %}
+<link rel="stylesheet" href="{{ "/assets/css/pocket-games.css" | relative_url }}?v=20261203games57b">
+<link rel="stylesheet" href="{{ '/assets/css/character-pockets.css' | relative_url }}?v=20261203characters62">
+<link rel="stylesheet" href="{{ '/assets/css/muse-collage.css' | relative_url }}?v=20261203collage61">
+{% if page.url == '/friends/' %}
+<link rel="stylesheet" href="{{ '/assets/css/nagano-guestbook.css' | relative_url }}?v=20261203nagano73">
+<script type="module" src="{{ '/assets/js/nagano-guestbook.js' | relative_url }}?v=20261203nagano73"></script>
+<link rel="stylesheet" href="{{ '/assets/css/friends-library.css' | relative_url }}?v=20261203library69">
+<script type="module" src="{{ '/assets/js/friends-library.js' | relative_url }}?v=20261203library69"></script>
+{% endif %}
 </head>
 <body>
 <div id="ice-snow-keys" aria-label="bingxueailin 的个人博客">
@@ -956,18 +965,12 @@ html{scroll-behavior:smooth}
 
         <section class="cp-window cp-window-mahjong" data-window="mahjong" id="cp-window-mahjong" role="dialog" aria-modal="false" aria-label="再一局 / 换个等法" hidden>
           <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="mahjong" aria-label="移动再一局 / 换个等法小窗">再一局 / 换个等法</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="mahjong" aria-label="关闭再一局 / 换个等法小窗">收起 ↗</button></header>
-<article class="cp-leaf cp-mahjong" data-panel="mahjong" aria-labelledby="cp-mahjong-heading">
-            <div class="cp-mah-top"><div><p class="cp-overline">再一局。</p><h2 id="cp-mahjong-heading">差一张。</h2></div><span class="op-riichi-stick" aria-hidden="true"><b></b></span></div>
-            <div class="cp-hand-picker" role="group" aria-label="换一种和牌牌型"><button type="button" data-hand="pairs" aria-pressed="true">七对子</button><button type="button" data-hand="tanyao" aria-pressed="false">断幺九</button><button type="button" data-hand="straight" aria-pressed="false">一气通贯</button><button type="button" data-hand="half" aria-pressed="false">混一色</button><button type="button" data-hand="orphans" aria-pressed="false">国士无双</button></div>
-            <div class="cp-hand" role="group" aria-label="七对子，十三张牌"></div><p class="cp-hand-status" aria-live="polite">六对。等一张中。</p><div class="cp-mah-actions"><button class="cp-underlined cursor-interaction" type="button" data-draw="tsumo">摸一张</button><button class="cp-underlined cursor-interaction" type="button" data-draw="ron">荣和</button><button class="cp-underlined cursor-interaction" type="button" data-hand-reset>再摆一遍</button></div>
-          </article>
+{% include mahjong-pocket.html %}
         </section>
 
         <section class="cp-window cp-window-orange" data-window="orange" id="cp-window-orange" role="dialog" aria-modal="false" aria-label="橙子 / 剥到一半" hidden>
           <header class="cp-window-head"><button class="cp-move cursor-interaction" type="button" data-move-window="orange" aria-label="移动橙子 / 剥到一半小窗">橙子 / 剥到一半</button><button class="cp-window-close cursor-interaction" type="button" data-close-window="orange" aria-label="关闭橙子 / 剥到一半小窗">收起 ↗</button></header>
-<article class="cp-leaf cp-orange" data-panel="orange" aria-labelledby="cp-orange-heading">
-            <div class="cp-copy"><p class="cp-overline">这半个。</p><h2 id="cp-orange-heading">先吃一瓣。</h2><p class="cp-orange-status" aria-live="polite">吃完再接着写。</p><button class="cp-underlined cursor-interaction" type="button" data-peel>拿一瓣</button></div><div class="cp-orange-slices" role="img" aria-label="八瓣橙子"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
-          </article>
+{% include orange-pocket.html %}
         </section>
 
         <section class="cp-window cp-window-shop" data-window="shop" id="cp-window-shop" role="dialog" aria-modal="false" aria-label="ARINE FROST" hidden>

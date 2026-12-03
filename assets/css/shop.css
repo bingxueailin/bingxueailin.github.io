@@ -1,5 +1,5 @@
 /* ARINE FROST: a yellow sign and a blue imaginary receipt inside the existing window. */
-#ice-snow-keys .cp-window-shop{width:470px;max-width:88%;left:calc(50% - 190px);top:250px}
+#ice-snow-keys .cp-window-shop{width:470px;max-width:88%;left:calc(50% - 190px);top:180px}
 #ice-snow-keys .cp-window-shop .cp-window-head{background:var(--df-paper)}
 #ice-snow-keys .cp-window-shop .cp-move,#ice-snow-keys .cp-window-shop .cp-window-close{font-size:12px!important}
 #ice-snow-keys .cp-window .cp-shop.af-shop-body{display:grid;grid-template-columns:.92fr 1.08fr;align-items:start;gap:23px;padding:23px 24px 20px;min-height:390px;background:var(--df-paper);color:var(--df-ink)}

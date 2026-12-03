@@ -1,0 +1,150 @@
+/* Readable type, natural content heights and separate lanes for text and controls. */
+#ice-snow-keys :is(.cp-window-marisa,.cp-window-muse){max-width:calc(100% - 24px);container:character-pocket / inline-size}
+#ice-snow-keys .cp-window-marisa{width:440px}
+#ice-snow-keys .cp-window-muse{width:500px;left:max(12px,calc(50% - 250px))}
+#ice-snow-keys :is(.ma-poster,.mu-body) :is(p,h2){text-wrap:balance}
+#ice-snow-keys .cp-short-label{white-space:nowrap}
+
+/* Marisa: the controls size their own row; the illustration has its own column. */
+#ice-snow-keys .cp-window .cp-marisa.ma-body.ma-poster{gap:9px;padding:10px 12px}
+#ice-snow-keys .cp-window .ma-poster h2{font-size:34px}
+#ice-snow-keys .ma-poster .ma-intro .cp-overline{font-size:17px}
+#ice-snow-keys .ma-poster .ma-intro-note{margin-top:5px;font-size:13px;line-height:1.6}
+#ice-snow-keys .ma-poster .ma-magic-controls{height:auto;min-height:160px;margin:0 -12px;padding:8px 12px 8px 0;grid-template-columns:43% minmax(0,1fr);align-items:center}
+#ice-snow-keys .cp-window .ma-poster .ma-spell{height:148px;align-self:center}
+#ice-snow-keys .ma-poster .ma-portrait{left:0;width:100%;transform:rotate(-6deg)}
+#ice-snow-keys .ma-poster .ma-control-copy{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;padding:0 0 0 12px}
+#ice-snow-keys .ma-poster .ma-symbol-label{position:relative;display:flex;align-items:flex-start;gap:8px;margin:0}
+#ice-snow-keys .ma-poster .ma-symbol-label>span{order:1;margin:2px 0 0;padding:0;writing-mode:vertical-rl;font-size:12px}
+#ice-snow-keys .ma-poster .ma-symbol-label strong{font-size:35px;line-height:1.05}
+#ice-snow-keys .ma-poster .ma-gauge{height:12px}
+#ice-snow-keys .ma-poster .ma-gauge>b{line-height:10px}
+#ice-snow-keys .df-site .ma-poster .ma-charge-button{min-height:34px;margin-top:0;padding:4px 7px;font-size:15px}
+#ice-snow-keys .ma-poster .ma-charge-hint{margin-top:0!important;font-size:12px;line-height:1.5;color:#e1e8ef}
+#ice-snow-keys .ma-poster .ma-spark-status{height:auto;min-height:0;font-size:13px;line-height:1.6}
+#ice-snow-keys .ma-paper-desk{gap:12px;align-items:start}
+#ice-snow-keys .ma-poster .ma-paper-desk .ma-book{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;height:auto;min-height:0;gap:8px;padding:8px 0 0}
+#ice-snow-keys .ma-paper-desk .ma-book header{gap:4px 8px;min-height:0;font-size:12px}
+#ice-snow-keys .ma-paper-desk .ma-book header>span{white-space:nowrap}
+#ice-snow-keys .ma-poster .ma-paper-desk .ma-book-note{grid-column:1;grid-row:2;min-height:3.2em;margin-top:0!important;font-size:14px;line-height:1.6}
+#ice-snow-keys .ma-paper-desk .ma-book-actions{grid-column:1;grid-row:3;margin-top:0;align-items:center}
+#ice-snow-keys .df-site .ma-paper-desk .ma-book-actions button{min-height:30px;font-size:14px;white-space:nowrap}
+#ice-snow-keys .ma-poster .ma-paper-desk .ma-borrow-slip{height:auto;min-height:0;padding:8px}
+#ice-snow-keys .ma-paper-desk .ma-loan-heading{font-size:12px;gap:4px 7px}
+#ice-snow-keys .ma-poster .ma-loan-heading strong{font-size:16px;white-space:nowrap}
+#ice-snow-keys .ma-loan-heading [data-marisa-borrow-count]{white-space:nowrap}
+#ice-snow-keys .ma-poster .ma-borrow-slip>p{height:auto;min-height:3.2em;margin-top:5px;font-size:14px;line-height:1.6;white-space:pre-line}
+#ice-snow-keys .ma-poster .ma-paper-desk .ma-reimu-note{height:auto;min-height:0;margin-top:6px;padding:5px 6px}
+#ice-snow-keys .ma-paper-desk .ma-reimu-label{font-size:12px;white-space:nowrap}
+#ice-snow-keys .ma-poster .ma-reimu-note p{font-size:14px;line-height:1.6;margin-top:3px}
+
+/* Muse: only the background artwork is absolute; the poster content stays in flow. */
+#ice-snow-keys .cp-window .cp-muse.mu-body{gap:10px;padding:10px 12px}
+#ice-snow-keys .mu-season-bar{gap:8px;min-height:0;padding-bottom:5px;font-size:12px}
+#ice-snow-keys .mu-season-bar label{gap:5px;font-size:12px}
+#ice-snow-keys .mu-season-bar select{min-height:30px;font-size:14px;padding:2px 4px}
+#ice-snow-keys .mu-body .mu-scene{--mu-copy-column:1;--mu-lights-column:2;display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:16px;align-items:center;height:auto;min-height:268px;margin:0 -12px;padding:18px 12px}
+#ice-snow-keys [data-theme="love"] .mu-scene{--mu-copy-column:2;--mu-lights-column:1;grid-template-columns:160px minmax(0,1fr)}
+#ice-snow-keys .mu-body .mu-copy{position:relative;inset:auto;grid-column:var(--mu-copy-column);grid-row:1;display:grid;gap:8px;min-width:0}
+#ice-snow-keys .mu-body .mu-copy>:is(h2,.mu-overline,.mu-intro,.mu-progress){position:relative;inset:auto;z-index:2;width:auto;max-width:none;margin:0!important}
+#ice-snow-keys .cp-window .mu-body h2{font-size:14px;line-height:1.5;text-wrap:balance}
+#ice-snow-keys .mu-body .mu-copy .mu-overline{margin:10px 0!important;font-size:48px;line-height:1.08}
+#ice-snow-keys .mu-overline>span{white-space:nowrap}
+#ice-snow-keys .mu-body .mu-intro{font-size:13px;line-height:1.6}
+#ice-snow-keys .mu-body .mu-progress{font-size:12px;line-height:1.6}
+#ice-snow-keys .cp-window .mu-lights{position:relative;inset:auto;grid-column:var(--mu-lights-column);grid-row:1;width:160px;gap:3px;margin:0}
+#ice-snow-keys .mu-lights button{height:auto;min-height:48px;gap:3px;padding:3px!important}
+#ice-snow-keys .mu-lights button>span{font-size:11px;white-space:nowrap}
+#ice-snow-keys [data-theme="love"] .mu-copy .mu-overline{font-size:31px;line-height:1.18}
+#ice-snow-keys [data-theme="door"] .mu-copy .mu-overline{font-size:41px;line-height:1.14}
+#ice-snow-keys [data-theme="summer"] .mu-copy .mu-overline{font-size:39px}
+#ice-snow-keys [data-theme="summer"] .mu-overline>span+span{font-size:58px}
+#ice-snow-keys [data-theme="rush"] .mu-copy .mu-overline{font-size:37px}
+#ice-snow-keys [data-theme="rush"] .mu-overline>span+span{font-size:62px}
+#ice-snow-keys [data-theme="rush"] .mu-lights{transform:rotate(-7deg)}
+#ice-snow-keys [data-theme="moon"] .mu-copy .mu-overline{font-size:41px}
+#ice-snow-keys [data-theme="kaguya"] .mu-copy .mu-overline{font-size:43px;line-height:1.18}
+#ice-snow-keys [data-theme="kaguya"] .mu-overline>span+span{font-size:27px}
+#ice-snow-keys [data-theme="rock"] .mu-copy .mu-overline{font-size:39px}
+#ice-snow-keys [data-theme="rock"] .mu-overline>span+span{font-size:58px}
+
+/* Two slanted paper slips share a row; the wider encore ticket keeps whole phrases. */
+#ice-snow-keys .mu-afterword{grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);gap:16px;align-items:start;padding:8px 0 13px}
+#ice-snow-keys .mu-body .mu-afterword .mu-paper-note{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;align-content:start;height:auto;min-height:0;padding:6px 7px;transform:rotate(-3deg);transform-origin:top right}
+#ice-snow-keys .mu-afterword [data-muse-note-name]{grid-column:1;grid-row:1;font-size:14px;line-height:1.5;white-space:nowrap}
+#ice-snow-keys .mu-afterword [data-muse-note]{grid-column:1;grid-row:2;font-size:15px;line-height:1.5;margin:0}
+#ice-snow-keys .mu-afterword [data-muse-note-translation]{grid-column:1;grid-row:3;font-size:14px;line-height:1.5;margin:0}
+#ice-snow-keys .df-site .mu-body .mu-afterword .mu-encore-ticket{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:3px;height:auto;min-height:0;margin-top:16px;padding:6px 8px;transform:rotate(3deg);transform-origin:top left}
+#ice-snow-keys .mu-afterword .mu-ticket-head{grid-column:1;grid-row:1;display:flex;flex-wrap:nowrap;align-items:center;gap:5px;font-size:12px;line-height:1.5;letter-spacing:.025em;white-space:nowrap}
+#ice-snow-keys .mu-afterword .mu-encore-ticket strong{grid-column:1;grid-row:2;font-size:18px;line-height:1.4;white-space:nowrap}
+#ice-snow-keys .mu-afterword .mu-ticket-hint{grid-column:1;grid-row:3;font-size:14px;line-height:1.6;white-space:nowrap}
+#ice-snow-keys .mu-afterword .mu-encore-ticket::after{display:none}
+#ice-snow-keys .mu-body .mu-encore-status{height:auto;min-height:0;font-size:13px;line-height:1.6}
+
+@media(max-width:650px){
+ #ice-snow-keys :is(.cp-window-marisa,.cp-window-muse){margin:12px auto 8px}
+ #ice-snow-keys .mu-season-bar{display:flex;grid-template-columns:none;gap:8px}
+}
+
+/* Below the side-by-side fit, keep both slips broad and lightly staggered. */
+@container character-pocket (max-width:490px){
+ #ice-snow-keys .mu-afterword{grid-template-columns:minmax(0,1fr);gap:14px;padding:8px 4px 14px}
+ #ice-snow-keys .mu-body .mu-afterword .mu-paper-note{width:calc(100% - 14px);justify-self:start;grid-template-columns:82px minmax(0,1fr);gap:3px 8px;transform:rotate(-2deg);transform-origin:top left}
+ #ice-snow-keys .mu-afterword [data-muse-note-name]{grid-column:1;grid-row:1/3}
+ #ice-snow-keys .mu-afterword [data-muse-note]{grid-column:2;grid-row:1}
+ #ice-snow-keys .mu-afterword [data-muse-note-translation]{grid-column:2;grid-row:2}
+ #ice-snow-keys .df-site .mu-body .mu-afterword .mu-encore-ticket{width:calc(100% - 14px);justify-self:end;grid-template-columns:max-content minmax(0,1fr);gap:4px 8px;margin-top:0;transform:rotate(2deg);transform-origin:top right}
+ #ice-snow-keys .mu-afterword .mu-ticket-head{grid-column:1;grid-row:1/3}
+ #ice-snow-keys .mu-afterword .mu-encore-ticket strong{grid-column:2;grid-row:1}
+ #ice-snow-keys .mu-afterword .mu-ticket-hint{grid-column:2;grid-row:2}
+}
+
+/* On phones every text/control band gets an explicit grid area and natural height. */
+@container character-pocket (max-width:420px){
+ #ice-snow-keys .mu-body .mu-scene,#ice-snow-keys [data-theme="love"] .mu-scene{grid-template-columns:minmax(0,1fr) max-content;grid-template-areas:"title title" "poster poster" "lights lights" "intro progress";gap:12px}
+ #ice-snow-keys .mu-body .mu-copy{display:contents}
+ #ice-snow-keys .mu-body .mu-copy>h2{grid-area:title}
+ #ice-snow-keys .mu-body .mu-copy .mu-overline{grid-area:poster;justify-self:start;margin:8px 0!important;font-size:38px}
+ #ice-snow-keys [data-theme="love"] .mu-copy .mu-overline{justify-self:end;font-size:31px}
+ #ice-snow-keys [data-theme="door"] .mu-copy .mu-overline{font-size:38px}
+ #ice-snow-keys [data-theme="summer"] .mu-copy .mu-overline{font-size:34px}
+ #ice-snow-keys [data-theme="summer"] .mu-overline>span+span{font-size:49px}
+ #ice-snow-keys [data-theme="rush"] .mu-copy .mu-overline{font-size:31px}
+ #ice-snow-keys [data-theme="rush"] .mu-overline>span+span{font-size:49px}
+ #ice-snow-keys [data-theme="moon"] .mu-copy .mu-overline{font-size:38px}
+ #ice-snow-keys [data-theme="kaguya"] .mu-copy .mu-overline{font-size:38px}
+ #ice-snow-keys [data-theme="kaguya"] .mu-overline>span+span{font-size:27px}
+ #ice-snow-keys [data-theme="rock"] .mu-copy .mu-overline{font-size:34px}
+ #ice-snow-keys [data-theme="rock"] .mu-overline>span+span{font-size:49px}
+ #ice-snow-keys .cp-window .mu-lights{grid-area:lights;width:100%;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;transform:none}
+ #ice-snow-keys .mu-body .mu-copy .mu-intro{grid-area:intro;text-align:left}
+ #ice-snow-keys .mu-body .mu-copy .mu-progress{grid-area:progress;text-align:right;white-space:nowrap}
+ #ice-snow-keys .mu-afterword .mu-ticket-head{grid-column:1;grid-row:1}
+ #ice-snow-keys .mu-afterword .mu-ticket-hint{grid-column:1/-1;grid-row:2}
+}
+@container character-pocket (max-width:350px){
+ #ice-snow-keys .cp-window .ma-poster h2{font-size:30px}
+ #ice-snow-keys .ma-poster .ma-intro .cp-overline{font-size:14px}
+ #ice-snow-keys .ma-poster .ma-symbol-label{gap:4px}
+ #ice-snow-keys .ma-poster .ma-symbol-label strong{font-size:32px}
+ #ice-snow-keys .ma-poster .ma-symbol-label>span{position:absolute;right:0;top:0}
+ #ice-snow-keys .mu-body .mu-afterword .mu-paper-note{grid-template-columns:minmax(0,1fr);gap:4px}
+ #ice-snow-keys .mu-afterword [data-muse-note-name]{grid-column:1;grid-row:1}
+ #ice-snow-keys .mu-afterword [data-muse-note]{grid-column:1;grid-row:2}
+ #ice-snow-keys .mu-afterword [data-muse-note-translation]{grid-column:1;grid-row:3}
+ #ice-snow-keys .df-site .mu-body .mu-afterword .mu-encore-ticket{width:100%;gap:5px 8px}
+ #ice-snow-keys .mu-afterword .mu-ticket-head{grid-column:1;grid-row:1}
+ #ice-snow-keys .mu-afterword .mu-encore-ticket strong{grid-column:2;grid-row:1}
+ #ice-snow-keys .mu-afterword .mu-ticket-hint{grid-column:1/-1;grid-row:2}
+}
+@container character-pocket (max-width:300px){
+ #ice-snow-keys .mu-season-bar{display:grid;grid-template-columns:minmax(0,1fr);gap:5px}
+ #ice-snow-keys .df-site .mu-body .mu-afterword .mu-encore-ticket{grid-template-columns:minmax(0,1fr)}
+ #ice-snow-keys .mu-afterword .mu-ticket-head{grid-column:1;grid-row:1}
+ #ice-snow-keys .mu-afterword .mu-encore-ticket strong{grid-column:1;grid-row:2}
+ #ice-snow-keys .mu-afterword .mu-ticket-hint{grid-column:1;grid-row:3;white-space:normal;text-wrap:balance}
+}
+@media(pointer:coarse){
+ #ice-snow-keys .df-site .ma-paper-desk .ma-book-actions button,#ice-snow-keys .df-site .ma-poster .ma-charge-button{min-height:36px}
+ #ice-snow-keys .mu-season-bar select{min-height:32px}
+}

@@ -1,0 +1,81 @@
+/* A small visitor postmark beside the invitation; the original tea illustration stays intact. */
+#ice-snow-keys .gf-guest-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px 24px}
+#ice-snow-keys .df-site .ng-postmark{position:relative;display:grid;gap:1px;min-height:65px;padding:6px 12px;border:1px dashed #9d4a3c;color:#274b44;font:500 12px/1.4 var(--op-sans);transform:rotate(-7deg);cursor:pointer;isolation:isolate}
+#ice-snow-keys .ng-postmark::before{content:"";position:absolute;inset:4px;border:1px solid #a8433538;pointer-events:none}
+#ice-snow-keys .ng-postmark>span{font:10px/1.5 Arial,sans-serif;letter-spacing:.09em}
+#ice-snow-keys .ng-postmark strong{font-size:16px;letter-spacing:.13em}
+#ice-snow-keys .ng-postmark small{font-size:11px}
+
+/* A native modal keeps focus and Escape behavior local to the visitor book. */
+#ice-snow-keys .ng-dialog{--ng-paper:#f0f7ff;--ng-ink:#243a35;--ng-speaker:#274b44;box-sizing:border-box;position:fixed;inset:0;width:min(520px,calc(100vw - 28px));height:fit-content;max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:14px 18px 10px;border:1px solid var(--ng-ink);background:var(--ng-paper);color:var(--ng-ink);box-shadow:6px 7px 0 #274b44;overflow:auto;overscroll-behavior:contain;font:14px/1.6 var(--op-sans);isolation:isolate}
+#ice-snow-keys .ng-dialog::backdrop{background:rgb(27 45 48 / .36);backdrop-filter:none}
+#ice-snow-keys .ng-dialog[open]{animation:ng-arrive .34s cubic-bezier(.16,.85,.25,1.15) both}
+#ice-snow-keys .ng-topbar{position:sticky;top:0;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--ng-paper);border-bottom:1px solid #274b4445}
+#ice-snow-keys .ng-doorway{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;padding:6px 0 9px}
+#ice-snow-keys .ng-door-tag{font:11px/1.5 Arial,sans-serif;letter-spacing:.12em}
+#ice-snow-keys .df-site .ng-doorplate{display:flex;align-items:center;gap:9px;min-height:44px;padding:7px 12px;border:1px solid #843a30;background:#a84335;color:#fff;box-shadow:3px 3px 0 #274b44;cursor:pointer;transition:background .18s,box-shadow .18s}
+#ice-snow-keys .ng-doorplate>svg{display:block;width:22px;height:27px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:square}
+#ice-snow-keys .ng-doorplate>b{font-size:16px;font-weight:700;letter-spacing:.06em}
+#ice-snow-keys .ng-doorplate>i{display:flex;gap:4px}
+#ice-snow-keys .ng-doorplate em{width:4px;height:4px;border:1px solid currentColor;transform:rotate(45deg)}
+#ice-snow-keys .ng-doorplate[data-knocks="1"] em:first-child,#ice-snow-keys .ng-doorplate[data-knocks="2"] em:nth-child(-n+2),#ice-snow-keys .ng-doorplate[data-knocks="3"] em{background:currentColor}
+#ice-snow-keys .ng-doorplate:is(:hover,:focus-visible){background:#87382e;box-shadow:1px 1px 0 #274b44}
+#ice-snow-keys .ng-doorplate:focus-visible{outline:2px solid #274b44;outline-offset:5px}
+#ice-snow-keys .df-site .ng-close{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;font:29px/1 Arial,sans-serif;cursor:pointer}
+#ice-snow-keys .ng-heading{position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;margin:14px 0 16px}
+#ice-snow-keys .ng-dialog .ng-heading h2{font:900 31px/1.25 var(--op-serif);letter-spacing:-.05em;margin:0;white-space:nowrap}
+#ice-snow-keys .ng-heading h2>span{color:#a84335}
+#ice-snow-keys .ng-dialog .ng-heading p{font-size:12px;line-height:1.6;margin-top:5px}
+#ice-snow-keys .ng-receipt{flex-shrink:0;opacity:0;border:2px solid #a84335;padding:3px 6px;color:#a84335;font:700 14px/1.3 var(--op-serif);transform:rotate(-10deg);transition:opacity .2s}
+#ice-snow-keys [data-nagano-stage="ready"] .ng-receipt{opacity:1}
+
+/* One paper-cut tea scene, with three full-height click regions. */
+#ice-snow-keys .ng-visitors{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px;align-items:stretch;padding:4px 0 6px;isolation:isolate}
+#ice-snow-keys .ng-group-art{grid-column:1/-1;grid-row:1;align-self:start;display:block;width:100%;height:auto;margin-bottom:0;pointer-events:none}
+#ice-snow-keys .df-site .ng-visitor{position:relative;z-index:1;grid-row:1;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);align-content:stretch;justify-items:center;gap:2px;min-width:0;padding:0;border-bottom:2px solid #274b4433;color:var(--ng-ink);cursor:pointer;text-align:center}
+#ice-snow-keys .ng-visitor[data-nagano-guest="takaaki"]{grid-column:1}
+#ice-snow-keys .ng-visitor[data-nagano-guest="kansuke"]{grid-column:2}
+#ice-snow-keys .ng-visitor[data-nagano-guest="yui"]{grid-column:3}
+#ice-snow-keys .ng-portrait-hit{display:block;width:100%;height:100%;min-height:0;background:transparent;transition:background .2s}
+#ice-snow-keys .ng-visitor[aria-pressed="true"]{border-bottom-color:var(--ng-guest)}
+#ice-snow-keys .ng-visitor:is(:hover,:focus-visible) .ng-portrait-hit{background:transparent}
+
+/* Keep selection feedback crisp, without a soft hover wash. */
+#ice-snow-keys .ng-visitor:is(:hover,:focus-visible){border-bottom-color:var(--ng-guest)}
+#ice-snow-keys .ng-visitor:focus-visible{outline:2px solid var(--ng-guest);outline-offset:2px}
+
+/* Three cups align with the three portrait click regions. */
+#ice-snow-keys .ng-tea-table{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start;padding:2px 0 6px;border-bottom:1px dashed #274b4450}
+#ice-snow-keys .ng-cup-slot{position:relative;min-width:0;text-align:center}
+#ice-snow-keys .ng-cup-slot>svg{display:block;width:65px;max-width:100%;height:55px;margin:auto}
+#ice-snow-keys .ng-cup-body{fill:transparent;stroke:#8b9d9d;stroke-width:1.5;transition:fill .3s,stroke .3s}
+#ice-snow-keys .ng-cup-handle{fill:none;stroke:#8b9d9d;stroke-width:2;transition:stroke .3s}
+#ice-snow-keys .ng-cup-tea{fill:#d9b959;opacity:0;transition:opacity .3s}
+#ice-snow-keys .ng-cup-saucer{fill:#8b9d9d;transition:fill .3s}
+#ice-snow-keys .ng-cup-steam{fill:none;stroke:#789fa2;stroke-width:1.4;opacity:0;transition:opacity .3s}
+#ice-snow-keys .ng-cup-slot[data-served="true"] .ng-cup-body{fill:#fff;stroke:var(--ng-guest)}
+#ice-snow-keys .ng-cup-slot[data-served="true"] .ng-cup-handle{stroke:var(--ng-guest)}
+#ice-snow-keys .ng-cup-slot[data-served="true"] .ng-cup-saucer{fill:var(--ng-guest)}
+#ice-snow-keys .ng-cup-slot[data-served="true"] :is(.ng-cup-tea,.ng-cup-steam){opacity:1}
+#ice-snow-keys .ng-dialogue{padding:6px 10px;margin-top:8px;border-left:3px solid var(--ng-speaker);background:#fff;transition:border-color .2s}
+#ice-snow-keys .ng-dialogue>span{font-size:12px;color:var(--ng-speaker)}
+#ice-snow-keys .ng-dialog .ng-dialogue p{min-height:0;margin:2px 0 0;font-size:15px;line-height:1.65;white-space:pre-line;text-wrap:pretty}
+#ice-snow-keys .ng-dialog .ng-footnote{font:11px/1.6 var(--op-sans);color:#6a807a;margin-top:7px;text-align:right}
+/* Let only the artwork react after opening; the modal and its controls keep their places. */
+#ice-snow-keys .df-site .ng-dialog .ed-impact-control,#ice-snow-keys .df-site .ng-dialog .ed-impact-control:is(:hover,:focus-visible,:active){scale:1;filter:none}
+@keyframes ng-arrive{from{opacity:0;transform:translate(10px,12px) rotate(-2deg) scale(.86)}to{opacity:1;transform:none}}
+@media(max-width:420px){
+ #ice-snow-keys .ng-dialog{padding:10px 12px 9px}
+ #ice-snow-keys .ng-visitors{column-gap:7px}
+ #ice-snow-keys .ng-heading{gap:6px}
+ #ice-snow-keys .ng-dialog .ng-heading h2{font-size:28px}
+ #ice-snow-keys .ng-receipt{font-size:12px;padding:2px 4px}
+ #ice-snow-keys .ng-tea-table{gap:4px}
+}
+@media(prefers-reduced-motion:reduce){
+ #ice-snow-keys .ng-dialog[open]{animation:none}
+ #ice-snow-keys .ng-dialog *,#ice-snow-keys .ng-postmark{transition:none!important}
+}
+
+/* A remembered preference, revealed by Yui without adding a fourth place. */
+#ice-snow-keys .ng-cup-slot[data-matcha="true"] .ng-cup-tea{fill:#789947}

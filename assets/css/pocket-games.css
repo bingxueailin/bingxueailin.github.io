@@ -1,0 +1,81 @@
+/* Small paper pockets: existing mahjong and orange interactions, new typesetting. */
+#ice-snow-keys :is(.cp-window-mahjong,.cp-window-orange) .cp-window-head{background:var(--df-paper);border-color:#243c3e}
+#ice-snow-keys :is(.cp-window-mahjong,.cp-window-orange) :is(.cp-move,.cp-window-close){font-size:12px!important}
+#ice-snow-keys .cp-window .cp-mahjong.pm-mahjong{display:block;min-height:0;padding:12px 14px 10px 17px;background:var(--df-paper);color:var(--df-ink)}
+#ice-snow-keys .pm-mahjong::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:#33735b}
+#ice-snow-keys .pm-mahjong .cp-mah-top{position:relative;min-height:40px;gap:8px}
+#ice-snow-keys .pm-mahjong .cp-mah-top>div{display:flex;align-items:baseline;gap:7px;min-width:0}
+#ice-snow-keys .pm-mahjong .cp-mah-top .cp-overline{margin:0!important;font:500 12px/1.5 var(--op-sans);color:#506568;white-space:nowrap}
+#ice-snow-keys .cp-window .pm-mahjong .cp-mah-top h2{margin:0;font:900 32px/1.2 var(--op-serif);letter-spacing:-.07em;white-space:nowrap;transform:rotate(-3deg);transform-origin:left center;min-height:39px}
+#ice-snow-keys .pm-mahjong .cp-mah-top .op-riichi-stick{position:relative;width:53px;flex-shrink:0;transform:rotate(-12deg);background:#fff;border-color:#243c3e}
+#ice-snow-keys .pm-mahjong .cp-mah-top .op-riichi-stick::before{content:"";position:absolute;z-index:-1;width:65px;height:12px;left:-5px;top:-4px;background:#90cbd1;transform:rotate(19deg)}
+#ice-snow-keys .pm-mahjong .cp-hand-picker{display:flex;flex-wrap:wrap;gap:0 8px;margin:7px 0 8px;padding-bottom:4px;border-bottom:1px solid #b2c7c8}
+#ice-snow-keys .pm-mahjong .cp-hand-picker button{position:relative;isolation:isolate;min-height:30px;padding:2px 0!important;font:500 12px/1.4 var(--op-sans);color:#3b575b;opacity:1;border-bottom:0;transform-origin:center;transition:scale .18s,color .18s}
+#ice-snow-keys .pm-mahjong .cp-hand-picker button::after{content:"";position:absolute;left:-1px;right:-1px;bottom:4px;height:5px;background:#91ccd0;transform:scaleX(0) rotate(-3deg);transform-origin:left;z-index:-1;transition:transform .18s}
+#ice-snow-keys .pm-mahjong .cp-hand-picker button[aria-pressed="true"]{color:#162c2d;font-weight:700}
+#ice-snow-keys .pm-mahjong .cp-hand-picker button[aria-pressed="true"]::after{transform:scaleX(1) rotate(-3deg)}
+#ice-snow-keys .pm-mahjong .cp-hand-picker button:is(:hover,:focus-visible){scale:1.1;color:#111}
+#ice-snow-keys .cp-window .pm-mahjong .cp-hand{grid-template-columns:repeat(7,minmax(0,1fr));grid-auto-rows:38px;gap:5px 4px;align-items:stretch;margin:0;padding:9px 9px 10px;background:#dce9e4;border-top:1px solid #648a7d;border-bottom:1px solid #648a7d;min-height:100px}
+#ice-snow-keys .cp-window .pm-mahjong .cp-tile{box-sizing:border-box;height:38px;border:1px solid #27483c;border-bottom:3px solid #609079;border-radius:0;background:#fff;color:#172c25;font:700 16px/1 var(--op-serif)}
+#ice-snow-keys .cp-window .pm-mahjong .cp-tile small{margin-top:2px;font:600 10px/1 var(--op-sans)}
+#ice-snow-keys .pm-mahjong .cp-tile[data-suit="萬"] small,#ice-snow-keys .pm-mahjong .cp-tile[data-suit="中"]{color:#c03b2a}
+#ice-snow-keys .pm-mahjong .cp-tile[data-suit="索"],#ice-snow-keys .pm-mahjong .cp-tile[data-suit="發"]{color:#27764d}
+#ice-snow-keys .cp-window .pm-mahjong .cp-tile.is-drawn{transform:translateY(-3px) rotate(-4deg);background:#fff8df;border-color:#c05d2c;border-bottom-color:#c05d2c;color:#b72d20}
+#ice-snow-keys .pm-mahjong .cp-hand:not(:has(.is-drawn))::after{content:"";border:1px dashed #8ba99c;background:linear-gradient(-35deg,transparent 45%,#bfd8cf 45% 55%,transparent 55%)}
+#ice-snow-keys .pm-mahjong:has(.is-drawn) #cp-mahjong-heading{color:#be3e29}
+#ice-snow-keys .pm-footer{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;min-height:40px;margin-top:7px}
+#ice-snow-keys .pm-mahjong .cp-hand-status{min-height:0;margin:0;font:400 12px/1.6 var(--op-sans);color:#3c5858}
+#ice-snow-keys .pm-mahjong .cp-mah-actions{display:flex;gap:12px;align-items:center;white-space:nowrap}
+#ice-snow-keys .df-site .pm-mahjong .cp-mah-actions .cp-underlined{margin:0!important;padding:3px 0!important;min-height:32px;font:700 14px/1.5 var(--op-sans)!important;transform-origin:left center;transition:scale .18s,rotate .18s}
+#ice-snow-keys .pm-mah-actions .cp-underlined:is(:hover,:focus-visible){scale:1.12;rotate:-2deg}
+
+#ice-snow-keys .cp-window .cp-orange.po-orange{grid-template-columns:minmax(0,1fr) 136px;gap:10px;min-height:186px;padding:14px 15px;background:var(--df-paper);color:var(--df-ink)}
+#ice-snow-keys .po-orange .cp-copy{position:relative;z-index:2;min-width:0}
+#ice-snow-keys .po-orange .cp-overline{margin:0 0 8px!important;font:500 12px/1.4 var(--op-sans);color:#4d636b}
+#ice-snow-keys .cp-window .po-orange h2{position:relative;isolation:isolate;display:inline-block;white-space:nowrap;margin:0 0 10px;font:900 29px/1.3 var(--op-serif);letter-spacing:-.065em;transform:rotate(-4deg);transform-origin:left center}
+#ice-snow-keys .po-orange h2::before{content:"";position:absolute;z-index:-1;left:1px;right:12px;height:7px;bottom:2px;background:#f2bb56;transform:rotate(1deg)}
+#ice-snow-keys .po-orange h2>span{color:#df6c20;font-size:.8em}
+#ice-snow-keys .po-orange .cp-orange-status{margin:0;min-height:23px;font:400 13px/1.7 var(--op-sans);color:#455c62}
+#ice-snow-keys .df-site .po-orange .cp-underlined{font:700 15px/1.5 var(--op-sans)!important;margin-top:7px!important;padding:2px 0!important;min-height:32px;transform-origin:left center;transition:scale .18s,rotate .18s}
+#ice-snow-keys .po-orange .cp-underlined:is(:hover,:focus-visible){scale:1.13;rotate:-2deg}
+#ice-snow-keys .po-tally{display:flex;gap:4px;margin-top:12px;height:5px}
+#ice-snow-keys .po-tally b{width:9px;height:5px;background:#ed8b26;transform:skewX(-19deg);transition:background-color .2s}
+#ice-snow-keys .po-fruit-frame{position:relative;display:grid;place-items:center;width:136px;height:146px;isolation:isolate}
+#ice-snow-keys .po-fruit-frame::before{content:"";position:absolute;inset:3px -1px 8px;border:1px solid #5e9ba9;border-right-color:transparent;border-radius:50%;transform:rotate(-22deg);pointer-events:none}
+#ice-snow-keys .po-fruit-frame::after{content:"";position:absolute;z-index:-1;right:-8px;bottom:15px;width:65px;height:8px;background:#8dced4;transform:rotate(-13deg);pointer-events:none}
+#ice-snow-keys .po-orange .cp-orange-slices{width:120px;height:120px;overflow:hidden;border-radius:50%;transform:rotate(-12deg)}
+#ice-snow-keys .po-orange .cp-orange-slices::before{content:"";position:absolute;inset:1px;border:1px dashed #8aabb1;border-radius:50%}
+#ice-snow-keys .po-orange .cp-orange-slices b{background:conic-gradient(from 0deg,#f6bd4d 0deg 42deg,transparent 42deg 360deg)}
+#ice-snow-keys .po-orange .cp-orange-slices b::after{inset:6px;background:conic-gradient(from 0deg,#f18724 0deg 40deg,transparent 40deg 360deg)}
+@media(max-width:650px){
+ #ice-snow-keys .cp-window .cp-mahjong.pm-mahjong{padding:10px 10px 8px 14px}
+ #ice-snow-keys .pm-mahjong .cp-mah-top .cp-overline{font-size:11px}
+ #ice-snow-keys .cp-window .pm-mahjong .cp-mah-top h2{font-size:29px;min-height:36px}
+ #ice-snow-keys .pm-mahjong .cp-mah-top .op-riichi-stick{width:42px}
+ #ice-snow-keys .pm-mahjong .cp-mah-top .op-riichi-stick::before{width:47px;left:-2px}
+ #ice-snow-keys .pm-mahjong .cp-hand-picker{gap:0 5px;margin-top:5px;margin-bottom:6px}
+ #ice-snow-keys .cp-window .pm-mahjong .cp-hand{padding:8px 6px;grid-auto-rows:36px;gap:5px 3px;min-height:93px}
+ #ice-snow-keys .cp-window .pm-mahjong .cp-tile{height:36px;font-size:15px}
+ #ice-snow-keys .pm-footer{min-height:42px;gap:6px;margin-top:5px}
+ #ice-snow-keys .pm-mahjong .cp-mah-actions{gap:10px}
+ #ice-snow-keys .df-site .pm-mahjong .cp-mah-actions .cp-underlined{font-size:13px!important}
+ #ice-snow-keys .cp-window .cp-orange.po-orange{grid-template-columns:minmax(0,1fr) 112px;gap:7px;padding:13px 11px;min-height:186px}
+ #ice-snow-keys .cp-window .po-orange h2{font-size:25px}
+ #ice-snow-keys .po-orange .cp-orange-status{font-size:12px}
+ #ice-snow-keys .po-fruit-frame{width:112px;height:130px}
+ #ice-snow-keys .po-orange .cp-orange-slices{width:102px;height:102px}
+ #ice-snow-keys .po-fruit-frame::before{inset:6px -2px 10px}
+ #ice-snow-keys .po-fruit-frame::after{width:48px;right:-5px;bottom:12px}
+ #ice-snow-keys .po-tally{gap:3px}
+ #ice-snow-keys .po-tally b{width:8px}
+}
+@media(pointer:coarse){#ice-snow-keys .pm-mahjong .cp-hand-picker button,#ice-snow-keys .df-site :is(.po-orange,.pm-mahjong) .cp-underlined{min-height:44px}}
+@media(prefers-reduced-motion:reduce){#ice-snow-keys :is(.po-orange,.pm-mahjong) *{transition:none!important}}
+#ice-snow-keys .po-orange:has(.cp-orange-slices b:nth-child(1).is-gone) .po-tally b:nth-child(1){background:#c7dce0}
+#ice-snow-keys .po-orange:has(.cp-orange-slices b:nth-child(2).is-gone) .po-tally b:nth-child(2){background:#c7dce0}
+#ice-snow-keys .po-orange:has(.cp-orange-slices b:nth-child(3).is-gone) .po-tally b:nth-child(3){background:#c7dce0}
+#ice-snow-keys .po-orange:has(.cp-orange-slices b:nth-child(4).is-gone) .po-tally b:nth-child(4){background:#c7dce0}
+#ice-snow-keys .po-orange:has(.cp-orange-slices b:nth-child(5).is-gone) .po-tally b:nth-child(5){background:#c7dce0}
+#ice-snow-keys .po-orange:has(.cp-orange-slices b:nth-child(6).is-gone) .po-tally b:nth-child(6){background:#c7dce0}
+#ice-snow-keys .po-orange:has(.cp-orange-slices b:nth-child(7).is-gone) .po-tally b:nth-child(7){background:#c7dce0}
+#ice-snow-keys .po-orange:has(.cp-orange-slices b:nth-child(8).is-gone) .po-tally b:nth-child(8){background:#c7dce0}

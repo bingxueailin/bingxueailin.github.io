@@ -11,13 +11,9 @@ permalink: /friends/
       <h1 id="gf-title"><span>串</span><span>门<span class="gf-title-dot" aria-hidden="true">。</span></span></h1>
       <p class="gf-deck">这次，<br><em>听别人说。</em></p>
       <p class="gf-intro">朋友们的文字，在这里坐一会儿。</p>
-      <button class="gf-invite" type="button" data-guest-open aria-haspopup="dialog">留一篇在这里<span aria-hidden="true">＋</span></button>
+      <div class="gf-guest-actions"><button class="gf-invite" type="button" data-guest-open aria-haspopup="dialog">留一篇在这里<span aria-hidden="true">＋</span></button><button class="ng-postmark" type="button" data-nagano-open aria-haspopup="dialog" aria-controls="nagano-guestbook"><span>NAGANO / 003</span><strong>长野来访</strong><small>三位，茶还热着。</small></button></div>
     </div>
-    <div class="gf-hero-art" aria-hidden="true">
-      <span class="gf-art-plane"></span><span class="gf-art-orbit"></span><span class="gf-art-yellow"></span><span class="gf-art-rules"></span>
-      <img src="{{ '/assets/images/reimu-marisa-geometric-tea.png' | relative_url }}" alt="" width="1536" height="1024" decoding="async">
-      <span class="gf-art-caption">茶先倒上。</span>
-    </div>
+    {% include friends-library.html %}
   </header>
 
   <section class="gf-journal" aria-labelledby="gf-journal-title">
@@ -33,6 +29,8 @@ permalink: /friends/
     <div class="gf-empty"><span class="gf-empty-mark" aria-hidden="true">“</span><div><p>第一篇，等朋友来写。</p><span>一段见闻、一点兴趣，或者一次突然想说的话。</span></div><span class="gf-empty-line" aria-hidden="true"></span></div>
     {% endfor %}
   </section>
+
+  {% include nagano-guestbook.html %}
 
   <dialog class="gf-dialog" id="gf-submit-dialog" aria-labelledby="gf-submit-title" aria-describedby="gf-submit-intro">
     <button class="gf-dialog-close" type="button" data-guest-close aria-label="关闭投稿说明">×</button>
