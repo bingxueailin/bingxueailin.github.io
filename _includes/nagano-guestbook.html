@@ -1,0 +1,15 @@
+<dialog class="ng-dialog" id="nagano-guestbook" aria-labelledby="ng-title" aria-describedby="ng-intro">
+  <header class="ng-topbar">
+    <div class="ng-doorway"><span class="ng-door-tag">NAGANO / 003</span><button class="ng-doorplate" type="button" data-nagano-knock aria-label="敲敲门，听听屋里的回应"><svg viewBox="0 0 24 28" aria-hidden="true" focusable="false"><path d="M5 25V3h14v22M2 25h20M15 13v3"/><path class="ng-knock-lines" d="m1 6 2 2M1 13h2m18-7-2 2m4 5h-2"/></svg><b>敲敲门</b><i aria-hidden="true"><em></em><em></em><em></em></i></button></div>
+    <button class="ng-close" type="button" data-nagano-close aria-label="关闭长野来客簿">×</button>
+  </header>
+  <div class="ng-heading"><div><h2 id="ng-title">长野来客簿<span>。</span></h2><p id="ng-intro" data-nagano-progress role="status" aria-live="polite">来客 0 / 3 · 点人物立绘斟茶。</p></div><span class="ng-receipt" data-nagano-receipt aria-hidden="true">茶已斟好</span></div>
+  {% include nagano-portraits.html %}
+  <div class="ng-tea-table" role="group" aria-label="三位来客的茶">
+    <div class="ng-cup-slot" data-nagano-cup="takaaki" data-served="false" role="img" aria-label="高明的茶，等待斟满" style="--ng-guest:#425875"><svg viewBox="0 0 72 58" aria-hidden="true"><path class="ng-cup-steam" d="M24 17c-8-7 8-8 0-15m13 15c-8-7 8-8 0-15"/><path class="ng-cup-handle" d="M51 25h7c14 0 11 16-8 15"/><path class="ng-cup-body" d="M14 23h40l-6 22H20Z"/><path class="ng-cup-tea" d="M18 26h32l-1 5H19Z"/><path class="ng-cup-saucer" d="m10 48 49-1-5 6H17Z"/></svg></div>
+    <div class="ng-cup-slot" data-nagano-cup="kansuke" data-served="false" role="img" aria-label="敢助的茶，等待斟满" style="--ng-guest:#506451"><svg viewBox="0 0 72 58" aria-hidden="true"><path class="ng-cup-steam" d="M24 17c-8-7 8-8 0-15m13 15c-8-7 8-8 0-15"/><path class="ng-cup-handle" d="M51 25h7c14 0 11 16-8 15"/><path class="ng-cup-body" d="M14 23h40l-6 22H20Z"/><path class="ng-cup-tea" d="M18 26h32l-1 5H19Z"/><path class="ng-cup-saucer" d="m10 48 49-1-5 6H17Z"/></svg></div>
+    <div class="ng-cup-slot" data-nagano-cup="yui" data-served="false" role="img" aria-label="由衣的茶，等待斟满" style="--ng-guest:#9c554c"><svg viewBox="0 0 72 58" aria-hidden="true"><path class="ng-cup-steam" d="M24 17c-8-7 8-8 0-15m13 15c-8-7 8-8 0-15"/><path class="ng-cup-handle" d="M51 25h7c14 0 11 16-8 15"/><path class="ng-cup-body" d="M14 23h40l-6 22H20Z"/><path class="ng-cup-tea" d="M18 26h32l-1 5H19Z"/><path class="ng-cup-saucer" d="m10 48 49-1-5 6H17Z"/></svg></div>
+  </div>
+  <div class="ng-dialogue" role="status" aria-live="polite" aria-atomic="true"><span data-nagano-speaker>门口的小纸条</span><p data-nagano-message>点一下人物立绘，给来客斟杯茶。</p></div>
+  <p class="ng-footnote">今日无案。宜串门，宜续杯。</p>
+</dialog>
