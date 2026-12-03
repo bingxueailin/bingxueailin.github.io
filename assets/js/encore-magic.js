@@ -111,7 +111,7 @@
   marisa.querySelector('[data-marisa-borrow]').addEventListener('click',()=>{
     borrowed++;
     marisa.querySelector('[data-marisa-borrow-count]').textContent='已借 '+String(borrowed).padStart(2,'0')+' 本';
-    marisa.querySelector('[data-marisa-loan]').textContent='借走：灵感一本。归还日期：下次一定。';
+    marisa.querySelector('[data-marisa-loan]').textContent='借走：灵感一本。\n归还日期：下次一定。';
     const warning=borrowed>=3;
     reimuNote.classList.toggle('is-reimu',warning);
     marisa.querySelector('[data-marisa-reimu-label]').textContent=warning?'博丽灵梦的小纸条':'魔理沙附言';
