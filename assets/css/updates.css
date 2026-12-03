@@ -28,7 +28,7 @@
 #ice-snow-keys .df-site .ed-switch-titles .ed-menu-guests>button{transform:rotate(0);margin:0}
 #ice-snow-keys .df-site .ed-switch-titles .ed-menu-guests>button:is(:hover,:focus-visible){transform:translateX(10px) rotate(-3deg) scale(1.18)}
 #ice-snow-keys .df-site .ed-switch-titles .ed-menu-about{font-size:.75em;margin-left:5%}
-#ice-snow-keys .ed-guest-caption{margin:4px 0 0 9px;font:400 14px/1.8 var(--op-sans);letter-spacing:0}
+#ice-snow-keys .ed-guest-caption{margin:18px 0 0 9px;font:400 14px/1.8 var(--op-sans);letter-spacing:0}
 #ice-snow-keys .ed-guest-caption>a{display:inline-block;margin-top:3px;border-bottom:1px solid currentColor}
 #ice-snow-keys .ed-archive.is-interactive:not([data-mode="guests"]) .ed-guest-caption{display:none}
 #ice-snow-keys .ed-marisa-tea{opacity:0;scale:.95;width:125%;max-width:none;height:100%;right:-13%;object-fit:contain;object-position:center bottom}
@@ -96,4 +96,11 @@
  #ice-snow-keys .df-header .df-name.pk-name{width:245px;flex:0 1 245px;min-width:0}
  #ice-snow-keys .df-header nav{flex-shrink:0}
  #ice-snow-keys .df-site .df-header .df-directory-tag{min-width:62px;font-size:17px;padding-left:5px;padding-right:5px;letter-spacing:.08em}
+}
+
+/* Menu captions: closer to the journal, with more room beneath the guest title. */
+#ice-snow-keys .ed-menu-topics{margin-top:18px}
+@media(max-width:650px){
+ #ice-snow-keys .ed-menu-topics{margin-top:14px}
+ #ice-snow-keys .ed-guest-caption{margin-top:16px}
 }

@@ -1,0 +1,40 @@
+/* The library scene belongs only to /friends/; the archive's tea scene stays intact. */
+#ice-snow-keys .gf-library-art{height:auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin:0;align-self:center;pointer-events:auto}
+#ice-snow-keys .gf-library-scene{position:relative;isolation:isolate;aspect-ratio:3/2;min-width:0}
+#ice-snow-keys .gf-library-art .gf-art-plane{inset:46% 0 6% 3%;background:#a09bd2;opacity:.7}
+#ice-snow-keys .gf-library-art .gf-art-orbit{inset:3% 10% 5% -4%}
+#ice-snow-keys .gf-library-art .gf-art-yellow{left:1%;bottom:18%;z-index:1}
+#ice-snow-keys .gf-library-art .gf-art-rules{left:1%;right:1%;bottom:5%}
+#ice-snow-keys .gf-library-scene img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;object-position:center;z-index:2;pointer-events:none}
+#ice-snow-keys .gf-library-hotspots{position:absolute;inset:0;z-index:4;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+#ice-snow-keys .df-site .gf-library-actor{position:relative;display:block;min-width:0;min-height:44px;cursor:pointer;background:transparent}
+#ice-snow-keys .gf-library-actor::after{content:"";position:absolute;left:27%;right:27%;bottom:6px;height:2px;background:#607ab4;opacity:0;transition:opacity .18s}
+#ice-snow-keys .gf-library-actor:is(:hover,:focus-visible)::after{opacity:1}
+#ice-snow-keys .gf-library-actor:focus-visible{outline:2px solid #42668f;outline-offset:-3px}
+#ice-snow-keys .df-site .gf-library-hotspots .ed-impact-control,#ice-snow-keys .df-site .gf-library-hotspots .ed-impact-control:is(:hover,:focus-visible,:active){scale:1;filter:none}
+#ice-snow-keys .gf-library-flight{position:absolute;z-index:5;left:52%;top:56%;width:38px;height:32px;opacity:0;pointer-events:none}
+#ice-snow-keys .gf-library-book-cover{fill:#68539b;stroke:#30263e;stroke-width:1.3}
+#ice-snow-keys .gf-library-book-pages{fill:#fff;stroke:#30263e;stroke-width:1}
+#ice-snow-keys .gf-library-book-spine{fill:none;stroke:#f0f7ff;stroke-width:1.5}
+#ice-snow-keys .gf-library-book-star{fill:#ecc65e}
+#ice-snow-keys .gf-library-flight.is-borrowing{animation:gf-library-borrow .7s ease-in-out both}
+#ice-snow-keys .gf-library-flight.is-delivering{animation:gf-library-deliver .9s ease-in-out both}
+#ice-snow-keys .gf-library-flight.is-delivering .gf-library-book-cover{fill:#456ba5}
+#ice-snow-keys .gf-library-note{--library-ink:#56606b;padding:7px 12px;border-left:3px solid #b3a2cf;background:#ffffffb8}
+#ice-snow-keys .gf-library-note>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:12px/1.5 var(--op-sans);color:var(--library-ink)}
+#ice-snow-keys .gf-library-note [data-library-count]{white-space:nowrap}
+#ice-snow-keys .gf-library-note p{min-height:0;font-size:14px;line-height:1.5;margin:2px 0 0;text-wrap:balance}
+#ice-snow-keys .gf-library-art[data-library-actor="marisa"] .gf-library-note{border-left-color:#d2aa46}
+#ice-snow-keys .gf-library-art[data-library-actor="patchouli"] .gf-library-note{--library-ink:#786092;border-left-color:#786092}
+#ice-snow-keys .gf-library-art[data-library-actor="patchouli"] [data-library-count]{color:#9e463e;text-decoration:underline;text-underline-offset:3px}
+#ice-snow-keys .gf-library-art[data-library-actor="alice"] .gf-library-note{--library-ink:#42668f;border-left-color:#42668f}
+@keyframes gf-library-borrow{0%{opacity:0;left:52%;top:56%;rotate:4deg}18%{opacity:1}65%{opacity:1;top:48%}100%{opacity:0;left:20%;top:58%;rotate:-8deg}}
+@keyframes gf-library-deliver{0%{opacity:0;left:82%;top:61%;rotate:10deg}15%{opacity:1}50%{opacity:1;left:54%;top:34%;rotate:-8deg}85%{opacity:1}100%{opacity:0;left:20%;top:56%;rotate:7deg}}
+@media(max-width:650px){
+ #ice-snow-keys .gf-library-art{height:auto;margin-top:24px;gap:20px}
+ #ice-snow-keys .gf-library-note{padding:7px 9px}
+ #ice-snow-keys .gf-library-flight{width:30px;height:25px}
+}
+@media(prefers-reduced-motion:reduce){
+ #ice-snow-keys .gf-library-flight.is-borrowing,#ice-snow-keys .gf-library-flight.is-delivering{animation:none}
+}

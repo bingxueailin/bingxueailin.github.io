@@ -2,9 +2,9 @@
 #ice-snow-keys .df-header nav{gap:28px}
 #ice-snow-keys .gf-page{padding-top:7px}
 #ice-snow-keys .gf-kicker{font:500 12px/1.5 Arial,sans-serif;letter-spacing:.14em}
-#ice-snow-keys .gf-hero{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px;align-items:center;min-height:450px;margin:9px 0 30px;isolation:isolate}
+#ice-snow-keys .gf-hero{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;min-height:410px;margin:18px 0 42px;isolation:isolate}
 #ice-snow-keys .gf-hero-copy{position:relative;z-index:2;padding:8px 0 18px}
-#ice-snow-keys .df-page .gf-hero h1{font:900 clamp(100px,14.6cqw,180px)/1.08 var(--op-serif);letter-spacing:-.09em;max-width:none;margin:16px 0 23px;white-space:nowrap}
+#ice-snow-keys .df-page .gf-hero h1{font:900 clamp(80px,11.8cqw,144px)/1.08 var(--op-serif);letter-spacing:-.09em;max-width:none;margin:16px 0 23px;white-space:nowrap}
 #ice-snow-keys .gf-hero h1>span{display:inline-block;transform:rotate(-8deg)}
 #ice-snow-keys .gf-hero h1>span+span{color:var(--df-red);transform:translate(-3px,19px) rotate(8deg)}
 #ice-snow-keys .gf-title-dot{font-size:.43em;margin-left:-.05em;color:var(--df-ink)}
@@ -41,7 +41,7 @@
 
 /* Native dialog provides modal focus, Escape and a top-layer backdrop. */
 #ice-snow-keys .gf-dialog{box-sizing:border-box;width:min(850px,calc(100vw - 36px));max-width:none;max-height:calc(100dvh - 44px);margin:auto;padding:32px 34px 28px;border:2px solid var(--df-ink);background:var(--df-paper);color:var(--df-ink);box-shadow:9px 10px 0 var(--df-red);overflow:auto;overscroll-behavior:contain;font:16px/1.75 var(--op-sans)}
-#ice-snow-keys .gf-dialog::backdrop{background:rgb(20 30 38 / .36);backdrop-filter:blur(3px)}
+#ice-snow-keys .gf-dialog::backdrop{background:rgb(20 30 38 / .36);backdrop-filter:none}
 #ice-snow-keys .gf-dialog[open]{animation:gf-dialog-enter .38s cubic-bezier(.16,.9,.25,1.18) both}
 @keyframes gf-dialog-enter{from{opacity:0;transform:translateY(26px) rotate(-2deg) scale(.88)}to{opacity:1;transform:translateY(0) rotate(0) scale(1)}}
 #ice-snow-keys .df-site .gf-dialog-close{position:absolute;right:14px;top:10px;display:grid;place-items:center;width:44px;height:44px;font:35px/1 Arial,sans-serif;cursor:pointer}
@@ -87,7 +87,7 @@
 #ice-snow-keys .gf-editor-note>span{font-size:14px;color:var(--df-detail-red)}
 #ice-snow-keys .gf-editor-note p{margin-top:8px!important;font-size:16px}
 @media(max-width:900px){
- #ice-snow-keys .gf-hero{grid-template-columns:.9fr 1.1fr;gap:12px;min-height:380px}
+ #ice-snow-keys .gf-hero{grid-template-columns:.9fr 1.1fr;gap:28px;min-height:360px}
  #ice-snow-keys .gf-hero-art{height:340px}
  #ice-snow-keys .gf-deck br{display:block}
 }
@@ -96,7 +96,7 @@
  #ice-snow-keys .df-header nav a{font-size:14px}
  #ice-snow-keys .gf-hero{grid-template-columns:1fr;gap:0;margin:8px 0 23px;min-height:0}
  #ice-snow-keys .gf-hero-copy{padding:7px 0 0}
- #ice-snow-keys .df-page .gf-hero h1{font-size:106px;margin:8px 0 23px}
+ #ice-snow-keys .df-page .gf-hero h1{font-size:86px;margin:8px 0 26px}
  #ice-snow-keys .gf-deck{font-size:27px}
  #ice-snow-keys .gf-deck br{display:none}
  #ice-snow-keys .gf-intro{margin:11px 0!important;font-size:15px}
